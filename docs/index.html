@@ -23,11 +23,813 @@
     <div class="search-box">
       <input type="search" id="site-search" placeholder="Buscar ofertas... (ex: fritadeira, celular, tênis)" autocomplete="off">
     </div>
-    <div class="filters-row"><div class="filter-field"><label for="category-filter">Categoria</label><select id="category-filter" class="filter-select"><option value="">Todas as categorias</option><option value="Acessórios de Bancada">Acessórios de Bancada</option><option value="Airsoft">Airsoft</option><option value="Alimentação Infantil">Alimentação Infantil</option><option value="Armazenamento">Armazenamento</option><option value="Automotivo">Automotivo</option><option value="Banho &amp; Tosa em Casa">Banho & Tosa em Casa</option><option value="Barbearia">Barbearia</option><option value="Brinquedos e Infantil">Brinquedos e Infantil</option><option value="Cadeira e Mesa">Cadeira e Mesa</option><option value="Cadeira, Guarda-sol &amp; Cooler">Cadeira, Guarda-sol & Cooler</option><option value="Caixas e Organizadores">Caixas e Organizadores</option><option value="Casa Inteligente">Casa Inteligente</option><option value="Casa e Cozinha">Casa e Cozinha</option><option value="Conforto">Conforto</option><option value="Consumíveis (Recompra)">Consumíveis (Recompra)</option><option value="Controle e Acessórios de Console">Controle e Acessórios de Console</option><option value="Copos, Chopeira &amp; Cooler">Copos, Chopeira & Cooler</option><option value="Cozinha &amp; Utensílios">Cozinha & Utensílios</option><option value="EPI &amp; Organização">EPI & Organização</option><option value="Eletrônicos e Tecnologia">Eletrônicos e Tecnologia</option><option value="Elétrica &amp; Hidráulica">Elétrica & Hidráulica</option><option value="Elétricas Portáteis">Elétricas Portáteis</option><option value="Energia &amp; Cabos">Energia & Cabos</option><option value="Enxoval &amp; Roupinha">Enxoval & Roupinha</option><option value="Espeto, Grelha &amp; Churrasqueira Portátil">Espeto, Grelha & Churrasqueira Portátil</option><option value="Esporte e Lazer">Esporte e Lazer</option><option value="Facas &amp; EDC">Facas & EDC</option><option value="Facas e Cutelaria">Facas e Cutelaria</option><option value="Ferramentas de Jardim">Ferramentas de Jardim</option><option value="Headset e Microfone">Headset e Microfone</option><option value="Hidratação &amp; Rotina">Hidratação & Rotina</option><option value="Higiene &amp; Banho">Higiene & Banho</option><option value="Iluminação RGB e Suportes">Iluminação RGB e Suportes</option><option value="Insumos e Descartáveis">Insumos e Descartáveis</option><option value="Iscas Artificiais">Iscas Artificiais</option><option value="Lava Autos">Lava Autos</option><option value="Limpeza Prática">Limpeza Prática</option><option value="Linhas e Anzóis">Linhas e Anzóis</option><option value="Lâminas e Cutelaria">Lâminas e Cutelaria</option><option value="Medição &amp; Nivelamento">Medição & Nivelamento</option><option value="Mobiliário e Estrutura">Mobiliário e Estrutura</option><option value="Moda e Acessórios">Moda e Acessórios</option><option value="Monitoramento">Monitoramento</option><option value="Móveis de Área Externa">Móveis de Área Externa</option><option value="Outros">Outros</option><option value="Passeio">Passeio</option><option value="Periféricos">Periféricos</option><option value="Produtos de Barbear">Produtos de Barbear</option><option value="Recuperação">Recuperação</option><option value="Skincare">Skincare</option><option value="Suplementos">Suplementos</option><option value="Tratamento Capilar">Tratamento Capilar</option><option value="Tático">Tático</option><option value="Unhas &amp; Depilação">Unhas & Depilação</option><option value="Vara e Molinete">Vara e Molinete</option><option value="Vasos e Substrato">Vasos e Substrato</option><option value="Vestuário &amp; Calçado">Vestuário & Calçado</option><option value="Áudio">Áudio</option></select></div><div class="filter-field"><label for="date-filter">Publicado</label><select id="date-filter" class="filter-select"><option value="">Qualquer data</option><option value="0">Hoje</option><option value="3">Últimos 3 dias</option><option value="7">Últimos 7 dias</option><option value="30">Últimos 30 dias</option></select></div></div>
+    <div class="filters-row"><div class="filter-field"><label for="category-filter">Categoria</label><select id="category-filter" class="filter-select"><option value="">Todas as categorias</option><option value="Acessórios de Bancada">Acessórios de Bancada</option><option value="Acessórios de Treino">Acessórios de Treino</option><option value="Airsoft">Airsoft</option><option value="Alimentação Infantil">Alimentação Infantil</option><option value="Armazenamento">Armazenamento</option><option value="Automotivo">Automotivo</option><option value="Banho &amp; Tosa em Casa">Banho & Tosa em Casa</option><option value="Barbearia">Barbearia</option><option value="Brinquedos de Estímulo">Brinquedos de Estímulo</option><option value="Brinquedos e Infantil">Brinquedos e Infantil</option><option value="Cadeira e Mesa">Cadeira e Mesa</option><option value="Cadeira, Guarda-sol &amp; Cooler">Cadeira, Guarda-sol & Cooler</option><option value="Caixas e Organizadores">Caixas e Organizadores</option><option value="Casa Inteligente">Casa Inteligente</option><option value="Casa e Cozinha">Casa e Cozinha</option><option value="Conforto">Conforto</option><option value="Consumíveis (Recompra)">Consumíveis (Recompra)</option><option value="Controle e Acessórios de Console">Controle e Acessórios de Console</option><option value="Copos, Chopeira &amp; Cooler">Copos, Chopeira & Cooler</option><option value="Cosméticos Masculinos">Cosméticos Masculinos</option><option value="Cozinha &amp; Utensílios">Cozinha & Utensílios</option><option value="EPI &amp; Organização">EPI & Organização</option><option value="Eletrônicos e Tecnologia">Eletrônicos e Tecnologia</option><option value="Elétrica &amp; Hidráulica">Elétrica & Hidráulica</option><option value="Elétricas Portáteis">Elétricas Portáteis</option><option value="Energia &amp; Cabos">Energia & Cabos</option><option value="Enxoval &amp; Roupinha">Enxoval & Roupinha</option><option value="Espeto, Grelha &amp; Churrasqueira Portátil">Espeto, Grelha & Churrasqueira Portátil</option><option value="Esporte e Lazer">Esporte e Lazer</option><option value="Facas &amp; EDC">Facas & EDC</option><option value="Facas e Cutelaria">Facas e Cutelaria</option><option value="Ferramentas de Cabelo">Ferramentas de Cabelo</option><option value="Ferramentas de Jardim">Ferramentas de Jardim</option><option value="Headset e Microfone">Headset e Microfone</option><option value="Hidratação &amp; Rotina">Hidratação & Rotina</option><option value="Higiene &amp; Banho">Higiene & Banho</option><option value="Iluminação &amp; Decor Barata">Iluminação & Decor Barata</option><option value="Iluminação RGB e Suportes">Iluminação RGB e Suportes</option><option value="Insumos e Descartáveis">Insumos e Descartáveis</option><option value="Interior &amp; Conforto">Interior & Conforto</option><option value="Iscas Artificiais">Iscas Artificiais</option><option value="Jogos e Ferramentas Manuais">Jogos e Ferramentas Manuais</option><option value="Lava Autos">Lava Autos</option><option value="Limpeza Prática">Limpeza Prática</option><option value="Linhas e Anzóis">Linhas e Anzóis</option><option value="Lâminas e Cutelaria">Lâminas e Cutelaria</option><option value="Medição &amp; Nivelamento">Medição & Nivelamento</option><option value="Mobiliário e Estrutura">Mobiliário e Estrutura</option><option value="Moda e Acessórios">Moda e Acessórios</option><option value="Monitoramento">Monitoramento</option><option value="Móveis de Área Externa">Móveis de Área Externa</option><option value="Organização">Organização</option><option value="Outros">Outros</option><option value="Passeio">Passeio</option><option value="Periféricos">Periféricos</option><option value="Piscina Inflável, Bomba &amp; Cloro">Piscina Inflável, Bomba & Cloro</option><option value="Produtos de Barbear">Produtos de Barbear</option><option value="Recuperação">Recuperação</option><option value="Skincare">Skincare</option><option value="Sono &amp; Segurança">Sono & Segurança</option><option value="Suplementos">Suplementos</option><option value="Tratamento Capilar">Tratamento Capilar</option><option value="Tático">Tático</option><option value="Unhas &amp; Depilação">Unhas & Depilação</option><option value="Vara e Molinete">Vara e Molinete</option><option value="Vasos e Substrato">Vasos e Substrato</option><option value="Vestuário &amp; Calçado">Vestuário & Calçado</option><option value="Vestível">Vestível</option><option value="Áudio">Áudio</option></select></div><div class="filter-field"><label for="date-filter">Publicado</label><select id="date-filter" class="filter-select"><option value="">Qualquer data</option><option value="0">Hoje</option><option value="3">Últimos 3 dias</option><option value="7">Últimos 7 dias</option><option value="30">Últimos 30 dias</option></select></div></div>
     <p id="search-empty" class="search-empty" style="display:none">Nenhuma oferta encontrada.</p>
     <div class="story-list" id="story-list">
       
-<a class="story-row story-row-featured" href="ofertas/cuidados-pessoais-e-pet-produtos-de-higiene-a-partir-de-r-9-99.html" data-search="cuidados pessoais e pet: produtos de higiene a partir de r$ 9,99 confira nossa seleção de ofertas em itens de higiene, cuidados pessoais e produtos para pets com descontos exclusivos para renovar o seu estoque." data-category="Banho &amp; Tosa em Casa,Conforto,Insumos e Descartáveis,Unhas &amp; Depilação" data-date="2026-12-10">
+<a class="story-row story-row-featured" href="ofertas/ana1108-toalha-desidratada-descartavel-50-100-150-200-unidades.html" data-search="ana1108 toalha desidratada descartavel 50/100/150/200 unidades ana1108 toalha desidratada descartavel 50/100/150/200 unidades" data-category="Insumos e Descartáveis" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lu-mqbzlbmz5kw3be" alt="ANA1108 Toalha Desidratada Descartavel 50/100/150/200 unidades"></div>
+  <div class="story-content">
+    <span class="story-badge">Destaque</span>
+    <h2>ANA1108 Toalha Desidratada Descartavel 50/100/150/200 unidades</h2>
+    <p class="story-excerpt">ANA1108 Toalha Desidratada Descartavel 50/100/150/200 unidades</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 14,98</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/gl-dd-depilador-eletrico-feminino-recarregavel-removedor-de-pelos-navalha-dupla-.html" data-search="gl&amp;dd depilador eletrico feminino recarregável removedor de pelos navalha dupla- envio rápido gl&amp;dd depilador eletrico feminino recarregável removedor de pelos navalha dupla- envio rápido" data-category="Lâminas e Cutelaria" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820m5-mt96n3tald6rd5" alt="GL&DD Depilador Eletrico Feminino Recarregável Removedor De Pelos Navalha Dupla- Envio rápido"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>GL&DD Depilador Eletrico Feminino Recarregável Removedor De Pelos Navalha Dupla- Envio rápido</h2>
+    <p class="story-excerpt">GL&DD Depilador Eletrico Feminino Recarregável Removedor De Pelos Navalha Dupla- Envio rápido</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 29,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-2-shaving-gel-dom-pelo-profissional-1l-gel-de-barbear-transparente-alto-rend.html" data-search="kit 2 shaving gel dom pelo profissional 1l – gel de barbear transparente alto rendimento kit 2 shaving gel dom pelo profissional 1l – gel de barbear transparente alto rendimento" data-category="Produtos de Barbear" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-825zq-ml46t8p0o7i8c3" alt="Kit 2 Shaving Gel Dom Pelo Profissional 1L – Gel de Barbear Transparente Alto Rendimento"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit 2 Shaving Gel Dom Pelo Profissional 1L – Gel de Barbear Transparente Alto Rendimento</h2>
+    <p class="story-excerpt">Kit 2 Shaving Gel Dom Pelo Profissional 1L – Gel de Barbear Transparente Alto Rendimento</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 27,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/promocao-pia-para-banheiro-de-sobrepor-cuba-40cm-de-apoio-lavatorio-retangular-m.html" data-search="*promoção* pia para banheiro de sobrepor cuba 40cm de apoio lavatório retangular mármore sintético *promoção* pia para banheiro de sobrepor cuba 40cm de apoio lavatório retangular mármore sintético" data-category="Mobiliário e Estrutura" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mdxb2nj08ao232" alt="*PROMOÇÃO* Pia Para Banheiro de Sobrepor Cuba 40cm de Apoio Lavatório Retangular Mármore Sintético"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>*PROMOÇÃO* Pia Para Banheiro de Sobrepor Cuba 40cm de Apoio Lavatório Retangular Mármore Sintético</h2>
+    <p class="story-excerpt">*PROMOÇÃO* Pia Para Banheiro de Sobrepor Cuba 40cm de Apoio Lavatório Retangular Mármore Sintético</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 126,3</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/cera-modeladora-ultra-fixacao-escurecedora-cabelo-e-barba-120g.html" data-search="cera modeladora ultra fixação escurecedora cabelo e barba 120g! cera modeladora ultra fixação escurecedora cabelo e barba 120g!" data-category="Cosméticos Masculinos" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820md-mnyvqwsyjxtwb0" alt="Cera Modeladora Ultra Fixação Escurecedora Cabelo E Barba 120g!"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Cera Modeladora Ultra Fixação Escurecedora Cabelo E Barba 120g!</h2>
+    <p class="story-excerpt">Cera Modeladora Ultra Fixação Escurecedora Cabelo E Barba 120g!</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 10,79</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-com-2-tapete-antiderrapante-absorvente-banheiro-quarto-macio-soft-secagem-ra.html" data-search="kit com 2 tapete antiderrapante absorvente banheiro quarto macio soft secagem rapida 60x40 kit com 2 tapete antiderrapante absorvente banheiro quarto macio soft secagem rapida 60x40" data-category="Acessórios de Bancada" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lp-mo05fes4kzcyad" alt="Kit com 2 Tapete Antiderrapante Absorvente Banheiro Quarto Macio Soft Secagem Rapida 60x40"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit com 2 Tapete Antiderrapante Absorvente Banheiro Quarto Macio Soft Secagem Rapida 60x40</h2>
+    <p class="story-excerpt">Kit com 2 Tapete Antiderrapante Absorvente Banheiro Quarto Macio Soft Secagem Rapida 60x40</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 20,98</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/piscina-infantil-inflavel-redonda-3-aneis-bebe-verao-menino-menina-40-litros-60c.html" data-search="piscina infantil inflável redonda 3 anéis bebê verão menino menina 40 litros 60cm piscina infantil inflável redonda 3 anéis bebê verão menino menina 40 litros 60cm" data-category="Piscina Inflável, Bomba &amp; Cloro" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820m8-msbjfo7v6pz824" alt="Piscina Infantil Inflável Redonda 3 Anéis Bebê Verão Menino Menina 40 Litros 60cm"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Piscina Infantil Inflável Redonda 3 Anéis Bebê Verão Menino Menina 40 Litros 60cm</h2>
+    <p class="story-excerpt">Piscina Infantil Inflável Redonda 3 Anéis Bebê Verão Menino Menina 40 Litros 60cm</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 27,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/substrato-para-plantas-solo-forte-jardinagem-horta-flores-hortalicas-frutas-vaso.html" data-search="substrato para plantas solo forte jardinagem horta flores hortaliças frutas vaso 1kg 3kg 5kg substrato para plantas solo forte jardinagem horta flores hortaliças frutas vaso 1kg 3kg 5kg" data-category="Vasos e Substrato" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-mdte38ytgipl2b" alt="Substrato Para Plantas Solo Forte Jardinagem Horta Flores Hortaliças Frutas Vaso 1kg 3kg 5kg"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Substrato Para Plantas Solo Forte Jardinagem Horta Flores Hortaliças Frutas Vaso 1kg 3kg 5kg</h2>
+    <p class="story-excerpt">Substrato Para Plantas Solo Forte Jardinagem Horta Flores Hortaliças Frutas Vaso 1kg 3kg 5kg</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 8,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/mangueira-de-jardim-trancada-reforcada-flexivel-antidobra-5-a-50-metros-quintal-.html" data-search="mangueira de jardim trançada reforçada flexível antidobra 5 a 50 metros quintal carro calçada mangueira de jardim trançada reforçada flexível antidobra 5 a 50 metros quintal carro calçada" data-category="Ferramentas de Jardim" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mh80m7imxb0k62" alt="Mangueira de Jardim Trançada Reforçada Flexível Antidobra 5 a 50 Metros Quintal Carro Calçada"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Mangueira de Jardim Trançada Reforçada Flexível Antidobra 5 a 50 Metros Quintal Carro Calçada</h2>
+    <p class="story-excerpt">Mangueira de Jardim Trançada Reforçada Flexível Antidobra 5 a 50 Metros Quintal Carro Calçada</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 21,55</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/cutelo-artesanal-para-amantes-cutelaria-churrasco-aco-inox-alta-durabilidade-tb1.html" data-search="cutelo artesanal para amantes cutelaria churrasco aço inox alta durabilidade tb1934 cutelo artesanal para amantes cutelaria churrasco aço inox alta durabilidade tb1934" data-category="Facas e Cutelaria" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rdx2-m0umbfn0khio4d" alt="Cutelo Artesanal Para Amantes Cutelaria Churrasco Aço Inox Alta Durabilidade TB1934"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Cutelo Artesanal Para Amantes Cutelaria Churrasco Aço Inox Alta Durabilidade TB1934</h2>
+    <p class="story-excerpt">Cutelo Artesanal Para Amantes Cutelaria Churrasco Aço Inox Alta Durabilidade TB1934</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 47,45</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/espetos-para-churrasco-kit-4-espetos-80-cm-em-aluminio-para-churrasco-churrasque.html" data-search="espetos para churrasco kit 4 espetos 80 cm em alumínio para churrasco/churrasqueira espetos para churrasco kit 4 espetos 80 cm em alumínio para churrasco/churrasqueira" data-category="Espeto, Grelha &amp; Churrasqueira Portátil" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820ll-mpy0ngzu8dfl03" alt="Espetos para churrasco kit 4 espetos 80 cm em alumínio para churrasco/churrasqueira"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Espetos para churrasco kit 4 espetos 80 cm em alumínio para churrasco/churrasqueira</h2>
+    <p class="story-excerpt">Espetos para churrasco kit 4 espetos 80 cm em alumínio para churrasco/churrasqueira</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 67,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/chopeira-cervejeira-personalizada-portatil-5-1l-cooler-dispenser-gela-rapido-4-m.html" data-search="chopeira cervejeira personalizada portátil 5.1l cooler dispenser gela rápido 4 minutos chopeira cervejeira personalizada portátil 5.1l cooler dispenser gela rápido 4 minutos" data-category="Copos, Chopeira &amp; Cooler" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820la-mpv8e8y998g26f" alt="Chopeira Cervejeira Personalizada Portátil 5.1L Cooler Dispenser Gela Rápido 4 Minutos"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Chopeira Cervejeira Personalizada Portátil 5.1L Cooler Dispenser Gela Rápido 4 Minutos</h2>
+    <p class="story-excerpt">Chopeira Cervejeira Personalizada Portátil 5.1L Cooler Dispenser Gela Rápido 4 Minutos</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 309,43</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/fone-p47-bluetooth-5-0-sem-fio-estereo-premium-com-microfone-para-celular-escola.html" data-search="fone p47 bluetooth 5.0 sem fio | estéreo premium com microfone para celular, escola e gamer fone p47 bluetooth 5.0 sem fio | estéreo premium com microfone para celular, escola e gamer" data-category="Headset e Microfone" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-81zte-mmsw7pycy9duf8" alt="Fone P47 Bluetooth 5.0 Sem Fio | Estéreo Premium com Microfone para Celular, Escola e Gamer"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Fone P47 Bluetooth 5.0 Sem Fio | Estéreo Premium com Microfone para Celular, Escola e Gamer</h2>
+    <p class="story-excerpt">Fone P47 Bluetooth 5.0 Sem Fio | Estéreo Premium com Microfone para Celular, Escola e Gamer</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 18,97</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/teclado-lehmox-teclado-gamer-rgb-branco-estilo-conforto-e-precisao-para-suas-par.html" data-search="teclado lehmox teclado gamer rgb branco – estilo, conforto e precisão para suas partidas o teclado gamer rgb branco teclado lehmox teclado gamer rgb branco – estilo, conforto e precisão para suas partidas o teclado gamer rgb branco" data-category="Periféricos" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-mci8gei06h4ie9" alt="Teclado Lehmox Teclado Gamer RGB Branco – Estilo, Conforto e Precisão para Suas Partidas O Teclado Gamer RGB Branco"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Teclado Lehmox Teclado Gamer RGB Branco – Estilo, Conforto e Precisão para Suas Partidas O Teclado Gamer RGB Branco</h2>
+    <p class="story-excerpt">Teclado Lehmox Teclado Gamer RGB Branco – Estilo, Conforto e Precisão para Suas Partidas O Teclado Gamer RGB Branco</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 69,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/suporte-fone-de-ouvido-torre-led-ritmica-luz-rgb-gamer-barra-com-sensor-musical-.html" data-search="suporte fone de ouvido torre led rítmica luz rgb gamer barra com sensor musical usb tomate msy-9990 suporte fone de ouvido torre led rítmica luz rgb gamer barra com sensor musical usb tomate msy-9990" data-category="Iluminação RGB e Suportes" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-m99bg8xv2nndd8" alt="Suporte Fone De Ouvido Torre Led Rítmica Luz Rgb Gamer Barra Com Sensor Musical Usb Tomate Msy-9990"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Suporte Fone De Ouvido Torre Led Rítmica Luz Rgb Gamer Barra Com Sensor Musical Usb Tomate Msy-9990</h2>
+    <p class="story-excerpt">Suporte Fone De Ouvido Torre Led Rítmica Luz Rgb Gamer Barra Com Sensor Musical Usb Tomate Msy-9990</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 89,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/suporte-controle-playstation-xbox-ps5-ps4-gamer-console-porta-controle-base-cont.html" data-search="suporte controle playstation xbox ps5 ps4 gamer console porta controle base controle gamer acessório gamer suporte controle playstation xbox ps5 ps4 gamer console porta controle base controle gamer acessório gamer" data-category="Controle e Acessórios de Console" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820m5-mt0dx1f9n30l06" alt="Suporte Controle PlayStation Xbox PS5 PS4 Gamer Console Porta Controle Base Controle Gamer Acessório Gamer"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Suporte Controle PlayStation Xbox PS5 PS4 Gamer Console Porta Controle Base Controle Gamer Acessório Gamer</h2>
+    <p class="story-excerpt">Suporte Controle PlayStation Xbox PS5 PS4 Gamer Console Porta Controle Base Controle Gamer Acessório Gamer</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 19,89</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/mini-mesa-branca-gamer-com-cadeira-para-sala-de-jogos-industrial-kit-com-escriva.html" data-search="mini mesa branca gamer com cadeira para sala de jogos industrial kit com escrivaninha + cadeira cadeira em 4 cores mini mesa branca gamer com cadeira para sala de jogos industrial kit com escrivaninha + cadeira cadeira em 4 cores" data-category="Cadeira e Mesa" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-lowzeo61vo369a" alt="Mini Mesa Branca Gamer Com Cadeira Para Sala de Jogos Industrial Kit com Escrivaninha + Cadeira Cadeira em 4 Cores"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Mini Mesa Branca Gamer Com Cadeira Para Sala de Jogos Industrial Kit com Escrivaninha + Cadeira Cadeira em 4 Cores</h2>
+    <p class="story-excerpt">Mini Mesa Branca Gamer Com Cadeira Para Sala de Jogos Industrial Kit com Escrivaninha + Cadeira Cadeira em 4 Cores</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 206,98</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/anzol-de-pesca-com-linha-dupla-anzol-duplo-equipamento-de-pesca-linha-de-iseni-p.html" data-search="anzol de pesca com linha dupla, anzol duplo, equipamento de pesca, linha de iseni, pesca de carpa, pesca de fundo, monta anzol de pesca com linha dupla, anzol duplo, equipamento de pesca, linha de iseni, pesca de carpa, pesca de fundo, monta" data-category="Linhas e Anzóis" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-825b6-mvdxj83r5ekle8" alt="Anzol de pesca com linha dupla, anzol duplo, equipamento de pesca, linha de iseni, pesca de carpa, pesca de fundo, monta"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Anzol de pesca com linha dupla, anzol duplo, equipamento de pesca, linha de iseni, pesca de carpa, pesca de fundo, monta</h2>
+    <p class="story-excerpt">Anzol de pesca com linha dupla, anzol duplo, equipamento de pesca, linha de iseni, pesca de carpa, pesca de fundo, monta</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 72,75</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/1-pcs-isca-de-pesca-wobbler-spinner-iscas-mini-colheres-artificial-baixo-duro-la.html" data-search="1 pçs isca de pesca wobbler spinner iscas mini colheres artificial baixo duro lantejoulas metal aço gancho enfrentar 1 pçs isca de pesca wobbler spinner iscas mini colheres artificial baixo duro lantejoulas metal aço gancho enfrentar" data-category="Iscas Artificiais" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-81zwv-mmzqsnyyiv4232" alt="1 Pçs Isca De Pesca Wobbler Spinner Iscas Mini Colheres Artificial Baixo Duro Lantejoulas Metal Aço Gancho Enfrentar"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>1 Pçs Isca De Pesca Wobbler Spinner Iscas Mini Colheres Artificial Baixo Duro Lantejoulas Metal Aço Gancho Enfrentar</h2>
+    <p class="story-excerpt">1 Pçs Isca De Pesca Wobbler Spinner Iscas Mini Colheres Artificial Baixo Duro Lantejoulas Metal Aço Gancho Enfrentar</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 2,58</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/vara-de-pesca-completa-de-1-8m-carretel-de-arrasto-maximo-de-10kg-resistente-e-d.html" data-search="vara de pesca completa de 1.8m + carretel de arrasto máximo de 10kg , resistente e dur vara de pesca completa de 1.8m + carretel de arrasto máximo de 10kg , resistente e dur" data-category="Vara e Molinete" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/cn-11134207-820l4-mqh19cm5143k1f" alt="Vara De Pesca Completa De 1.8M + Carretel De Arrasto Máximo De 10Kg , Resistente E Dur"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Vara De Pesca Completa De 1.8M + Carretel De Arrasto Máximo De 10Kg , Resistente E Dur</h2>
+    <p class="story-excerpt">Vara De Pesca Completa De 1.8M + Carretel De Arrasto Máximo De 10Kg , Resistente E Dur</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 39,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/160cm-guarda-sol-2-1m-grande-guarda-chuva-patio-guarda-sol-praia-barraca-ao-ar-l.html" data-search="160cm guarda-sol 2.1m grande guarda-chuva pátio guarda-sol praia barraca ao ar livre impressão logotipo promoção de publ 160cm guarda-sol 2.1m grande guarda-chuva pátio guarda-sol praia barraca ao ar livre impressão logotipo promoção de publ" data-category="Cadeira, Guarda-sol &amp; Cooler" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-82597-mugle3jq84qv58" alt="160cm guarda-sol 2.1m grande guarda-chuva pátio guarda-sol praia barraca ao ar livre impressão logotipo promoção de publ"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>160cm guarda-sol 2.1m grande guarda-chuva pátio guarda-sol praia barraca ao ar livre impressão logotipo promoção de publ</h2>
+    <p class="story-excerpt">160cm guarda-sol 2.1m grande guarda-chuva pátio guarda-sol praia barraca ao ar livre impressão logotipo promoção de publ</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 116,85</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/estojo-organizador-caixa-ferramentas-parafusos-caixa-para-pesca-anzois-e-iscas-c.html" data-search="estojo organizador caixa ferramentas parafusos caixa para pesca anzóis e iscas caixa para aviamentos estojo organizador caixa ferramentas parafusos caixa para pesca anzóis e iscas caixa para aviamentos" data-category="Caixas e Organizadores" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mhw9fgdt2dxf95" alt="Estojo Organizador Caixa Ferramentas Parafusos Caixa para Pesca anzóis e iscas Caixa para Aviamentos"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Estojo Organizador Caixa Ferramentas Parafusos Caixa para Pesca anzóis e iscas Caixa para Aviamentos</h2>
+    <p class="story-excerpt">Estojo Organizador Caixa Ferramentas Parafusos Caixa para Pesca anzóis e iscas Caixa para Aviamentos</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 19,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/cs-match-wargame-tcm-airsoft-chest-rig-colete-tatico-bolsa-de-revista-coldre-pac.html" data-search="cs match wargame tcm airsoft chest rig – colete tático , bolsa de revista , coldre , pacote de cintura do sistema molle cs match wargame tcm airsoft chest rig – colete tático , bolsa de revista , coldre , pacote de cintura do sistema molle" data-category="Airsoft" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-825an-mu8q2vwo1ekm95" alt="CS Match Wargame TCM Airsoft Chest Rig – Colete Tático , Bolsa De Revista , Coldre , Pacote De Cintura Do Sistema MOLLE"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>CS Match Wargame TCM Airsoft Chest Rig – Colete Tático , Bolsa De Revista , Coldre , Pacote De Cintura Do Sistema MOLLE</h2>
+    <p class="story-excerpt">CS Match Wargame TCM Airsoft Chest Rig – Colete Tático , Bolsa De Revista , Coldre , Pacote De Cintura Do Sistema MOLLE</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 152,59</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/colete-tatico-masculino-com-bolsos-colete-para-equipamento-de-fotografo-jaqueta-.html" data-search="colete tático masculino com bolsos, colete para equipamento de fotógrafo, jaqueta de trabalho sem mangas, tecido m, mode colete tático masculino com bolsos, colete para equipamento de fotógrafo, jaqueta de trabalho sem mangas, tecido m, mode" data-category="Tático" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-825bd-mukpn439emthc2" alt="Colete tático masculino com bolsos, colete para equipamento de fotógrafo, jaqueta de trabalho sem mangas, tecido M, mode"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Colete tático masculino com bolsos, colete para equipamento de fotógrafo, jaqueta de trabalho sem mangas, tecido M, mode</h2>
+    <p class="story-excerpt">Colete tático masculino com bolsos, colete para equipamento de fotógrafo, jaqueta de trabalho sem mangas, tecido M, mode</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 125,55</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/luva-tatica-meio-dedo-moto-bike-antiderrapante-tamanho-g.html" data-search="luva tática meio dedo moto bike antiderrapante tamanho g luva tática meio dedo moto bike antiderrapante tamanho g" data-category="Tático" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134201-820l8-mqx7x3icssnbe1" alt="Luva Tática Meio Dedo Moto Bike Antiderrapante Tamanho G"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Luva Tática Meio Dedo Moto Bike Antiderrapante Tamanho G</h2>
+    <p class="story-excerpt">Luva Tática Meio Dedo Moto Bike Antiderrapante Tamanho G</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 18</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/balaclava-touca-ninja-motociclista-termica-moto-ciclismo-frio-vento-tatica-bike-.html" data-search="balaclava touca ninja motociclista térmica moto ciclismo frio vento tática bike capacete sol poeira preta balaclava touca ninja motociclista térmica moto ciclismo frio vento tática bike capacete sol poeira preta" data-category="Tático" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lh-mtjyy5yis7pf1d" alt="Balaclava Touca Ninja Motociclista Térmica Moto Ciclismo Frio Vento Tática Bike Capacete Sol Poeira Preta"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Balaclava Touca Ninja Motociclista Térmica Moto Ciclismo Frio Vento Tática Bike Capacete Sol Poeira Preta</h2>
+    <p class="story-excerpt">Balaclava Touca Ninja Motociclista Térmica Moto Ciclismo Frio Vento Tática Bike Capacete Sol Poeira Preta</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 15,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-joelheira-e-cotoveleira-tatica-militar-operacional-airsoft-capa-de-protecao-.html" data-search="kit joelheira e cotoveleira tatica militar operacional airsoft capa de proteção esportiva para trabalho/patinação kit joelheira e cotoveleira tatica militar operacional airsoft capa de proteção esportiva para trabalho/patinação" data-category="Tático" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-m0qe8vu0w48xa6" alt="Kit Joelheira E Cotoveleira Tatica Militar operacional Airsoft Capa De Proteção Esportiva Para Trabalho/Patinação"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit Joelheira E Cotoveleira Tatica Militar operacional Airsoft Capa De Proteção Esportiva Para Trabalho/Patinação</h2>
+    <p class="story-excerpt">Kit Joelheira E Cotoveleira Tatica Militar operacional Airsoft Capa De Proteção Esportiva Para Trabalho/Patinação</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 49</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/luva-tatica-meio-dedo-motoqueiro-ciclismo-airsoft-militar-moto-bike-paintball-pr.html" data-search="luva tática meio dedo motoqueiro ciclismo airsoft militar moto bike paintball proteção luva tática meio dedo motoqueiro ciclismo airsoft militar moto bike paintball proteção" data-category="Tático" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-82587-mtohbuqgeyv7c8" alt="Luva Tática Meio Dedo Motoqueiro Ciclismo Airsoft Militar Moto Bike Paintball Proteção"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Luva Tática Meio Dedo Motoqueiro Ciclismo Airsoft Militar Moto Bike Paintball Proteção</h2>
+    <p class="story-excerpt">Luva Tática Meio Dedo Motoqueiro Ciclismo Airsoft Militar Moto Bike Paintball Proteção</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 21,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/luvas-militares-taticas-masculinas-anti-skid-respiraveis-combate-paintball-ativi.html" data-search="luvas militares táticas masculinas anti-skid respiráveis combate paintball atividades externas tamanho único luvas militares táticas masculinas anti-skid respiráveis combate paintball atividades externas tamanho único" data-category="Tático" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820ll-mqfurx16axvl33" alt="Luvas Militares Táticas Masculinas Anti-Skid Respiráveis Combate Paintball Atividades Externas Tamanho Único"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Luvas Militares Táticas Masculinas Anti-Skid Respiráveis Combate Paintball Atividades Externas Tamanho Único</h2>
+    <p class="story-excerpt">Luvas Militares Táticas Masculinas Anti-Skid Respiráveis Combate Paintball Atividades Externas Tamanho Único</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 21,98</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/luva-tatica-meio-dedo-para-motociclistas-motoqueiros-protecao-ultra-resistente.html" data-search="luva tática meio dedo para motociclistas motoqueiros proteção ultra resistente luva tática meio dedo para motociclistas motoqueiros proteção ultra resistente" data-category="Tático" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mg81ah3vib5z25" alt="Luva Tática Meio Dedo para Motociclistas Motoqueiros Proteção Ultra Resistente"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Luva Tática Meio Dedo para Motociclistas Motoqueiros Proteção Ultra Resistente</h2>
+    <p class="story-excerpt">Luva Tática Meio Dedo para Motociclistas Motoqueiros Proteção Ultra Resistente</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 18,98</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/camapet-para-porte-medio-caminha-pet-cama-pet-com-ziper-caminha-lavavel-cama-de-.html" data-search="camapet para porte medio caminha pet cama pet com ziper caminha lavavel  cama de gato cama pet confortavel camapet para porte medio caminha pet cama pet com ziper caminha lavavel  cama de gato cama pet confortavel" data-category="Conforto" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820mb-mswmh0uwbtvrb1" alt="camapet para porte medio caminha pet cama pet com ziper caminha lavavel  cama de gato cama pet confortavel"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>camapet para porte medio caminha pet cama pet com ziper caminha lavavel  cama de gato cama pet confortavel</h2>
+    <p class="story-excerpt">camapet para porte medio caminha pet cama pet com ziper caminha lavavel  cama de gato cama pet confortavel</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 35</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-1-000-elastico-pet-shop-silicone-colorido-grossinho-cabelo-infantil-pulseira.html" data-search="kit 1.000 elástico pet shop silicone colorido grossinho cabelo infantil pulseira penteado banho e tosa kit 1.000 elástico pet shop silicone colorido grossinho cabelo infantil pulseira penteado banho e tosa" data-category="Banho &amp; Tosa em Casa" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-mby8gsbpyeuf7f" alt="Kit 1.000 Elástico Pet Shop Silicone Colorido Grossinho Cabelo Infantil Pulseira Penteado Banho e Tosa"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit 1.000 Elástico Pet Shop Silicone Colorido Grossinho Cabelo Infantil Pulseira Penteado Banho e Tosa</h2>
+    <p class="story-excerpt">Kit 1.000 Elástico Pet Shop Silicone Colorido Grossinho Cabelo Infantil Pulseira Penteado Banho e Tosa</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 22,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/coleira-peitoral-cachorro-e-gato-conjunto-de-guia-coleira-tipo-colete-para-pet-p.html" data-search="coleira peitoral cachorro e gato, conjunto de guia + coleira tipo colete para pet pequenos e médios coleira peitoral cachorro e gato, conjunto de guia + coleira tipo colete para pet pequenos e médios" data-category="Passeio" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lz-mrz0ejbncdtxe1" alt="Coleira Peitoral Cachorro E Gato, Conjunto De Guia + Coleira Tipo Colete Para Pet Pequenos E Médios"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Coleira Peitoral Cachorro E Gato, Conjunto De Guia + Coleira Tipo Colete Para Pet Pequenos E Médios</h2>
+    <p class="story-excerpt">Coleira Peitoral Cachorro E Gato, Conjunto De Guia + Coleira Tipo Colete Para Pet Pequenos E Médios</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 13,19</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/disco-de-corte-diamantado-turbo-disco-de-serra-marmore-ceramica-parede-pedra-reb.html" data-search="disco de corte diamantado turbo disco de serra mármore cerâmica parede pedra reboco concreto disco corte esmerilhadeira disco de corte diamantado turbo disco de serra mármore cerâmica parede pedra reboco concreto disco corte esmerilhadeira" data-category="Consumíveis (Recompra)" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rdwl-m0m1jh6xevpge4" alt="Disco De Corte Diamantado Turbo Disco De Serra Mármore Cerâmica Parede Pedra Reboco Concreto Disco Corte Esmerilhadeira"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Disco De Corte Diamantado Turbo Disco De Serra Mármore Cerâmica Parede Pedra Reboco Concreto Disco Corte Esmerilhadeira</h2>
+    <p class="story-excerpt">Disco De Corte Diamantado Turbo Disco De Serra Mármore Cerâmica Parede Pedra Reboco Concreto Disco Corte Esmerilhadeira</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 11,6</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/chave-de-fenda-furadeira-eletrica-21v-chave-de-fenda-eletrica-ferramentas-eletri.html" data-search="chave de fenda furadeira elétrica 21v chave de fenda elétrica ferramentas elétricas  manutenção de furadeiras manuais chave de fenda furadeira elétrica 21v chave de fenda elétrica ferramentas elétricas  manutenção de furadeiras manuais" data-category="Elétricas Portáteis" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lm-mscidm4yivwk9f" alt="chave de fenda Furadeira elétrica 21v chave de fenda elétrica ferramentas elétricas  manutenção de furadeiras manuais"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>chave de fenda Furadeira elétrica 21v chave de fenda elétrica ferramentas elétricas  manutenção de furadeiras manuais</h2>
+    <p class="story-excerpt">chave de fenda Furadeira elétrica 21v chave de fenda elétrica ferramentas elétricas  manutenção de furadeiras manuais</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 169</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/tubo-marrom-60mm-soldavel-1-metro-para-instalacao-hidraulica-residencial-e-comer.html" data-search="tubo marrom 60mm soldável 1 metro , para  instalação hidráulica residencial e comercial. tubo marrom 60mm soldável 1 metro , para  instalação hidráulica residencial e comercial." data-category="Elétrica &amp; Hidráulica" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-m8oszuxsgdchae" alt="TUBO MARROM 60MM SOLDÁVEL 1 METRO , PARA  INSTALAÇÃO HIDRÁULICA RESIDENCIAL E COMERCIAL."></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>TUBO MARROM 60MM SOLDÁVEL 1 METRO , PARA  INSTALAÇÃO HIDRÁULICA RESIDENCIAL E COMERCIAL.</h2>
+    <p class="story-excerpt">TUBO MARROM 60MM SOLDÁVEL 1 METRO , PARA  INSTALAÇÃO HIDRÁULICA RESIDENCIAL E COMERCIAL.</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 35,7</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/nivel-laser-profissional-360o-giratorio-com-tripe-nivelador-multifuncional-piso-.html" data-search="nível laser profissional 360º giratorio com tripé nivelador multifuncional  piso teto 5 modos-envio imediato nível laser profissional 360º giratorio com tripé nivelador multifuncional  piso teto 5 modos-envio imediato" data-category="Medição &amp; Nivelamento" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-81zw7-mmtaa6p5jnra09" alt="Nível Laser Profissional 360º Giratorio Com Tripé Nivelador Multifuncional  Piso Teto 5 Modos-envio imediato"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Nível Laser Profissional 360º Giratorio Com Tripé Nivelador Multifuncional  Piso Teto 5 Modos-envio imediato</h2>
+    <p class="story-excerpt">Nível Laser Profissional 360º Giratorio Com Tripé Nivelador Multifuncional  Piso Teto 5 Modos-envio imediato</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 45</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/jogo-de-chave-canhao-7-unidades-profissional-aco-cromo-vanadio-5-a-12-cabo-resis.html" data-search="jogo de chave canhão 7 unidades profissional aço cromo vanádio 5 a 12 cabo resistente kit 7 manual jogo de chave canhão 7 unidades profissional aço cromo vanádio 5 a 12 cabo resistente kit 7 manual" data-category="Jogos e Ferramentas Manuais" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7ren4-m92fcgmlyr89a3" alt="Jogo de Chave Canhão 7 Unidades Profissional Aço Cromo Vanádio 5 a 12 Cabo Resistente Kit 7 Manual"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Jogo de Chave Canhão 7 Unidades Profissional Aço Cromo Vanádio 5 a 12 Cabo Resistente Kit 7 Manual</h2>
+    <p class="story-excerpt">Jogo de Chave Canhão 7 Unidades Profissional Aço Cromo Vanádio 5 a 12 Cabo Resistente Kit 7 Manual</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 29,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/novo-rack-de-utensilios-de-cozinha-rack-de-armazenamento-de-utensilios-de-mesa-d.html" data-search="novo rack de utensílios de cozinha, rack de armazenamento de utensílios de mesa domésticos e utensílios de cozinha, rack novo rack de utensílios de cozinha, rack de armazenamento de utensílios de mesa domésticos e utensílios de cozinha, rack" data-category="Cozinha &amp; Utensílios" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-8259n-mvfrvah8yp6y06" alt="Novo rack de utensílios de cozinha, rack de armazenamento de utensílios de mesa domésticos e utensílios de cozinha, rack"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Novo rack de utensílios de cozinha, rack de armazenamento de utensílios de mesa domésticos e utensílios de cozinha, rack</h2>
+    <p class="story-excerpt">Novo rack de utensílios de cozinha, rack de armazenamento de utensílios de mesa domésticos e utensílios de cozinha, rack</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 212,22</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/conjunto-de-utensilios-de-cozinha-de-silicone-5-pecas-pa-batedor-de-ovos-pa-anti.html" data-search="conjunto de utensílios de cozinha de silicone 5 peças pá batedor de ovos pá antiaderente  conjunto de utensílios de cozinha com utensílios de cozinha conjunto de utensílios de cozinha de silicone 5 peças pá batedor de ovos pá antiaderente  conjunto de utensílios de cozinha com utensílios de cozinha" data-category="Cozinha &amp; Utensílios" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134202-7rdw4-lzk1otof65fr9f" alt="Conjunto de utensílios de cozinha de silicone 5 peças pá batedor de ovos pá antiaderente  conjunto de utensílios de cozinha com utensílios de cozinha"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Conjunto de utensílios de cozinha de silicone 5 peças pá batedor de ovos pá antiaderente  conjunto de utensílios de cozinha com utensílios de cozinha</h2>
+    <p class="story-excerpt">Conjunto de utensílios de cozinha de silicone 5 peças pá batedor de ovos pá antiaderente  conjunto de utensílios de cozinha com utensílios de cozinha</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 67,63</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/sapateira-4-ou-5-andares-multiuso-desmontavel-organizadora-multiuso-sapatos-livr.html" data-search="sapateira 4 ou 5 andares multiuso desmontável organizadora multiuso sapatos livros brinquedos sapateira 4 ou 5 andares multiuso desmontável organizadora multiuso sapatos livros brinquedos" data-category="Organização" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-m275pnv5hbnq94" alt="Sapateira 4 ou 5 Andares Multiuso Desmontável Organizadora Multiuso Sapatos Livros Brinquedos"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Sapateira 4 ou 5 Andares Multiuso Desmontável Organizadora Multiuso Sapatos Livros Brinquedos</h2>
+    <p class="story-excerpt">Sapateira 4 ou 5 Andares Multiuso Desmontável Organizadora Multiuso Sapatos Livros Brinquedos</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 19,98</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/luminaria-solar-quarto-mesa-colorida-led-barata-entrega-rapida-garantia.html" data-search="luminaria solar quarto mesa colorida led barata entrega rápida garantia luminaria solar quarto mesa colorida led barata entrega rápida garantia" data-category="Iluminação &amp; Decor Barata" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rdww-mchvmtkgm9ir47" alt="Luminaria Solar Quarto Mesa Colorida Led Barata Entrega Rápida Garantia"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Luminaria Solar Quarto Mesa Colorida Led Barata Entrega Rápida Garantia</h2>
+    <p class="story-excerpt">Luminaria Solar Quarto Mesa Colorida Led Barata Entrega Rápida Garantia</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 81,07</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/whey-ultra-protein-refil-900g-15g-proteina-por-dose-ftw.html" data-search="whey ultra protein refil 900g 15g proteína por dose - ftw whey ultra protein refil 900g 15g proteína por dose - ftw" data-category="Suplementos" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81ztc-mj9xdvlpne2ue8" alt="Whey Ultra Protein Refil 900g 15g Proteína por Dose - FTW"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Whey Ultra Protein Refil 900g 15g Proteína por Dose - FTW</h2>
+    <p class="story-excerpt">Whey Ultra Protein Refil 900g 15g Proteína por Dose - FTW</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 62,95</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/rolo-miofascial-unid-em-epp-para-massagem-muscular-e-liberacao-miofascial-acesso.html" data-search="rolo miofascial unid em epp para massagem muscular e liberação miofascial, acessório fitness para treino e academia rolo miofascial unid em epp para massagem muscular e liberação miofascial, acessório fitness para treino e academia" data-category="Recuperação" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lh-mvhp4yy2qha903" alt="Rolo Miofascial Unid em EPP para Massagem Muscular e Liberação Miofascial, Acessório Fitness para Treino e Academia"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Rolo Miofascial Unid em EPP para Massagem Muscular e Liberação Miofascial, Acessório Fitness para Treino e Academia</h2>
+    <p class="story-excerpt">Rolo Miofascial Unid em EPP para Massagem Muscular e Liberação Miofascial, Acessório Fitness para Treino e Academia</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 48,14</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/tenis-o2x-feminino-esportivo-confortavel-leve-treino-caminhada-fitness.html" data-search="tênis o2x feminino esportivo confortável leve treino caminhada fitness tênis o2x feminino esportivo confortável leve treino caminhada fitness" data-category="Vestuário &amp; Calçado" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820mc-mo0j5ap2qi2p7f" alt="Tênis O2x Feminino Esportivo Confortável Leve Treino Caminhada Fitness"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Tênis O2x Feminino Esportivo Confortável Leve Treino Caminhada Fitness</h2>
+    <p class="story-excerpt">Tênis O2x Feminino Esportivo Confortável Leve Treino Caminhada Fitness</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 34,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/amazfit-active-2-relogio-inteligente-2026-novo-t2-pro-bluetooth-chamada-smartwat.html" data-search="amazfit active 2 relógio inteligente 2026 novo t2 pro bluetooth chamada smartwatch para homens mulheres à prova d&#x27;água amazfit active 2 relógio inteligente 2026 novo t2 pro bluetooth chamada smartwatch para homens mulheres à prova d&#x27;água" data-category="Monitoramento" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134301-824gh-meo7h5w9zi8588" alt="Amazfit Active 2 Relógio Inteligente 2026 Novo T2 Pro Bluetooth Chamada Smartwatch Para Homens Mulheres À Prova D'água"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Amazfit Active 2 Relógio Inteligente 2026 Novo T2 Pro Bluetooth Chamada Smartwatch Para Homens Mulheres À Prova D'água</h2>
+    <p class="story-excerpt">Amazfit Active 2 Relógio Inteligente 2026 Novo T2 Pro Bluetooth Chamada Smartwatch Para Homens Mulheres À Prova D'água</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 72,5</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/luva-para-treino-academia-crossfit-masculino-feminino-para-musculacao-pegar-peso.html" data-search="luva para treino academia crossfit  masculino/feminino
+
+ para musculação pegar peso em academia malhação luva para treino academia crossfit  masculino/feminino
+
+ para musculação pegar peso em academia malhação" data-category="Acessórios de Treino" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rdvl-mbwk8lm3avkm9e" alt="Luva Para Treino Academia CrossFit  Masculino/Feminino
+
+ Para Musculação Pegar Peso Em Academia Malhação"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Luva Para Treino Academia CrossFit  Masculino/Feminino
+
+ Para Musculação Pegar Peso Em Academia Malhação</h2>
+    <p class="story-excerpt">Luva Para Treino Academia CrossFit  Masculino/Feminino
+
+ Para Musculação Pegar Peso Em Academia Malhação</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 17,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/colchao-baby-infantil-130x60-espuma-d18-liso-aconhegante-antiacaro-berco-chiquei.html" data-search="colchão baby infantil 130x60 espuma d18 liso aconhegante antiácaro berço chiqueirinho minicama despumalar colchão baby infantil 130x60 espuma d18 liso aconhegante antiácaro berço chiqueirinho minicama despumalar" data-category="Sono &amp; Segurança" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lt-mq6pwggw543lf7" alt="Colchão Baby Infantil 130x60 Espuma D18 Liso Aconhegante Antiácaro Berço Chiqueirinho Minicama DESPUMALAR"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Colchão Baby Infantil 130x60 Espuma D18 Liso Aconhegante Antiácaro Berço Chiqueirinho Minicama DESPUMALAR</h2>
+    <p class="story-excerpt">Colchão Baby Infantil 130x60 Espuma D18 Liso Aconhegante Antiácaro Berço Chiqueirinho Minicama DESPUMALAR</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 99,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/bebe-menina-primeiro-walker-sapatos-sola-macia-couro-do-plutonio-berco-antiderra.html" data-search="bebê menina primeiro walker sapatos sola macia couro do plutônio berço antiderrapante arco princesa infantil criança rec bebê menina primeiro walker sapatos sola macia couro do plutônio berço antiderrapante arco princesa infantil criança rec" data-category="Sono &amp; Segurança" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134301-822y4-mi5cl0z8zj7m83" alt="Bebê Menina Primeiro Walker Sapatos Sola Macia Couro Do Plutônio Berço Antiderrapante Arco Princesa Infantil Criança Rec"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Bebê Menina Primeiro Walker Sapatos Sola Macia Couro Do Plutônio Berço Antiderrapante Arco Princesa Infantil Criança Rec</h2>
+    <p class="story-excerpt">Bebê Menina Primeiro Walker Sapatos Sola Macia Couro Do Plutônio Berço Antiderrapante Arco Princesa Infantil Criança Rec</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 22,13</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-2-mantas-bebe-cobertor-macia-quentinha-enxoval-maternidade-menor-preco.html" data-search="kit 2 mantas bebê cobertor macia quentinha enxoval maternidade menor preço kit 2 mantas bebê cobertor macia quentinha enxoval maternidade menor preço" data-category="Enxoval &amp; Roupinha" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820l6-mw8m1cq8pqteae" alt="Kit 2 Mantas Bebê Cobertor Macia Quentinha Enxoval Maternidade Menor Preço"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit 2 Mantas Bebê Cobertor Macia Quentinha Enxoval Maternidade Menor Preço</h2>
+    <p class="story-excerpt">Kit 2 Mantas Bebê Cobertor Macia Quentinha Enxoval Maternidade Menor Preço</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 29,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/12-a-36-massinha-argila-pula-pula-de-e-v-a-super-leve-3-ferramentas-brinde-brinq.html" data-search="12 a 36 massinha argila pula pula de e.v.a super leve + 3 ferramentas brinde brinquedos educativos 12 a 36 massinha argila pula pula de e.v.a super leve + 3 ferramentas brinde brinquedos educativos" data-category="Brinquedos de Estímulo" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-824gg-mpp6plwhefprbb" alt="12 a 36 Massinha Argila Pula Pula de E.V.A Super Leve + 3 Ferramentas Brinde Brinquedos Educativos"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>12 a 36 Massinha Argila Pula Pula de E.V.A Super Leve + 3 Ferramentas Brinde Brinquedos Educativos</h2>
+    <p class="story-excerpt">12 a 36 Massinha Argila Pula Pula de E.V.A Super Leve + 3 Ferramentas Brinde Brinquedos Educativos</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 15,54</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-sintra-fast-500ml-vonixx-v-mol-500ml-vonixx-intense-500ml-vonixx-v-floc-500m.html" data-search="kit sintra fast 500ml vonixx v-mol 500ml vonixx intense 500ml vonixx v-floc 500ml vonixx e acessórios karbox kit sintra fast 500ml vonixx v-mol 500ml vonixx intense 500ml vonixx v-floc 500ml vonixx e acessórios karbox" data-category="Lava Autos" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-8258j-mslnbngrgb9k44" alt="Kit Sintra Fast 500ml Vonixx V-Mol 500ml Vonixx Intense 500ml Vonixx V-Floc 500ml Vonixx e Acessórios Karbox"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit Sintra Fast 500ml Vonixx V-Mol 500ml Vonixx Intense 500ml Vonixx V-Floc 500ml Vonixx e Acessórios Karbox</h2>
+    <p class="story-excerpt">Kit Sintra Fast 500ml Vonixx V-Mol 500ml Vonixx Intense 500ml Vonixx V-Floc 500ml Vonixx e Acessórios Karbox</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 138,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/limpador-de-couro-higicouro-vonixx-hidracouro-vonixx-intense-vonixx-restaurax-vo.html" data-search="limpador de couro higicouro vonixx + hidracouro vonixx + intense vonixx + restaurax vonixx + toalha e aplicador vonixx limpador de couro higicouro vonixx + hidracouro vonixx + intense vonixx + restaurax vonixx + toalha e aplicador vonixx" data-category="Lava Autos" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/607f33ac1ae4a260e6281f4e1a436d40" alt="Limpador de Couro Higicouro Vonixx + Hidracouro Vonixx + Intense Vonixx + Restaurax Vonixx + Toalha e Aplicador Vonixx"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Limpador de Couro Higicouro Vonixx + Hidracouro Vonixx + Intense Vonixx + Restaurax Vonixx + Toalha e Aplicador Vonixx</h2>
+    <p class="story-excerpt">Limpador de Couro Higicouro Vonixx + Hidracouro Vonixx + Intense Vonixx + Restaurax Vonixx + Toalha e Aplicador Vonixx</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 167,01</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-limpador-couro-higicouro-e-hidratante-hidracouro-vonixx-rejuvex-vonixx-resta.html" data-search="kit limpador couro higicouro e hidratante hidracouro vonixx  + rejuvex vonixx + restaurax vonixx e sintra fast vonixx kit limpador couro higicouro e hidratante hidracouro vonixx  + rejuvex vonixx + restaurax vonixx e sintra fast vonixx" data-category="Lava Autos" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/7b8475cb071aa3e5a022dff38a7f23b1" alt="Kit Limpador Couro Higicouro e Hidratante Hidracouro Vonixx  + Rejuvex Vonixx + Restaurax Vonixx e Sintra Fast Vonixx"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit Limpador Couro Higicouro e Hidratante Hidracouro Vonixx  + Rejuvex Vonixx + Restaurax Vonixx e Sintra Fast Vonixx</h2>
+    <p class="story-excerpt">Kit Limpador Couro Higicouro e Hidratante Hidracouro Vonixx  + Rejuvex Vonixx + Restaurax Vonixx e Sintra Fast Vonixx</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 193,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/limpa-couro-higicouro-vonixx-hidracouro-vonixx-sintra-pro-vonixx-intense-vonixx-.html" data-search="limpa couro higicouro vonixx + hidracouro vonixx + sintra pro vonixx + intense vonixx + toalha e aplicador detailer limpa couro higicouro vonixx + hidracouro vonixx + sintra pro vonixx + intense vonixx + toalha e aplicador detailer" data-category="Lava Autos" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/57db4a8a7c02af155311ac4e9b6adab6" alt="Limpa Couro Higicouro Vonixx + Hidracouro Vonixx + Sintra Pro Vonixx + Intense Vonixx + Toalha e Aplicador Detailer"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Limpa Couro Higicouro Vonixx + Hidracouro Vonixx + Sintra Pro Vonixx + Intense Vonixx + Toalha e Aplicador Detailer</h2>
+    <p class="story-excerpt">Limpa Couro Higicouro Vonixx + Hidracouro Vonixx + Sintra Pro Vonixx + Intense Vonixx + Toalha e Aplicador Detailer</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 152,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/2-pcs-clipe-de-cinto-de-seguranca-do-carro-anti-skid-fivela-conforto-limitador-f.html" data-search="2 pçs clipe de cinto de segurança do carro anti-skid fivela conforto limitador fixo moda 4 cores abs para interior 2 pçs clipe de cinto de segurança do carro anti-skid fivela conforto limitador fixo moda 4 cores abs para interior" data-category="Interior &amp; Conforto" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7raua-maaxrxwqvfp08a" alt="2 Pçs Clipe De Cinto De Segurança Do Carro Anti-skid Fivela Conforto Limitador Fixo Moda 4 Cores ABS Para Interior"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>2 Pçs Clipe De Cinto De Segurança Do Carro Anti-skid Fivela Conforto Limitador Fixo Moda 4 Cores ABS Para Interior</h2>
+    <p class="story-excerpt">2 Pçs Clipe De Cinto De Segurança Do Carro Anti-skid Fivela Conforto Limitador Fixo Moda 4 Cores ABS Para Interior</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 11,16</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/carregador-portatil-inducao-para-sem-fio-bateria-carga-3000-5000-10000mah.html" data-search="carregador portátil indução para sem fio bateria carga 3000/5000/10000mah carregador portátil indução para sem fio bateria carga 3000/5000/10000mah" data-category="Energia &amp; Cabos" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mhpueqwbzs3me6" alt="Carregador Portátil Indução para Sem fio Bateria Carga 3000/5000/10000mAh"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Carregador Portátil Indução para Sem fio Bateria Carga 3000/5000/10000mAh</h2>
+    <p class="story-excerpt">Carregador Portátil Indução para Sem fio Bateria Carga 3000/5000/10000mAh</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 28,98</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/h-maston-f917-fone-de-ouvido-bluetooth-sem-fio-fone-sem-fio-bluetooth-fone-bluet.html" data-search="h&#x27;maston f917 fone de ouvido bluetooth sem fio fone sem fio bluetooth fone bluetooth sem fio fone de ouvido sem fio h&#x27;maston f917 fone de ouvido bluetooth sem fio fone sem fio bluetooth fone bluetooth sem fio fone de ouvido sem fio" data-category="Áudio" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820la-msf82t9pmryee7" alt="H'MASTON F917 Fone De Ouvido Bluetooth Sem Fio Fone Sem Fio Bluetooth Fone Bluetooth Sem Fio Fone De Ouvido Sem Fio"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>H'MASTON F917 Fone De Ouvido Bluetooth Sem Fio Fone Sem Fio Bluetooth Fone Bluetooth Sem Fio Fone De Ouvido Sem Fio</h2>
+    <p class="story-excerpt">H'MASTON F917 Fone De Ouvido Bluetooth Sem Fio Fone Sem Fio Bluetooth Fone Bluetooth Sem Fio Fone De Ouvido Sem Fio</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 59,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/t900-ultra-smartwatch-relogio-inteligente-prova-bluetooth-monitoramento-de-saude.html" data-search="t900 ultra smartwatch relógio inteligente prova bluetooth monitoramento de saúde exercício contagem nfc t900 ultra smartwatch relógio inteligente prova bluetooth monitoramento de saúde exercício contagem nfc" data-category="Vestível" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mfffhm1n60p1be" alt="T900 Ultra Smartwatch Relógio Inteligente Prova Bluetooth Monitoramento De Saúde Exercício Contagem NFC"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>T900 Ultra Smartwatch Relógio Inteligente Prova Bluetooth Monitoramento De Saúde Exercício Contagem NFC</h2>
+    <p class="story-excerpt">T900 Ultra Smartwatch Relógio Inteligente Prova Bluetooth Monitoramento De Saúde Exercício Contagem NFC</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 49,8</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/cabo-adaptador-otg-3-0-tipo-c-pendrive-para-celular-tablet-usb-femea-escolha-seu.html" data-search="cabo adaptador otg 3.0 tipo c pendrive para celular tablet usb fêmea - escolha seu kit cabo adaptador otg 3.0 tipo c pendrive para celular tablet usb fêmea - escolha seu kit" data-category="Armazenamento" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81ztc-mkil673kq3gg2d" alt="Cabo Adaptador Otg 3.0 Tipo C Pendrive Para Celular Tablet Usb Fêmea - Escolha Seu Kit"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Cabo Adaptador Otg 3.0 Tipo C Pendrive Para Celular Tablet Usb Fêmea - Escolha Seu Kit</h2>
+    <p class="story-excerpt">Cabo Adaptador Otg 3.0 Tipo C Pendrive Para Celular Tablet Usb Fêmea - Escolha Seu Kit</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 12,76</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/smart-hub-e-smart-botao-positivo-casa-inteligente-bluetooth-3-botoes-com-funcoes.html" data-search="smart hub e smart botão positivo casa inteligente - bluetooth - 3 botões com funções programáveis - 2 baterias cr2032 smart hub e smart botão positivo casa inteligente - bluetooth - 3 botões com funções programáveis - 2 baterias cr2032" data-category="Casa Inteligente" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-825ax-mqwctut1t14ya8" alt="Smart Hub e Smart Botão Positivo Casa Inteligente - Bluetooth - 3 Botões com Funções Programáveis - 2 Baterias CR2032"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Smart Hub e Smart Botão Positivo Casa Inteligente - Bluetooth - 3 Botões com Funções Programáveis - 2 Baterias CR2032</h2>
+    <p class="story-excerpt">Smart Hub e Smart Botão Positivo Casa Inteligente - Bluetooth - 3 Botões com Funções Programáveis - 2 Baterias CR2032</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 262,11</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/escova-alisador-de-cabelo-multifuncional-modelador-de-barba-eletrica-alisador-de.html" data-search="escova alisador de cabelo multifuncional, modelador de barba elétrica, alisador de cabelo hair straightener comb xsd-910 super promoção top escova alisadora anion hair pro 3 em 1 , secador, chapinha e modelador de cachos bivolt escova alisador de cabelo multifuncional, modelador de barba elétrica, alisador de cabelo hair straightener comb xsd-910 super promoção top escova alisadora anion hair pro 3 em 1 , secador, chapinha e modelador de cachos bivolt" data-category="Ferramentas de Cabelo" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rcc7-lsn0cphy5v5276" alt="Escova Alisador De Cabelo Multifuncional, Modelador De Barba Elétrica, Alisador De Cabelo Hair Straightener Comb XSD-910 Super Promoção Top Escova Alisadora Anion Hair Pro 3 Em 1 , Secador, Chapinha E Modelador De Cachos Bivolt"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Escova Alisador De Cabelo Multifuncional, Modelador De Barba Elétrica, Alisador De Cabelo Hair Straightener Comb XSD-910 Super Promoção Top Escova Alisadora Anion Hair Pro 3 Em 1 , Secador, Chapinha E Modelador De Cachos Bivolt</h2>
+    <p class="story-excerpt">Escova Alisador De Cabelo Multifuncional, Modelador De Barba Elétrica, Alisador De Cabelo Hair Straightener Comb XSD-910 Super Promoção Top Escova Alisadora Anion Hair Pro 3 Em 1 , Secador, Chapinha E Modelador De Cachos Bivolt</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 28,8</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-agenda-de-salao-comandas-cabeleireira-manicure-e-depilacao.html" data-search="kit agenda de salão + comandas cabeleireira, manicure e depilação kit agenda de salão + comandas cabeleireira, manicure e depilação" data-category="Unhas &amp; Depilação" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820ld-mpps6fyiixhe0c" alt="Kit Agenda de Salão + comandas cabeleireira, manicure e depilação"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit Agenda de Salão + comandas cabeleireira, manicure e depilação</h2>
+    <p class="story-excerpt">Kit Agenda de Salão + comandas cabeleireira, manicure e depilação</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 74</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/marroquina-liss-unica-valyente-profissional-1000ml-liso-absurdo-alisa-100-oleo-d.html" data-search="marroquina liss única valyente:  profissional 1000ml | liso absurdo alisa 100% óleo de argan marroquina liss única valyente:  profissional 1000ml | liso absurdo alisa 100% óleo de argan" data-category="Tratamento Capilar" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-lp5t4mehp9j9d4" alt="Marroquina Liss única Valyente:  Profissional 1000ml | Liso Absurdo Alisa 100% Óleo De Argan"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Marroquina Liss única Valyente:  Profissional 1000ml | Liso Absurdo Alisa 100% Óleo De Argan</h2>
+    <p class="story-excerpt">Marroquina Liss única Valyente:  Profissional 1000ml | Liso Absurdo Alisa 100% Óleo De Argan</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 47,8</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/hidrabene-protetor-solar-clareador-facial-70-fps.html" data-search="hidrabene protetor solar clareador facial 70 fps hidrabene protetor solar clareador facial 70 fps" data-category="Skincare" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820m1-mvp0dwbg6jgg0a" alt="Hidrabene Protetor Solar Clareador Facial 70 FPS"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Hidrabene Protetor Solar Clareador Facial 70 FPS</h2>
+    <p class="story-excerpt">Hidrabene Protetor Solar Clareador Facial 70 FPS</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 39,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-5-blocos-contrato-pacote-servicos-manicure-estetica-depilacao-banho-e-tosa.html" data-search="kit 5 blocos contrato pacote serviços - manicure / estética / depilação / banho e tosa kit 5 blocos contrato pacote serviços - manicure / estética / depilação / banho e tosa" data-category="Unhas &amp; Depilação" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-lwlm0t6te83acd" alt="Kit 5 blocos Contrato Pacote Serviços - Manicure / Estética / Depilação / Banho e Tosa"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit 5 blocos Contrato Pacote Serviços - Manicure / Estética / Depilação / Banho e Tosa</h2>
+    <p class="story-excerpt">Kit 5 blocos Contrato Pacote Serviços - Manicure / Estética / Depilação / Banho e Tosa</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 29,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/romantic-crown-mochila-viagem-feminina-masculina-multifuncional-reforcada-imperm.html" data-search="romantic crown mochila viagem feminina masculina multifuncional reforçada impermeável expansível, notebook antifurto usb romantic crown mochila viagem feminina masculina multifuncional reforçada impermeável expansível, notebook antifurto usb" data-category="Eletrônicos e Tecnologia" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lv-mt38wyvxh81x6a" alt="ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável Expansível, Notebook Antifurto USB"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável Expansível, Notebook Antifurto USB</h2>
+    <p class="story-excerpt">ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável Expansível, Notebook Antifurto USB</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 109,98</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/jogo-de-panelas-10-pecas-antiaderente-conjunto-frigideira-fervedor-tampa-de-vidr.html" data-search="jogo de panelas 10 peças antiaderente conjunto frigideira fervedor tampa de vidro cor coffee cappuccino kit talheres jogo de panelas 10 peças antiaderente conjunto frigideira fervedor tampa de vidro cor coffee cappuccino kit talheres" data-category="Casa e Cozinha" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820m6-ms42s3kelced28" alt="Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidro Cor Coffee Cappuccino Kit Talheres"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidro Cor Coffee Cappuccino Kit Talheres</h2>
+    <p class="story-excerpt">Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidro Cor Coffee Cappuccino Kit Talheres</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 209,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/etiquetas-adesivas-3x3-4x4-ou-5x5cm-personalizados-com-recorte.html" data-search="etiquetas adesivas 3x3, 4x4 ou 5x5cm personalizados com recorte etiquetas adesivas 3x3, 4x4 ou 5x5cm personalizados com recorte" data-category="Eletrônicos e Tecnologia" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820ls-mlzbvg8xfzt360" alt="Etiquetas Adesivas 3x3, 4x4 ou 5x5cm Personalizados Com Recorte"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Etiquetas Adesivas 3x3, 4x4 ou 5x5cm Personalizados Com Recorte</h2>
+    <p class="story-excerpt">Etiquetas Adesivas 3x3, 4x4 ou 5x5cm Personalizados Com Recorte</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 12,59</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/parafusadeira-de-alta-potencia-26v-48v-caixa-de-armazenamento-e-mais-de-30-acess.html" data-search="parafusadeira de alta potência 26v/48v, caixa de armazenamento e mais de 30 acessórios (uso profissional) parafusadeira de alta potência 26v/48v, caixa de armazenamento e mais de 30 acessórios (uso profissional)" data-category="Outros" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rfg2-m9dxlubemif4e4" alt="Parafusadeira de alta potência 26V/48V, caixa de armazenamento e mais de 30 acessórios (uso profissional)"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Parafusadeira de alta potência 26V/48V, caixa de armazenamento e mais de 30 acessórios (uso profissional)</h2>
+    <p class="story-excerpt">Parafusadeira de alta potência 26V/48V, caixa de armazenamento e mais de 30 acessórios (uso profissional)</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 55,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/carregador-de-bateria-automotivo-inteligente-12-v-display-digital-automatico-ene.html" data-search="carregador de bateria automotivo inteligente 12 v - display digital automático energia reparação puls carregador de bateria automotivo inteligente 12 v - display digital automático energia reparação puls" data-category="Automotivo" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-ma9vuzkgahfab7" alt="Carregador de bateria automotivo inteligente 12 V - Display Digital Automático Energia Reparação Puls"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Carregador de bateria automotivo inteligente 12 V - Display Digital Automático Energia Reparação Puls</h2>
+    <p class="story-excerpt">Carregador de bateria automotivo inteligente 12 V - Display Digital Automático Energia Reparação Puls</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 53,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/banco-de-bicicleta-confortavel-com-molas-adesivo-refletivo-de-seguranca-conforta.html" data-search="banco de bicicleta confortável com molas adesivo refletivo de segurança confortável banco de bike selim banco de bicicleta confortável com molas adesivo refletivo de segurança confortável banco de bike selim" data-category="Esporte e Lazer" data-date="2026-12-10">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lc-mqpp0c7qhgjl9f" alt="Banco de Bicicleta Confortável com Molas Adesivo Refletivo de Segurança Confortável Banco de Bike Selim"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Banco de Bicicleta Confortável com Molas Adesivo Refletivo de Segurança Confortável Banco de Bike Selim</h2>
+    <p class="story-excerpt">Banco de Bicicleta Confortável com Molas Adesivo Refletivo de Segurança Confortável Banco de Bike Selim</p>
+    <div class="story-meta">10 de dezembro de 2026<span class="story-price">R$ 39,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/cuidados-pessoais-e-pet-produtos-de-higiene-a-partir-de-r-9-99.html" data-search="cuidados pessoais e pet: produtos de higiene a partir de r$ 9,99 confira nossa seleção de ofertas em itens de higiene, cuidados pessoais e produtos para pets com descontos exclusivos para renovar o seu estoque." data-category="Banho &amp; Tosa em Casa,Conforto,Insumos e Descartáveis,Unhas &amp; Depilação" data-date="2026-12-10">
   <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mfcqs829g9a8dd" alt="Cuidados Pessoais e Pet: produtos de higiene a partir de R$ 9,99"></div>
   <div class="story-content">
     <span class="story-badge">Coletânea</span>
