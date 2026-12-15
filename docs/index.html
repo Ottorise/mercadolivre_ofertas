@@ -23,14 +23,839 @@
     <div class="search-box">
       <input type="search" id="site-search" placeholder="Buscar ofertas... (ex: fritadeira, celular, tênis)" autocomplete="off">
     </div>
-    <div class="filters-row"><div class="filter-field"><label for="category-filter">Categoria</label><select id="category-filter" class="filter-select"><option value="">Todas as categorias</option><option value="Acessórios de Bancada">Acessórios de Bancada</option><option value="Acessórios de Treino">Acessórios de Treino</option><option value="Airsoft">Airsoft</option><option value="Alimentação">Alimentação</option><option value="Alimentação Infantil">Alimentação Infantil</option><option value="Armazenamento">Armazenamento</option><option value="Automotivo">Automotivo</option><option value="Barbearia">Barbearia</option><option value="Brinquedos &amp; Mordedores">Brinquedos & Mordedores</option><option value="Cadeira e Mesa">Cadeira e Mesa</option><option value="Cadeira, Guarda-sol &amp; Cooler">Cadeira, Guarda-sol & Cooler</option><option value="Caixas e Organizadores">Caixas e Organizadores</option><option value="Camping &amp; Sobrevivência">Camping & Sobrevivência</option><option value="Casa Inteligente">Casa Inteligente</option><option value="Casa e Cozinha">Casa e Cozinha</option><option value="Consumíveis (Recompra)">Consumíveis (Recompra)</option><option value="Controle e Acessórios de Console">Controle e Acessórios de Console</option><option value="Copos, Chopeira &amp; Cooler">Copos, Chopeira & Cooler</option><option value="Cosméticos Masculinos">Cosméticos Masculinos</option><option value="Cozinha &amp; Utensílios">Cozinha & Utensílios</option><option value="EPI &amp; Organização">EPI & Organização</option><option value="Eletrônicos e Tecnologia">Eletrônicos e Tecnologia</option><option value="Elétrica &amp; Hidráulica">Elétrica & Hidráulica</option><option value="Elétricas Portáteis">Elétricas Portáteis</option><option value="Energia &amp; Cabos">Energia & Cabos</option><option value="Enxoval &amp; Roupinha">Enxoval & Roupinha</option><option value="Espeto, Grelha &amp; Churrasqueira Portátil">Espeto, Grelha & Churrasqueira Portátil</option><option value="Esporte e Lazer">Esporte e Lazer</option><option value="Estética &amp; Detailing">Estética & Detailing</option><option value="Facas &amp; EDC">Facas & EDC</option><option value="Facas e Cutelaria">Facas e Cutelaria</option><option value="Ferramentas de Cabelo">Ferramentas de Cabelo</option><option value="Ferramentas de Jardim">Ferramentas de Jardim</option><option value="Headset e Microfone">Headset e Microfone</option><option value="Higiene (Consumo Mensal)">Higiene (Consumo Mensal)</option><option value="Iluminação &amp; Decor Barata">Iluminação & Decor Barata</option><option value="Iluminação RGB e Suportes">Iluminação RGB e Suportes</option><option value="Iscas Artificiais">Iscas Artificiais</option><option value="Jogos e Ferramentas Manuais">Jogos e Ferramentas Manuais</option><option value="Limpeza Prática">Limpeza Prática</option><option value="Linhas e Anzóis">Linhas e Anzóis</option><option value="Lâminas e Cutelaria">Lâminas e Cutelaria</option><option value="Mobiliário e Estrutura">Mobiliário e Estrutura</option><option value="Moda e Acessórios">Moda e Acessórios</option><option value="Monitoramento">Monitoramento</option><option value="Móveis de Área Externa">Móveis de Área Externa</option><option value="Outros">Outros</option><option value="Passeio &amp; Transporte">Passeio & Transporte</option><option value="Periféricos">Periféricos</option><option value="Periféricos &amp; Home Office">Periféricos & Home Office</option><option value="Produtos de Barbear">Produtos de Barbear</option><option value="Recuperação">Recuperação</option><option value="Skincare">Skincare</option><option value="Sono &amp; Segurança">Sono & Segurança</option><option value="Suplementos">Suplementos</option><option value="Tratamento Capilar">Tratamento Capilar</option><option value="Tático">Tático</option><option value="Unhas &amp; Depilação">Unhas & Depilação</option><option value="Vara e Molinete">Vara e Molinete</option><option value="Vasos e Substrato">Vasos e Substrato</option><option value="Vestuário &amp; Calçado">Vestuário & Calçado</option><option value="Áudio">Áudio</option></select></div><div class="filter-field"><label for="date-filter">Publicado</label><select id="date-filter" class="filter-select"><option value="">Qualquer data</option><option value="0">Hoje</option><option value="3">Últimos 3 dias</option><option value="7">Últimos 7 dias</option><option value="30">Últimos 30 dias</option></select></div></div>
+    <div class="filters-row"><div class="filter-field"><label for="category-filter">Categoria</label><select id="category-filter" class="filter-select"><option value="">Todas as categorias</option><option value="Acessórios de Bancada">Acessórios de Bancada</option><option value="Acessórios de Treino">Acessórios de Treino</option><option value="Airsoft">Airsoft</option><option value="Alimentação">Alimentação</option><option value="Alimentação Infantil">Alimentação Infantil</option><option value="Armazenamento">Armazenamento</option><option value="Automotivo">Automotivo</option><option value="Banho &amp; Tosa em Casa">Banho & Tosa em Casa</option><option value="Barbearia">Barbearia</option><option value="Beleza e Cuidados Pessoais">Beleza e Cuidados Pessoais</option><option value="Brinquedos &amp; Mordedores">Brinquedos & Mordedores</option><option value="Brinquedos de Estímulo">Brinquedos de Estímulo</option><option value="Cadeira e Mesa">Cadeira e Mesa</option><option value="Cadeira, Guarda-sol &amp; Cooler">Cadeira, Guarda-sol & Cooler</option><option value="Caixas e Organizadores">Caixas e Organizadores</option><option value="Camping &amp; Sobrevivência">Camping & Sobrevivência</option><option value="Casa Inteligente">Casa Inteligente</option><option value="Casa e Cozinha">Casa e Cozinha</option><option value="Conforto">Conforto</option><option value="Consumíveis (Recompra)">Consumíveis (Recompra)</option><option value="Controle e Acessórios de Console">Controle e Acessórios de Console</option><option value="Copos, Chopeira &amp; Cooler">Copos, Chopeira & Cooler</option><option value="Cosméticos Masculinos">Cosméticos Masculinos</option><option value="Cozinha &amp; Utensílios">Cozinha & Utensílios</option><option value="EPI &amp; Organização">EPI & Organização</option><option value="Eletroportáteis Baratos">Eletroportáteis Baratos</option><option value="Eletrônicos e Tecnologia">Eletrônicos e Tecnologia</option><option value="Elétrica &amp; Hidráulica">Elétrica & Hidráulica</option><option value="Elétricas Portáteis">Elétricas Portáteis</option><option value="Energia &amp; Cabos">Energia & Cabos</option><option value="Enxoval &amp; Roupinha">Enxoval & Roupinha</option><option value="Espeto, Grelha &amp; Churrasqueira Portátil">Espeto, Grelha & Churrasqueira Portátil</option><option value="Esporte e Lazer">Esporte e Lazer</option><option value="Estética &amp; Detailing">Estética & Detailing</option><option value="Facas &amp; EDC">Facas & EDC</option><option value="Facas e Cutelaria">Facas e Cutelaria</option><option value="Ferramentas de Cabelo">Ferramentas de Cabelo</option><option value="Ferramentas de Jardim">Ferramentas de Jardim</option><option value="Headset e Microfone">Headset e Microfone</option><option value="Higiene (Consumo Mensal)">Higiene (Consumo Mensal)</option><option value="Iluminação &amp; Decor Barata">Iluminação & Decor Barata</option><option value="Iluminação RGB e Suportes">Iluminação RGB e Suportes</option><option value="Insumos e Descartáveis">Insumos e Descartáveis</option><option value="Interior &amp; Conforto">Interior & Conforto</option><option value="Iscas Artificiais">Iscas Artificiais</option><option value="Jogos e Ferramentas Manuais">Jogos e Ferramentas Manuais</option><option value="Limpeza Prática">Limpeza Prática</option><option value="Linhas e Anzóis">Linhas e Anzóis</option><option value="Lâminas e Cutelaria">Lâminas e Cutelaria</option><option value="Mangueira e Lavadora">Mangueira e Lavadora</option><option value="Medição &amp; Nivelamento">Medição & Nivelamento</option><option value="Mobiliário e Estrutura">Mobiliário e Estrutura</option><option value="Moda e Acessórios">Moda e Acessórios</option><option value="Monitoramento">Monitoramento</option><option value="Móveis de Área Externa">Móveis de Área Externa</option><option value="Outros">Outros</option><option value="Passeio">Passeio</option><option value="Passeio &amp; Transporte">Passeio & Transporte</option><option value="Perfumaria &amp; Corpo">Perfumaria & Corpo</option><option value="Periféricos">Periféricos</option><option value="Periféricos &amp; Home Office">Periféricos & Home Office</option><option value="Piscina Inflável, Bomba &amp; Cloro">Piscina Inflável, Bomba & Cloro</option><option value="Produtos de Barbear">Produtos de Barbear</option><option value="Recuperação">Recuperação</option><option value="Skincare">Skincare</option><option value="Sono &amp; Segurança">Sono & Segurança</option><option value="Suplementos">Suplementos</option><option value="Tratamento Capilar">Tratamento Capilar</option><option value="Tático">Tático</option><option value="Unhas &amp; Depilação">Unhas & Depilação</option><option value="Vara e Molinete">Vara e Molinete</option><option value="Vasos e Substrato">Vasos e Substrato</option><option value="Vestuário &amp; Calçado">Vestuário & Calçado</option><option value="Áudio">Áudio</option></select></div><div class="filter-field"><label for="date-filter">Publicado</label><select id="date-filter" class="filter-select"><option value="">Qualquer data</option><option value="0">Hoje</option><option value="3">Últimos 3 dias</option><option value="7">Últimos 7 dias</option><option value="30">Últimos 30 dias</option></select></div></div>
     <p id="search-empty" class="search-empty" style="display:none">Nenhuma oferta encontrada.</p>
     <div class="story-list" id="story-list">
       
-<a class="story-row story-row-featured" href="ofertas/cuidados-pessoais-kit-de-navalhas-para-depilacao-facial-por-r-9-99.html" data-search="cuidados pessoais: kit de navalhas para depilação facial por r$ 9,99 precisa renovar seus itens de autocuidado? encontramos um kit de navalhas para depilação facial e sobrancelhas com um ótimo desconto na shopee." data-category="Lâminas e Cutelaria" data-date="2026-12-14">
-  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134201-820lj-mqyjdeopozrb30" alt="Cuidados pessoais: kit de navalhas para depilação facial por R$ 9,99"></div>
+<a class="story-row story-row-featured" href="ofertas/tonico-crescimento-capilar-monovit-cabelo-barba-e-sobrancelha.html" data-search="tônico crescimento capilar monovit cabelo, barba e sobrancelha tônico crescimento capilar monovit cabelo, barba e sobrancelha" data-category="Produtos de Barbear" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lm-mnlfj2skdipuac" alt="Tônico Crescimento Capilar Monovit Cabelo, Barba e Sobrancelha"></div>
   <div class="story-content">
     <span class="story-badge">Destaque</span>
+    <h2>Tônico Crescimento Capilar Monovit Cabelo, Barba e Sobrancelha</h2>
+    <p class="story-excerpt">Tônico Crescimento Capilar Monovit Cabelo, Barba e Sobrancelha</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 19,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/prateleira-branca-para-banheiro-organizador-suporte-para-shampoo-nicho-porta-tem.html" data-search="prateleira branca para banheiro organizador suporte para shampoo nicho porta temperos prateleira mulituso para cozinha lavanderia porta produtos prateleira branca para banheiro organizador suporte para shampoo nicho porta temperos prateleira mulituso para cozinha lavanderia porta produtos" data-category="Mobiliário e Estrutura" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-lt6ntkc91nnga1" alt="Prateleira Branca para Banheiro Organizador Suporte para Shampoo Nicho Porta Temperos Prateleira Mulituso para Cozinha Lavanderia Porta produtos"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Prateleira Branca para Banheiro Organizador Suporte para Shampoo Nicho Porta Temperos Prateleira Mulituso para Cozinha Lavanderia Porta produtos</h2>
+    <p class="story-excerpt">Prateleira Branca para Banheiro Organizador Suporte para Shampoo Nicho Porta Temperos Prateleira Mulituso para Cozinha Lavanderia Porta produtos</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 46,8</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/wax-stick-profissional-para-cabelo-75g-cera-em-bastao-anti-frizz-pomada-modelado.html" data-search="wax stick profissional para cabelo 75g cera em bastão anti frizz pomada modeladora finalizadora wax stick profissional para cabelo 75g cera em bastão anti frizz pomada modeladora finalizadora" data-category="Cosméticos Masculinos" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820ls-ms06wpw0jll06c" alt="Wax Stick Profissional Para Cabelo 75g Cera em Bastão Anti Frizz Pomada Modeladora Finalizadora"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Wax Stick Profissional Para Cabelo 75g Cera em Bastão Anti Frizz Pomada Modeladora Finalizadora</h2>
+    <p class="story-excerpt">Wax Stick Profissional Para Cabelo 75g Cera em Bastão Anti Frizz Pomada Modeladora Finalizadora</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 17,79</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/suporte-porta-tesouras-de-cabeleireiro-pentes-presilhas-organizador-para-tesoura.html" data-search="suporte porta tesouras de cabeleireiro + pentes + presilhas organizador para tesouras, pentes, navalhas e acessórios suporte porta tesouras de cabeleireiro + pentes + presilhas organizador para tesouras, pentes, navalhas e acessórios" data-category="Acessórios de Bancada" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820m2-mr57qalsp0qu0a" alt="Suporte Porta Tesouras De Cabeleireiro + Pentes + Presilhas organizador para tesouras, pentes, navalhas e acessórios"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Suporte Porta Tesouras De Cabeleireiro + Pentes + Presilhas organizador para tesouras, pentes, navalhas e acessórios</h2>
+    <p class="story-excerpt">Suporte Porta Tesouras De Cabeleireiro + Pentes + Presilhas organizador para tesouras, pentes, navalhas e acessórios</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 39,97</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/laque-hair-spray-400ml-280g-fox-for-men-3-unidades-atacado.html" data-search="laquê hair spray 400ml/280g - fox for men - 3 unidades - atacado laquê hair spray 400ml/280g - fox for men - 3 unidades - atacado" data-category="Barbearia" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-mdur3n3umjll30" alt="Laquê Hair Spray 400ml/280g - Fox For Men - 3 Unidades - ATACADO"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Laquê Hair Spray 400ml/280g - Fox For Men - 3 Unidades - ATACADO</h2>
+    <p class="story-excerpt">Laquê Hair Spray 400ml/280g - Fox For Men - 3 Unidades - ATACADO</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 105</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/capa-barbearia-cabeleiro-profissional-para-corte-em-microfibra-100-poliester-var.html" data-search="capa barbearia/cabeleiro profissional para corte em microfibra - 100% poliester - variação de cor capa barbearia/cabeleiro profissional para corte em microfibra - 100% poliester - variação de cor" data-category="Insumos e Descartáveis" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-8258q-mskaw07gixvld9" alt="Capa barbearia/cabeleiro profissional para corte em microfibra - 100% poliester - variação de cor"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Capa barbearia/cabeleiro profissional para corte em microfibra - 100% poliester - variação de cor</h2>
+    <p class="story-excerpt">Capa barbearia/cabeleiro profissional para corte em microfibra - 100% poliester - variação de cor</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 25,89</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-2-cadeiras-kaila-garden-polipropileno-area-externa-varanda-jardim-quintal-e-.html" data-search="kit 2 cadeiras kaila garden polipropileno área externa varanda jardim quintal e área gourmet kit 2 cadeiras kaila garden polipropileno área externa varanda jardim quintal e área gourmet" data-category="Móveis de Área Externa" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lm-mrkkzb3f0b9g02" alt="Kit 2 Cadeiras Kaila Garden Polipropileno Área Externa Varanda Jardim Quintal e Área Gourmet"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit 2 Cadeiras Kaila Garden Polipropileno Área Externa Varanda Jardim Quintal e Área Gourmet</h2>
+    <p class="story-excerpt">Kit 2 Cadeiras Kaila Garden Polipropileno Área Externa Varanda Jardim Quintal e Área Gourmet</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 599,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/lavadora-de-alta-pressao-lav-1600-1400w-1-600-lbf-pol2-lavadora-vap-vonder.html" data-search="lavadora de alta pressão lav 1600, 1400w 1.600 lbf/pol² lavadora vap vonder lavadora de alta pressão lav 1600, 1400w 1.600 lbf/pol² lavadora vap vonder" data-category="Mangueira e Lavadora" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lq-mmw5qst3zjeqe2" alt="Lavadora De Alta Pressão LAV 1600, 1400W 1.600 lbf/pol² Lavadora Vap Vonder"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Lavadora De Alta Pressão LAV 1600, 1400W 1.600 lbf/pol² Lavadora Vap Vonder</h2>
+    <p class="story-excerpt">Lavadora De Alta Pressão LAV 1600, 1400W 1.600 lbf/pol² Lavadora Vap Vonder</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 379,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/colchao-inflavel-flutuante-para-agua-boia-rede-piscina-reclinavel-listrada.html" data-search="colchão inflável flutuante para água bóia rede piscina reclinável listrada colchão inflável flutuante para água bóia rede piscina reclinável listrada" data-category="Piscina Inflável, Bomba &amp; Cloro" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-82582-mu00pmvuymfeac" alt="Colchão Inflável Flutuante para Água Bóia Rede Piscina Reclinável Listrada"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Colchão Inflável Flutuante para Água Bóia Rede Piscina Reclinável Listrada</h2>
+    <p class="story-excerpt">Colchão Inflável Flutuante para Água Bóia Rede Piscina Reclinável Listrada</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 22,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-3-copos-americano-personalizado-com-frases-engracadas-monte-seu-kit-varios-m.html" data-search="kit 3 copos americano personalizado com frases engraçadas - monte seu kit - vários modelos - copo de vidro da marca nadir - copo ideal para cerveja, chopp, pinga, cachaça, café, água, presente de aniversário sexta feira mei dia kit 3 copos americano personalizado com frases engraçadas - monte seu kit - vários modelos - copo de vidro da marca nadir - copo ideal para cerveja, chopp, pinga, cachaça, café, água, presente de aniversário sexta feira mei dia" data-category="Copos, Chopeira &amp; Cooler" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/509d25b46f03a884f113ecf1112e17c0" alt="Kit 3 Copos Americano Personalizado com Frases Engraçadas - Monte seu Kit - Vários Modelos - Copo de Vidro da Marca Nadir - Copo Ideal Para Cerveja, Chopp, Pinga, Cachaça, Café, Água, Presente de Aniversário Sexta Feira Mei Dia"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit 3 Copos Americano Personalizado com Frases Engraçadas - Monte seu Kit - Vários Modelos - Copo de Vidro da Marca Nadir - Copo Ideal Para Cerveja, Chopp, Pinga, Cachaça, Café, Água, Presente de Aniversário Sexta Feira Mei Dia</h2>
+    <p class="story-excerpt">Kit 3 Copos Americano Personalizado com Frases Engraçadas - Monte seu Kit - Vários Modelos - Copo de Vidro da Marca Nadir - Copo Ideal Para Cerveja, Chopp, Pinga, Cachaça, Café, Água, Presente de Aniversário Sexta Feira Mei Dia</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 19,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/faqueiro-porta-facas-churrasco-suporte-9-facas-bancada-organizador-cozinha-prati.html" data-search="faqueiro porta facas churrasco suporte 9 facas bancada organizador cozinha prático cutelaria churrasqueira quintal faqueiro porta facas churrasco suporte 9 facas bancada organizador cozinha prático cutelaria churrasqueira quintal" data-category="Facas e Cutelaria" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820la-mrnhpcirre9xbc" alt="Faqueiro Porta Facas Churrasco Suporte 9 Facas Bancada Organizador Cozinha Prático Cutelaria Churrasqueira Quintal"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Faqueiro Porta Facas Churrasco Suporte 9 Facas Bancada Organizador Cozinha Prático Cutelaria Churrasqueira Quintal</h2>
+    <p class="story-excerpt">Faqueiro Porta Facas Churrasco Suporte 9 Facas Bancada Organizador Cozinha Prático Cutelaria Churrasqueira Quintal</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 25,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-espetos-churrasco-para-air-fryer-com-rack-suporte-espetinho-ponta-grelha-por.html" data-search="kit espetos churrasco para air fryer com rack suporte espetinho ponta grelha portátil multiuso forno kit espetos churrasco para air fryer com rack suporte espetinho ponta grelha portátil multiuso forno" data-category="Espeto, Grelha &amp; Churrasqueira Portátil" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820me-mw609n9nmm0w3c" alt="Kit Espetos Churrasco Para Air Fryer Com Rack Suporte Espetinho Ponta Grelha Portátil Multiuso Forno"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit Espetos Churrasco Para Air Fryer Com Rack Suporte Espetinho Ponta Grelha Portátil Multiuso Forno</h2>
+    <p class="story-excerpt">Kit Espetos Churrasco Para Air Fryer Com Rack Suporte Espetinho Ponta Grelha Portátil Multiuso Forno</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 32,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/suporte-invisivel-controle-ps5-suporte-controle-ps5-minimalista-organizador-cont.html" data-search="suporte invisível controle ps5 | suporte controle ps5 minimalista | organizador controle ps5 | decoração gamer minimalis suporte invisível controle ps5 | suporte controle ps5 minimalista | organizador controle ps5 | decoração gamer minimalis" data-category="Controle e Acessórios de Console" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81ztc-mjahxczoaj9f00" alt="Suporte Invisível Controle PS5 | Suporte Controle PS5 Minimalista | Organizador Controle PS5 | Decoração Gamer Minimalis"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Suporte Invisível Controle PS5 | Suporte Controle PS5 Minimalista | Organizador Controle PS5 | Decoração Gamer Minimalis</h2>
+    <p class="story-excerpt">Suporte Invisível Controle PS5 | Suporte Controle PS5 Minimalista | Organizador Controle PS5 | Decoração Gamer Minimalis</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 22,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/mouse-gamer-para-jogos-computador-gamer-mouse-optico-1200-dpi-sb-s06-sb-s02-mous.html" data-search="mouse gamer para jogos computador gamer/mouse óptico 1200 dpi sb-s06/sb-s02 mouse dpi 1000/mouse com usb marca verde mouse gamer para jogos computador gamer/mouse óptico 1200 dpi sb-s06/sb-s02 mouse dpi 1000/mouse com usb marca verde" data-category="Periféricos" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/ab252b8877fec0801d2800db3e1da5ae" alt="Mouse Gamer Para Jogos Computador Gamer/Mouse óptico 1200 DPI SB-S06/SB-S02 Mouse DPI 1000/Mouse Com Usb Marca Verde"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Mouse Gamer Para Jogos Computador Gamer/Mouse óptico 1200 DPI SB-S06/SB-S02 Mouse DPI 1000/Mouse Com Usb Marca Verde</h2>
+    <p class="story-excerpt">Mouse Gamer Para Jogos Computador Gamer/Mouse óptico 1200 DPI SB-S06/SB-S02 Mouse DPI 1000/Mouse Com Usb Marca Verde</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 30</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/controle-joystick-bluetooth-universal-cabo-usb-suporte-para-celular-tablet-andro.html" data-search="controle joystick bluetooth universal + cabo usb + suporte para celular tablet android ipad controle joystick bluetooth universal + cabo usb + suporte para celular tablet android ipad" data-category="Controle e Acessórios de Console" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-mcxqm3nn1lohf8" alt="Controle Joystick Bluetooth Universal + cabo usb + suporte para Celular Tablet Android Ipad"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Controle Joystick Bluetooth Universal + cabo usb + suporte para Celular Tablet Android Ipad</h2>
+    <p class="story-excerpt">Controle Joystick Bluetooth Universal + cabo usb + suporte para Celular Tablet Android Ipad</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 46,66</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/mobilador-gamer-para-celular-free-fire-roblox-com-teclado-rgb-mouse-gamer-mouse-.html" data-search="mobilador gamer para celular free fire roblox com teclado rgb mouse gamer mouse pad hub usb-c para jogos android mobile mobilador gamer para celular free fire roblox com teclado rgb mouse gamer mouse pad hub usb-c para jogos android mobile" data-category="Periféricos" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820ld-moreilp0h4ao43" alt="Mobilador Gamer para Celular Free Fire Roblox com Teclado RGB Mouse Gamer Mouse Pad Hub USB-C para Jogos Android Mobile"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Mobilador Gamer para Celular Free Fire Roblox com Teclado RGB Mouse Gamer Mouse Pad Hub USB-C para Jogos Android Mobile</h2>
+    <p class="story-excerpt">Mobilador Gamer para Celular Free Fire Roblox com Teclado RGB Mouse Gamer Mouse Pad Hub USB-C para Jogos Android Mobile</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 55,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/controle-joystick-usb-com-fio-p-pc-notebook.html" data-search="controle joystick usb com fio p/  pc / notebook controle joystick usb com fio p/  pc / notebook" data-category="Controle e Acessórios de Console" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134211-7r98o-lnvvvymf0v6428" alt="CONTROLE JOYSTICK USB COM FIO P/  Pc / Notebook"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>CONTROLE JOYSTICK USB COM FIO P/  Pc / Notebook</h2>
+    <p class="story-excerpt">CONTROLE JOYSTICK USB COM FIO P/  Pc / Notebook</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 22,88</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/vara-de-pesca-telescopica-suave-e-ultraleve-ideal-para-diversas-situacoes-com-co.html" data-search="vara de pesca telescópica, suave e ultraleve, ideal para diversas situações, com comprimentos de 2,4 m e 3,6 m vara de pesca telescópica, suave e ultraleve, ideal para diversas situações, com comprimentos de 2,4 m e 3,6 m" data-category="Vara e Molinete" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/cn-11134207-820l4-mlsuws7bcgznad" alt="Vara de pesca telescópica, suave e ultraleve, ideal para diversas situações, com comprimentos de 2,4 m e 3,6 m"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Vara de pesca telescópica, suave e ultraleve, ideal para diversas situações, com comprimentos de 2,4 m e 3,6 m</h2>
+    <p class="story-excerpt">Vara de pesca telescópica, suave e ultraleve, ideal para diversas situações, com comprimentos de 2,4 m e 3,6 m</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 19,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/zhifei-dobravel-portatil-cadeira-de-pesca-cadeira-de-pesca-cadeira-leve-maza-fez.html" data-search="zhifei dobrável portátil cadeira de pesca cadeira de pesca cadeira leve maza fezes de pesca multifuncional cadeira de pe zhifei dobrável portátil cadeira de pesca cadeira de pesca cadeira leve maza fezes de pesca multifuncional cadeira de pe" data-category="Cadeira, Guarda-sol &amp; Cooler" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-8258k-mutf81a9b2161f" alt="Zhifei dobrável portátil cadeira de pesca cadeira de pesca cadeira leve Maza fezes de pesca multifuncional cadeira de pe"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Zhifei dobrável portátil cadeira de pesca cadeira de pesca cadeira leve Maza fezes de pesca multifuncional cadeira de pe</h2>
+    <p class="story-excerpt">Zhifei dobrável portátil cadeira de pesca cadeira de pesca cadeira leve Maza fezes de pesca multifuncional cadeira de pe</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 394,98</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/caixa-para-ferramentas-caixa-de-pesca-organizadora-resistente-envio-rapido.html" data-search="caixa para ferramentas caixa de pesca organizadora resistente envio rapido caixa para ferramentas caixa de pesca organizadora resistente envio rapido" data-category="Caixas e Organizadores" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-m6zmjx1j3okwfa" alt="Caixa Para Ferramentas Caixa De Pesca Organizadora Resistente Envio Rapido"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Caixa Para Ferramentas Caixa De Pesca Organizadora Resistente Envio Rapido</h2>
+    <p class="story-excerpt">Caixa Para Ferramentas Caixa De Pesca Organizadora Resistente Envio Rapido</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 24,89</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-de-pesca-completo-com-maleta-vara-de-pesca-molinete-com-linha-saco-de-pesca-.html" data-search="kit de pesca completo com maleta vara de pesca molinete com linha saco de pesca isca anzol chumbada e boia kit de pesca completo com maleta vara de pesca molinete com linha saco de pesca isca anzol chumbada e boia" data-category="Linhas e Anzóis" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-m0knfpsd51nk71" alt="Kit de Pesca Completo Com Maleta Vara de Pesca Molinete com Linha Saco de Pesca Isca Anzol Chumbada e Boia"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit de Pesca Completo Com Maleta Vara de Pesca Molinete com Linha Saco de Pesca Isca Anzol Chumbada e Boia</h2>
+    <p class="story-excerpt">Kit de Pesca Completo Com Maleta Vara de Pesca Molinete com Linha Saco de Pesca Isca Anzol Chumbada e Boia</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 78,4</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/vansiny-novo-isca-isca-7-5-cm-6g-submergado-lingua-longa-minnow-isca-bionico-fal.html" data-search="vansiny novo isca isca 7.5 cm / 6g submergado língua longa minnow isca biônico falsa isca isca dura isca artificial artes de pesca produtos vansiny novo isca isca 7.5 cm / 6g submergado língua longa minnow isca biônico falsa isca isca dura isca artificial artes de pesca produtos" data-category="Iscas Artificiais" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/63c1f6c2aab32371918e3d76aee784a2" alt="Vansiny Novo Isca Isca 7.5 cm / 6g Submergado Língua Longa Minnow Isca Biônico Falsa Isca Isca Dura Isca Artificial Artes De Pesca Produtos"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Vansiny Novo Isca Isca 7.5 cm / 6g Submergado Língua Longa Minnow Isca Biônico Falsa Isca Isca Dura Isca Artificial Artes De Pesca Produtos</h2>
+    <p class="story-excerpt">Vansiny Novo Isca Isca 7.5 cm / 6g Submergado Língua Longa Minnow Isca Biônico Falsa Isca Isca Dura Isca Artificial Artes De Pesca Produtos</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 12,19</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/equipamento-de-emergencia-ao-ar-livre-caixa-tesouro-sobrevivencia-conjunto-ferra.html" data-search="equipamento de emergência ao ar livre caixa tesouro sobrevivência conjunto ferramentas sobrevivência campo multifunciona equipamento de emergência ao ar livre caixa tesouro sobrevivência conjunto ferramentas sobrevivência campo multifunciona" data-category="Camping &amp; Sobrevivência" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-8258v-mqdxw57qtaf654" alt="Equipamento de emergência ao ar livre caixa tesouro sobrevivência conjunto ferramentas sobrevivência campo multifunciona"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Equipamento de emergência ao ar livre caixa tesouro sobrevivência conjunto ferramentas sobrevivência campo multifunciona</h2>
+    <p class="story-excerpt">Equipamento de emergência ao ar livre caixa tesouro sobrevivência conjunto ferramentas sobrevivência campo multifunciona</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 122,01</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/capacete-tatico-leve-e-rapido-ventilador-militar-escalada-ao-ar-livre-laranja-re.html" data-search="capacete tático leve e rápido, ventilador militar, escalada ao ar livre, laranja, resgate, botão, ajuste, capacete de re capacete tático leve e rápido, ventilador militar, escalada ao ar livre, laranja, resgate, botão, ajuste, capacete de re" data-category="Tático" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-825as-muclyirigikhc0" alt="Capacete tático leve e rápido, ventilador militar, escalada ao ar livre, laranja, resgate, botão, ajuste, capacete de re"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Capacete tático leve e rápido, ventilador militar, escalada ao ar livre, laranja, resgate, botão, ajuste, capacete de re</h2>
+    <p class="story-excerpt">Capacete tático leve e rápido, ventilador militar, escalada ao ar livre, laranja, resgate, botão, ajuste, capacete de re</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 218,74</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/colete-porta-ferramenta-com-7-bolsos-ventilado-multiuso-eletricista-air-soft-pes.html" data-search="colete porta ferramenta com 7 bolsos ventilado multiuso eletricista air soft pesca carpinteiro colete porta ferramenta com 7 bolsos ventilado multiuso eletricista air soft pesca carpinteiro" data-category="Airsoft" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-mc6fdqq74bzbd9" alt="Colete Porta Ferramenta Com 7 Bolsos Ventilado Multiuso Eletricista Air Soft Pesca Carpinteiro"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Colete Porta Ferramenta Com 7 Bolsos Ventilado Multiuso Eletricista Air Soft Pesca Carpinteiro</h2>
+    <p class="story-excerpt">Colete Porta Ferramenta Com 7 Bolsos Ventilado Multiuso Eletricista Air Soft Pesca Carpinteiro</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 69,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/tatico-geek-tatico-geek-liga-de-titanio-faca-pingente-edc-pingente-guarda-chuva-.html" data-search="tático geek tático geek liga de titânio faca pingente edc pingente guarda-chuva corda pingente cauda acessórios diy tático geek tático geek liga de titânio faca pingente edc pingente guarda-chuva corda pingente cauda acessórios diy" data-category="Facas &amp; EDC" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-824jg-mpzaohpsod1r84" alt="Tático geek tático geek liga de titânio faca pingente edc pingente guarda-chuva corda pingente cauda acessórios DIY"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Tático geek tático geek liga de titânio faca pingente edc pingente guarda-chuva corda pingente cauda acessórios DIY</h2>
+    <p class="story-excerpt">Tático geek tático geek liga de titânio faca pingente edc pingente guarda-chuva corda pingente cauda acessórios DIY</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 230,39</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/apito-de-sobrevivencia-ao-ar-livre-campo-chaveiro-alta-audio-sobrevivencia-apito.html" data-search="apito de sobrevivência ao ar livre campo chaveiro alta áudio sobrevivência apito portátil equipamento sobrevivência trei apito de sobrevivência ao ar livre campo chaveiro alta áudio sobrevivência apito portátil equipamento sobrevivência trei" data-category="Camping &amp; Sobrevivência" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-8259z-mtuw9exfoavb0b" alt="Apito de sobrevivência ao ar livre campo chaveiro alta áudio sobrevivência apito portátil equipamento sobrevivência trei"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Apito de sobrevivência ao ar livre campo chaveiro alta áudio sobrevivência apito portátil equipamento sobrevivência trei</h2>
+    <p class="story-excerpt">Apito de sobrevivência ao ar livre campo chaveiro alta áudio sobrevivência apito portátil equipamento sobrevivência trei</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 55,19</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/capacete-tatico-fornecimento-direto-grande-preco-excelente-treinamento-especial-.html" data-search="capacete tático fornecimento direto grande preço excelente treinamento especial cs função rápida capacete tático diy capacete tático fornecimento direto grande preço excelente treinamento especial cs função rápida capacete tático diy" data-category="Tático" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-825a3-muclsfz4ju9y6a" alt="Capacete tático fornecimento direto grande preço excelente treinamento especial CS função rápida capacete tático DIY"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Capacete tático fornecimento direto grande preço excelente treinamento especial CS função rápida capacete tático DIY</h2>
+    <p class="story-excerpt">Capacete tático fornecimento direto grande preço excelente treinamento especial CS função rápida capacete tático DIY</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 140,22</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/saco-com-1000-esferas-airsoft-6mm-0-12g-bbs-alta-precisao-super-lisa-zip-lock-or.html" data-search="saco com 1000 esferas airsoft 6mm 0,12g bbs alta precisão super lisa zip lock | original rossi saco com 1000 esferas airsoft 6mm 0,12g bbs alta precisão super lisa zip lock | original rossi" data-category="Airsoft" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rau8-ma308s69vy986c" alt="Saco com 1000 Esferas Airsoft 6mm 0,12g BBs Alta Precisão Super Lisa Zip Lock | Original Rossi"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Saco com 1000 Esferas Airsoft 6mm 0,12g BBs Alta Precisão Super Lisa Zip Lock | Original Rossi</h2>
+    <p class="story-excerpt">Saco com 1000 Esferas Airsoft 6mm 0,12g BBs Alta Precisão Super Lisa Zip Lock | Original Rossi</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 36,01</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/acessorios-para-trilha-faca-tatica-pequena-edc-por-r-65-54.html" data-search="acessórios para trilha: faca tática pequena edc por r$ 65,54 procurando um acessório compacto para suas atividades outdoor? confira os detalhes da faca tática edc disponível na shopee por r$ 65,54." data-category="Facas &amp; EDC" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mf73cicatdl362" alt="Acessórios para trilha: Faca Tática pequena EDC por R$ 65,54"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Acessórios para trilha: Faca Tática pequena EDC por R$ 65,54</h2>
+    <p class="story-excerpt">Procurando um acessório compacto para suas atividades outdoor? Confira os detalhes da faca tática EDC disponível na Shopee por R$ 65,54.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 65,54</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/conforto-para-seu-pet-caminha-premium-por-r-20-99.html" data-search="conforto para seu pet: caminha premium por r$ 20,99 procurando um cantinho novo para seu pet? a caminha premium de 45x45cm está em oferta na shopee com quase 50% de desconto. confira os detalhes." data-category="Conforto" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-82582-msee5nwfln9hec" alt="Conforto para seu pet: caminha premium por R$ 20,99"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Conforto para seu pet: caminha premium por R$ 20,99</h2>
+    <p class="story-excerpt">Procurando um cantinho novo para seu pet? A caminha premium de 45x45cm está em oferta na Shopee com quase 50% de desconto. Confira os detalhes.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 20,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/acessorios-para-pet-kit-com-20-lacos-de-banho-e-tosa-por-r-16-80.html" data-search="acessórios para pet: kit com 20 laços de banho e tosa por r$ 16,80 precisa renovar o estoque do seu pet shop ou cuidar do seu pet em casa? aproveite o kit com 20 laços em oferta na shopee por apenas r$ 16,80." data-category="Banho &amp; Tosa em Casa" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-lndaqg8zy9ihf9" alt="Acessórios para pet: kit com 20 laços de banho e tosa por R$ 16,80"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Acessórios para pet: kit com 20 laços de banho e tosa por R$ 16,80</h2>
+    <p class="story-excerpt">Precisa renovar o estoque do seu pet shop ou cuidar do seu pet em casa? Aproveite o kit com 20 laços em oferta na Shopee por apenas R$ 16,80.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 16,8</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/acessorios-para-pet-coleira-peitoral-com-guia-por-r-13-89.html" data-search="acessórios para pet: coleira peitoral com guia por r$ 13,89 precisa passear com seu pet com mais conforto? aproveite a oferta da shopee e garanta um kit de peitoral e guia para cães por apenas r$ 13,89." data-category="Passeio" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-m16zhf1ljn7yae" alt="Acessórios para pet: Coleira peitoral com guia por R$ 13,89"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Acessórios para pet: Coleira peitoral com guia por R$ 13,89</h2>
+    <p class="story-excerpt">Precisa passear com seu pet com mais conforto? Aproveite a oferta da Shopee e garanta um kit de peitoral e guia para cães por apenas R$ 13,89.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 13,89</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/ferramentas-parafusadeira-furadeira-21v-com-kit-por-r-135-90.html" data-search="ferramentas: parafusadeira furadeira 21v com kit por r$ 135,90 equipe sua caixa de ferramentas com a parafusadeira e furadeira de impacto de 21v, agora em oferta na shopee com kit completo e maleta." data-category="Consumíveis (Recompra)" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820m8-mlczxisdlt6sf6" alt="Ferramentas: Parafusadeira Furadeira 21V com kit por R$ 135,90"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Ferramentas: Parafusadeira Furadeira 21V com kit por R$ 135,90</h2>
+    <p class="story-excerpt">Equipe sua caixa de ferramentas com a Parafusadeira e Furadeira de Impacto de 21V, agora em oferta na Shopee com kit completo e maleta.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 135,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/ferramentas-parafusadeira-e-furadeira-2-em-1-por-r-162.html" data-search="ferramentas: parafusadeira e furadeira 2 em 1 por r$ 162 equipe sua caixa de ferramentas com a parafusadeira e furadeira 2 em 1. aproveite o desconto na shopee e leve o kit completo por r$ 162." data-category="Elétricas Portáteis" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mhq0ahf6fjszda" alt="Ferramentas: parafusadeira e furadeira 2 em 1 por R$ 162"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Ferramentas: parafusadeira e furadeira 2 em 1 por R$ 162</h2>
+    <p class="story-excerpt">Equipe sua caixa de ferramentas com a parafusadeira e furadeira 2 em 1. Aproveite o desconto na Shopee e leve o kit completo por R$ 162.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 162</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/seguranca-no-trabalho-placa-de-sinalizacao-de-epi-por-r-18-73.html" data-search="segurança no trabalho: placa de sinalização de epi por r$ 18,73 garanta a sinalização correta para sua empresa com a placa de uso obrigatório de epi. confira o desconto especial na shopee por apenas r$ 18,73." data-category="EPI &amp; Organização" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7ra0h-m4rfmj5nf0087e" alt="Segurança no trabalho: placa de sinalização de EPI por R$ 18,73"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Segurança no trabalho: placa de sinalização de EPI por R$ 18,73</h2>
+    <p class="story-excerpt">Garanta a sinalização correta para sua empresa com a placa de uso obrigatório de EPI. Confira o desconto especial na Shopee por apenas R$ 18,73.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 18,73</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/reforma-eletrica-fio-rigido-2-5mm-corfio-10m-por-r-69-90.html" data-search="reforma elétrica: fio rígido 2,5mm corfio 10m por r$ 69,90 precisando reformar sua rede elétrica? o rolo de 10 metros do fio rígido 2,5mm da corfio está disponível na shopee por r$ 69,90. confira os detalhes." data-category="Elétrica &amp; Hidráulica" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820li-mqwaz1d722h271" alt="Reforma elétrica: Fio Rígido 2,5mm Corfio 10m por R$ 69,90"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Reforma elétrica: Fio Rígido 2,5mm Corfio 10m por R$ 69,90</h2>
+    <p class="story-excerpt">Precisando reformar sua rede elétrica? O rolo de 10 metros do Fio Rígido 2,5mm da Corfio está disponível na Shopee por R$ 69,90. Confira os detalhes.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 69,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/obras-e-reformas-nivel-a-laser-profissional-360-por-r-111.html" data-search="obras e reformas: nível a laser profissional 360° por r$ 111 precisando de precisão na sua obra? encontramos o nível a laser profissional 360° na shopee por apenas r$ 111. confira os detalhes desta oferta." data-category="Medição &amp; Nivelamento" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134253-82621-mm8ee849p0jl1a" alt="Obras e reformas: Nível a Laser Profissional 360° por R$ 111"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Obras e reformas: Nível a Laser Profissional 360° por R$ 111</h2>
+    <p class="story-excerpt">Precisando de precisão na sua obra? Encontramos o Nível a Laser Profissional 360° na Shopee por apenas R$ 111. Confira os detalhes desta oferta.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 111</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/bem-estar-kit-com-3-luminarias-de-projetor-estelar-por-r-235-15.html" data-search="bem-estar: kit com 3 luminárias de projetor estelar por r$ 235,15 melhore seu ambiente de descanso com o kit de 3 luminárias projetoras de estrelas. confira os detalhes desta oferta disponível na shopee." data-category="Iluminação &amp; Decor Barata" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rdvy-mchvmu7hoj52ff" alt="Bem-estar: Kit com 3 luminárias de projetor estelar por R$ 235,15"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Bem-estar: Kit com 3 luminárias de projetor estelar por R$ 235,15</h2>
+    <p class="story-excerpt">Melhore seu ambiente de descanso com o kit de 3 luminárias projetoras de estrelas. Confira os detalhes desta oferta disponível na Shopee.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 235,15</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/dia-das-criancas-kit-com-3-luminarias-de-ceu-estrelado-por-r-235-12.html" data-search="dia das crianças: kit com 3 luminárias de céu estrelado por r$ 235,12 procurando um presente criativo para o dia das crianças? confira esta oferta de kit com 3 luminárias de céu estrelado por r$ 235,12 na shopee." data-category="Iluminação &amp; Decor Barata" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rdvy-mchvmu7hoj52ff" alt="Dia das Crianças: Kit com 3 luminárias de céu estrelado por R$ 235,12"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Dia das Crianças: Kit com 3 luminárias de céu estrelado por R$ 235,12</h2>
+    <p class="story-excerpt">Procurando um presente criativo para o Dia das Crianças? Confira esta oferta de kit com 3 luminárias de céu estrelado por R$ 235,12 na Shopee.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 235,12</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/iluminacao-versatil-lustre-plafon-amarelo-por-r-39.html" data-search="iluminação versátil: lustre plafon amarelo por r$ 39 precisa renovar a iluminação da casa? encontramos um lustre plafon amarelo por apenas r$ 39 na shopee. confira os detalhes desta oferta." data-category="Iluminação &amp; Decor Barata" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-lmjwnlvm8s3b16" alt="Iluminação versátil: lustre plafon amarelo por R$ 39"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Iluminação versátil: lustre plafon amarelo por R$ 39</h2>
+    <p class="story-excerpt">Precisa renovar a iluminação da casa? Encontramos um lustre plafon amarelo por apenas R$ 39 na Shopee. Confira os detalhes desta oferta.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 39</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/organizacao-na-cozinha-estante-em-inox-por-r-487-29.html" data-search="organização na cozinha: estante em inox por r$ 487,29 precisa organizar sua cozinha? o organizador em inox de 90cm está em oferta na shopee. confira os detalhes e aproveite o desconto." data-category="Eletroportáteis Baratos" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81ztc-mkdzt9kfjls179" alt="Organização na cozinha: estante em inox por R$ 487,29"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Organização na cozinha: estante em inox por R$ 487,29</h2>
+    <p class="story-excerpt">Precisa organizar sua cozinha? O organizador em inox de 90cm está em oferta na Shopee. Confira os detalhes e aproveite o desconto.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 487,29</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/calcados-casuais-tenis-estilo-meia-por-r-39-33.html" data-search="calçados casuais: tênis estilo meia por r$ 39,33 procurando um calçado prático e acessível para o dia a dia? confira o tênis estilo meia disponível na shopee com desconto especial nesta oferta." data-category="Vestuário &amp; Calçado" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lu-mvc88wqcf6rm05" alt="Calçados casuais: tênis estilo meia por R$ 39,33"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Calçados casuais: tênis estilo meia por R$ 39,33</h2>
+    <p class="story-excerpt">Procurando um calçado prático e acessível para o dia a dia? Confira o tênis estilo meia disponível na Shopee com desconto especial nesta oferta.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 39,33</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/monitoramento-fitness-smartband-fitin-por-r-21-99-na-shopee.html" data-search="monitoramento fitness: smartband fitin por r$ 21,99 na shopee precisa de um monitor de atividades básico? a smartband fitin está em oferta na shopee, saindo por r$ 21,99. confira os detalhes desta oportunidade." data-category="Monitoramento" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rdxn-mdkv6oy3fz7geb" alt="Monitoramento fitness: Smartband Fitin por R$ 21,99 na Shopee"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Monitoramento fitness: Smartband Fitin por R$ 21,99 na Shopee</h2>
+    <p class="story-excerpt">Precisa de um monitor de atividades básico? A Smartband Fitin está em oferta na Shopee, saindo por R$ 21,99. Confira os detalhes desta oportunidade.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 21,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/acessorios-para-treino-luva-palmar-de-academia-por-r-28-90.html" data-search="acessórios para treino: luva palmar de academia por r$ 28,90 precisa de mais proteção nos treinos? a luva palmar para musculação está em oferta na shopee. confira os detalhes e aproveite o desconto." data-category="Acessórios de Treino" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rdxl-mdby2f4lm8gk21" alt="Acessórios para treino: Luva Palmar de academia por R$ 28,90"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Acessórios para treino: Luva Palmar de academia por R$ 28,90</h2>
+    <p class="story-excerpt">Precisa de mais proteção nos treinos? A luva palmar para musculação está em oferta na Shopee. Confira os detalhes e aproveite o desconto.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 28,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/suplemento-proteico-whey-blend-max-titanium-1-8kg-por-r-219-89.html" data-search="suplemento proteico: whey blend max titanium 1,8kg por r$ 219,89 garanta o whey blend da max titanium em embalagem de 1,8kg com desconto na shopee. confira os detalhes dessa oferta para sua rotina de treinos." data-category="Suplementos" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-mdc8w50oj4sh95" alt="Suplemento proteico: Whey Blend Max Titanium 1,8kg por R$ 219,89"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Suplemento proteico: Whey Blend Max Titanium 1,8kg por R$ 219,89</h2>
+    <p class="story-excerpt">Garanta o Whey Blend da Max Titanium em embalagem de 1,8kg com desconto na Shopee. Confira os detalhes dessa oferta para sua rotina de treinos.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 219,89</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/treino-e-recuperacao-rolo-miofascial-de-90cm-por-r-64-90.html" data-search="treino e recuperação: rolo miofascial de 90cm por r$ 64,90 otimize sua rotina de exercícios com o rolo miofascial de eva, ideal para liberação muscular e recuperação pós-treino por apenas r$ 64,90 na shopee." data-category="Recuperação" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820mb-mujbcm6wufwg5d" alt="Treino e recuperação: rolo miofascial de 90cm por R$ 64,90"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Treino e recuperação: rolo miofascial de 90cm por R$ 64,90</h2>
+    <p class="story-excerpt">Otimize sua rotina de exercícios com o rolo miofascial de EVA, ideal para liberação muscular e recuperação pós-treino por apenas R$ 64,90 na Shopee.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 64,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/ninho-redutor-casulinho-sensorial-100-algodao-redutor-de-berco-menina-e-menino-v.html" data-search="ninho redutor casulinho sensorial 100% algodão redutor de berço menina e menino várias estampas ninho redutor casulinho sensorial 100% algodão redutor de berço menina e menino várias estampas" data-category="Sono &amp; Segurança" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mgfy19qtli4k6e" alt="Ninho Redutor Casulinho Sensorial 100% Algodão Redutor de Berço Menina e Menino Várias Estampas"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Ninho Redutor Casulinho Sensorial 100% Algodão Redutor de Berço Menina e Menino Várias Estampas</h2>
+    <p class="story-excerpt">Ninho Redutor Casulinho Sensorial 100% Algodão Redutor de Berço Menina e Menino Várias Estampas</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 69,52</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-2-mamadeiras-para-bebe-mamadeira-menino-e-menina-bebe-azul-e-rosa-com-bico-d.html" data-search="kit 2 mamadeiras para bebe mamadeira menino e menina bebê azul e rosa com bico de silicone kit 2 mamadeiras para bebe mamadeira menino e menina bebê azul e rosa com bico de silicone" data-category="Alimentação Infantil" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-maj18cau9trt74" alt="Kit 2 Mamadeiras para Bebe Mamadeira Menino e Menina Bebê Azul e Rosa com Bico de Silicone"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit 2 Mamadeiras para Bebe Mamadeira Menino e Menina Bebê Azul e Rosa com Bico de Silicone</h2>
+    <p class="story-excerpt">Kit 2 Mamadeiras para Bebe Mamadeira Menino e Menina Bebê Azul e Rosa com Bico de Silicone</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 42,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/ninho-redutor-de-berco-para-bebe-menina-travesseiro-macio-enxoval-enxoval-rosa-p.html" data-search="ninho redutor de berço para bebe menina travesseiro macio enxoval enxoval rosa pink ninho redutor de berço para bebe menina travesseiro macio enxoval enxoval rosa pink" data-category="Enxoval &amp; Roupinha" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lu-mmt7n9ndf5s797" alt="Ninho Redutor de Berço Para Bebe Menina Travesseiro Macio Enxoval Enxoval Rosa Pink"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Ninho Redutor de Berço Para Bebe Menina Travesseiro Macio Enxoval Enxoval Rosa Pink</h2>
+    <p class="story-excerpt">Ninho Redutor de Berço Para Bebe Menina Travesseiro Macio Enxoval Enxoval Rosa Pink</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 55,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/brinquedo-educativo-tapete-infantil-de-agua-por-r-22-90.html" data-search="brinquedo educativo: tapete infantil de água por r$ 22,90 encontre o tapete infantil de água inflável sensorial em oferta na shopee. o brinquedo educativo para bebês baixou de r$ 28,90 para r$ 22,90." data-category="Brinquedos de Estímulo" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820l6-mmq5jxduwbggec" alt="Brinquedo educativo: Tapete Infantil de Água por R$ 22,90"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Brinquedo educativo: Tapete Infantil de Água por R$ 22,90</h2>
+    <p class="story-excerpt">Encontre o Tapete Infantil de Água Inflável Sensorial em oferta na Shopee. O brinquedo educativo para bebês baixou de R$ 28,90 para R$ 22,90.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 22,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/mg-s5-ev-tpu-capa-chave-do-carro-material-duravel-antiderrapante-conforto-aperto.html" data-search="mg s5 ev tpu capa chave do carro material durável antiderrapante conforto aperto caso para acessórios interiores chuania mg s5 ev tpu capa chave do carro material durável antiderrapante conforto aperto caso para acessórios interiores chuania" data-category="Interior &amp; Conforto" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-825a3-mve827otagp5da" alt="MG S5 EV TPU Capa Chave Do Carro Material Durável Antiderrapante Conforto Aperto Caso Para Acessórios Interiores Chuania"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>MG S5 EV TPU Capa Chave Do Carro Material Durável Antiderrapante Conforto Aperto Caso Para Acessórios Interiores Chuania</h2>
+    <p class="story-excerpt">MG S5 EV TPU Capa Chave Do Carro Material Durável Antiderrapante Conforto Aperto Caso Para Acessórios Interiores Chuania</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 12,02</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/1-pcs-capa-de-assento-do-carro-universal-almofada-de-respiravel-conforto-proteto.html" data-search="1 pçs capa de assento do carro universal almofada de respirável conforto protetor acessórios interiores 1 pçs capa de assento do carro universal almofada de respirável conforto protetor acessórios interiores" data-category="Interior &amp; Conforto" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/cn-11134207-820l4-muocbq5mlxqda7" alt="1 Pçs Capa De Assento Do Carro Universal Almofada De Respirável Conforto Protetor Acessórios Interiores"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>1 Pçs Capa De Assento Do Carro Universal Almofada De Respirável Conforto Protetor Acessórios Interiores</h2>
+    <p class="story-excerpt">1 Pçs Capa De Assento Do Carro Universal Almofada De Respirável Conforto Protetor Acessórios Interiores</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 130,4</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/almofada-de-apoio-de-braco-do-carro-universal-aumento-fofo-console-central-capa-.html" data-search="almofada de apoio de braço do carro universal aumento fofo console central capa proteção acessórios interiores conforto  almofada de apoio de braço do carro universal aumento fofo console central capa proteção acessórios interiores conforto " data-category="Interior &amp; Conforto" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-825ba-muri45r2xwckef" alt="Almofada De Apoio De Braço Do Carro Universal Aumento Fofo Console Central Capa Proteção Acessórios Interiores Conforto "></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Almofada De Apoio De Braço Do Carro Universal Aumento Fofo Console Central Capa Proteção Acessórios Interiores Conforto </h2>
+    <p class="story-excerpt">Almofada De Apoio De Braço Do Carro Universal Aumento Fofo Console Central Capa Proteção Acessórios Interiores Conforto </p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 22,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/cheirinho-para-carro-aromatizante-veicular-aromatizador-para-casa-veiculo-interi.html" data-search="cheirinho para carro, aromatizante veicular, aromatizador para casa, veículo, interior carro, conforto, cheiroso cheirinho para carro, aromatizante veicular, aromatizador para casa, veículo, interior carro, conforto, cheiroso" data-category="Interior &amp; Conforto" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-mdmadr7ya5dla8" alt="Cheirinho para carro, Aromatizante veicular, aromatizador para casa, veículo, interior carro, conforto, cheiroso"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Cheirinho para carro, Aromatizante veicular, aromatizador para casa, veículo, interior carro, conforto, cheiroso</h2>
+    <p class="story-excerpt">Cheirinho para carro, Aromatizante veicular, aromatizador para casa, veículo, interior carro, conforto, cheiroso</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 12</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/decoracao-fofa-para-carro-mini-ornamento-por-r-25-9.html" data-search="decoração fofa para carro: mini ornamento por r$ 25,9 encontre o mini ornamento de cura e conforto emocional para o painel do carro em oferta na shopee. confira o preço reduzido de r$ 34,9 por r$ 25,9." data-category="Interior &amp; Conforto" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-825av-msnsorvsnpc2dd" alt="Decoração fofa para carro: mini ornamento por R$ 25,9"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Decoração fofa para carro: mini ornamento por R$ 25,9</h2>
+    <p class="story-excerpt">Encontre o mini ornamento de cura e conforto emocional para o painel do carro em oferta na Shopee. Confira o preço reduzido de R$ 34,9 por R$ 25,9.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 25,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-carregador-3-1-carregador-para-v8-carregador-para-iphone-carregador-tipo-c-2.html" data-search="kit carregador 3.1 carregador para v8 carregador para iphone carregador tipo-c 2 usb carga rápida a`gold kit carregador 3.1 carregador para v8 carregador para iphone carregador tipo-c 2 usb carga rápida a`gold" data-category="Energia &amp; Cabos" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-lsyt8pplh6h94b" alt="Kit Carregador 3.1 Carregador Para V8 Carregador Para Iphone Carregador Tipo-C 2 Usb Carga Rápida A`gold"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit Carregador 3.1 Carregador Para V8 Carregador Para Iphone Carregador Tipo-C 2 Usb Carga Rápida A`gold</h2>
+    <p class="story-excerpt">Kit Carregador 3.1 Carregador Para V8 Carregador Para Iphone Carregador Tipo-C 2 Usb Carga Rápida A`gold</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 66,2</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/fone-bluetooth-tws-modelo-sem-fio-de-alta-qualidade-por-r-23.html" data-search="fone bluetooth tws: modelo sem fio de alta qualidade por r$ 23 encontre o fone bluetooth 5.4 tws com grande desconto na shopee. o acessório está saindo de r$ 50 por apenas r$ 23. confira os detalhes!" data-category="Áudio" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lc-mrpx232v4zk57b" alt="Fone Bluetooth TWS: modelo sem fio de alta qualidade por R$ 23"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Fone Bluetooth TWS: modelo sem fio de alta qualidade por R$ 23</h2>
+    <p class="story-excerpt">Encontre o Fone Bluetooth 5.4 TWS com grande desconto na Shopee. O acessório está saindo de R$ 50 por apenas R$ 23. Confira os detalhes!</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 23</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/radio-retro-vintage-portatil-a-pilha-e-tomada-am-fm-sw-pendrive-com-sd-usb.html" data-search="rádio retrô vintage  portátil a pilha e tomada am fm sw pendrive com sd usb rádio retrô vintage  portátil a pilha e tomada am fm sw pendrive com sd usb" data-category="Armazenamento" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/5668b40336453e4167b4a69645a40c6e" alt="Rádio Retrô Vintage  Portátil A Pilha E Tomada Am Fm Sw Pendrive Com Sd Usb"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Rádio Retrô Vintage  Portátil A Pilha E Tomada Am Fm Sw Pendrive Com Sd Usb</h2>
+    <p class="story-excerpt">Rádio Retrô Vintage  Portátil A Pilha E Tomada Am Fm Sw Pendrive Com Sd Usb</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 69,96</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/iinterruptor-inteligente-fame-wifi-touch-automacao-residencial-compativel-alexa-.html" data-search="iinterruptor inteligente fame wifi touch automação residencial compatível alexa google home app smart casa inteligente iinterruptor inteligente fame wifi touch automação residencial compatível alexa google home app smart casa inteligente" data-category="Casa Inteligente" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820mb-mo3wcne1b7k4e9" alt="IInterruptor Inteligente Fame WiFi Touch Automação Residencial Compatível Alexa Google Home App Smart Casa Inteligente"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>IInterruptor Inteligente Fame WiFi Touch Automação Residencial Compatível Alexa Google Home App Smart Casa Inteligente</h2>
+    <p class="story-excerpt">IInterruptor Inteligente Fame WiFi Touch Automação Residencial Compatível Alexa Google Home App Smart Casa Inteligente</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 110</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/mesa-escrivaninha-dobravel-80cm-home-office-estudo-notebook-slim-estrutura-de-ac.html" data-search="mesa escrivaninha dobrável 80cm home office estudo notebook slim estrutura de aço preta marrom romero mesa escrivaninha dobrável 80cm home office estudo notebook slim estrutura de aço preta marrom romero" data-category="Periféricos &amp; Home Office" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-822z0-mi39uwfmcrgida" alt="Mesa Escrivaninha Dobrável 80cm Home Office Estudo Notebook Slim Estrutura de Aço Preta Marrom Romero"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Mesa Escrivaninha Dobrável 80cm Home Office Estudo Notebook Slim Estrutura de Aço Preta Marrom Romero</h2>
+    <p class="story-excerpt">Mesa Escrivaninha Dobrável 80cm Home Office Estudo Notebook Slim Estrutura de Aço Preta Marrom Romero</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 134,91</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-tratamentos-profissionais-efeito-teia-profissionais-fina-maria-5-tratamentos.html" data-search="kit tratamentos profissionais efeito teia profissionais fina maria - 5 tratamentos efeito teia kit tratamentos profissionais efeito teia profissionais fina maria - 5 tratamentos efeito teia" data-category="Tratamento Capilar" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820ls-mwk8ugec70ua26" alt="KIT TRATAMENTOS PROFISSIONAIS EFEITO TEIA PROFISSIONAIS FINA MARIA - 5 TRATAMENTOS EFEITO TEIA"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>KIT TRATAMENTOS PROFISSIONAIS EFEITO TEIA PROFISSIONAIS FINA MARIA - 5 TRATAMENTOS EFEITO TEIA</h2>
+    <p class="story-excerpt">KIT TRATAMENTOS PROFISSIONAIS EFEITO TEIA PROFISSIONAIS FINA MARIA - 5 TRATAMENTOS EFEITO TEIA</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 179</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/cabelo-pratico-escova-secadora-3-em-1-por-r-51-99-na-shopee.html" data-search="cabelo prático: escova secadora 3 em 1 por r$ 51,99 na shopee encontramos uma oferta para cuidar do cabelo no dia a dia. a escova secadora 3 em 1 está em promoção na shopee. confira os detalhes!" data-category="Ferramentas de Cabelo" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/cn-11134207-820l4-mgnbrje9sqvg89" alt="Cabelo prático: escova secadora 3 em 1 por R$ 51,99 na Shopee"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Cabelo prático: escova secadora 3 em 1 por R$ 51,99 na Shopee</h2>
+    <p class="story-excerpt">Encontramos uma oferta para cuidar do cabelo no dia a dia. A escova secadora 3 em 1 está em promoção na Shopee. Confira os detalhes!</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 51,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-facial-kokeshi-completo-3-passos-hidratacao-e-colageno.html" data-search="kit facial kokeshi completo 3 passos hidratação e colágeno kit facial kokeshi completo 3 passos hidratação e colágeno" data-category="Skincare" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lx-mqbygibr40sg7a" alt="Kit Facial Kokeshi Completo 3 Passos Hidratação e Colágeno"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit Facial Kokeshi Completo 3 Passos Hidratação e Colágeno</h2>
+    <p class="story-excerpt">Kit Facial Kokeshi Completo 3 Passos Hidratação e Colágeno</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 69,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/cuidados-pessoais-kit-feminino-intimo-por-r-29-33-na-shopee.html" data-search="cuidados pessoais: kit feminino íntimo por r$ 29,33 na shopee encontramos uma oferta na shopee para o kit feminino com hidratante, sabonete líquido e perfume íntimo. o produto sai de r$ 59,86 por r$ 29,33." data-category="Perfumaria &amp; Corpo" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-825az-mrhticpnfvgs3f" alt="Cuidados pessoais: kit feminino íntimo por R$ 29,33 na Shopee"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Cuidados pessoais: kit feminino íntimo por R$ 29,33 na Shopee</h2>
+    <p class="story-excerpt">Encontramos uma oferta na Shopee para o kit feminino com hidratante, sabonete líquido e perfume íntimo. O produto sai de R$ 59,86 por R$ 29,33.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 29,33</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/relogio-feminino-a-prova-d-agua-relogio-relogios-femininos-relogios-femininos-li.html" data-search="relógio feminino a prova d água, relogio relógios femininos,relógios femininos lindos , relogio feminino de luxo bs bee sister ladies diamond watch women luxury fashion quartz relógio de pulso , elegante luxuoso impermeável quartzo para senhoras relógio feminino a prova d água, relogio relógios femininos,relógios femininos lindos , relogio feminino de luxo bs bee sister ladies diamond watch women luxury fashion quartz relógio de pulso , elegante luxuoso impermeável quartzo para senhoras" data-category="Moda e Acessórios" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/9419a896b29356a7eccb83d5fee2fbb9" alt="relógio feminino a prova d água, relogio relógios femininos,relógios femininos lindos , relogio feminino de luxo Bs Bee Sister Ladies Diamond Watch Women Luxury Fashion Quartz Relógio De Pulso , Elegante Luxuoso Impermeável Quartzo Para Senhoras"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>relógio feminino a prova d água, relogio relógios femininos,relógios femininos lindos , relogio feminino de luxo Bs Bee Sister Ladies Diamond Watch Women Luxury Fashion Quartz Relógio De Pulso , Elegante Luxuoso Impermeável Quartzo Para Senhoras</h2>
+    <p class="story-excerpt">relógio feminino a prova d água, relogio relógios femininos,relógios femininos lindos , relogio feminino de luxo Bs Bee Sister Ladies Diamond Watch Women Luxury Fashion Quartz Relógio De Pulso , Elegante Luxuoso Impermeável Quartzo Para Senhoras</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 110</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/perfume-natura-homem-sagaz-perfume-natura-perfume-homem-sagaz-perfume-masculino-.html" data-search="perfume natura homem sagaz perfume natura perfume homem sagaz perfume masculino natura homem perfume de longa duração perfume natura homem sagaz perfume natura perfume homem sagaz perfume masculino natura homem perfume de longa duração" data-category="Beleza e Cuidados Pessoais" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/5d52bd04707dfadf1b6b3690efebebe7" alt="Perfume Natura Homem Sagaz Perfume Natura Perfume Homem Sagaz Perfume masculino Natura Homem Perfume de Longa Duração"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Perfume Natura Homem Sagaz Perfume Natura Perfume Homem Sagaz Perfume masculino Natura Homem Perfume de Longa Duração</h2>
+    <p class="story-excerpt">Perfume Natura Homem Sagaz Perfume Natura Perfume Homem Sagaz Perfume masculino Natura Homem Perfume de Longa Duração</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 174,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/relogio-infantil-hello-kitty-relogio-infantil-hello-kitty-relogio-infantil-hello.html" data-search="relógio infantil hello kitty relógio infantil hello kitty relógio infantil hello kitty relógio infantil hello kitty relógio infantil hello kitty relógio infantil hello kitty relógio infantil de luxo impressão em silicone fofo relógio infantil hello kitty relógio infantil hello kitty relógio infantil hello kitty relógio infantil hello kitty relógio infantil hello kitty relógio infantil hello kitty relógio infantil de luxo impressão em silicone fofo" data-category="Moda e Acessórios" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rcf2-lr78aivc1da0a6" alt="Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil de Luxo Impressão em Silicone Fofo"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil de Luxo Impressão em Silicone Fofo</h2>
+    <p class="story-excerpt">Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil de Luxo Impressão em Silicone Fofo</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 39,55</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-2-perfume-arabe-de-100ml-perfume-masculino-perfume-feminino-perfume-importad.html" data-search="kit 2 perfume árabe de 100ml perfume masculino perfume feminino perfume importado kit presente atenção tem unitario! kit 2 perfume árabe de 100ml perfume masculino perfume feminino perfume importado kit presente atenção tem unitario!" data-category="Beleza e Cuidados Pessoais" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-m4rvilmk0rep07" alt="Kit 2 Perfume Árabe de 100ML Perfume Masculino Perfume Feminino Perfume Importado Kit Presente ATENÇÃO TEM UNITARIO!"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit 2 Perfume Árabe de 100ML Perfume Masculino Perfume Feminino Perfume Importado Kit Presente ATENÇÃO TEM UNITARIO!</h2>
+    <p class="story-excerpt">Kit 2 Perfume Árabe de 100ML Perfume Masculino Perfume Feminino Perfume Importado Kit Presente ATENÇÃO TEM UNITARIO!</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 21,71</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/acessorio-masculino-relogio-lige-esportivo-por-r-95-09.html" data-search="acessório masculino: relógio lige esportivo por r$ 95,09 encontramos uma oferta para o relógio masculino lige na shopee. o modelo esportivo de quartzo com cronógrafo está com grande desconto na loja." data-category="Moda e Acessórios" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/cd8cf52b173846f3753e88f8e134ac6d" alt="Acessório masculino: relógio LIGE esportivo por R$ 95,09"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Acessório masculino: relógio LIGE esportivo por R$ 95,09</h2>
+    <p class="story-excerpt">Encontramos uma oferta para o relógio masculino LIGE na Shopee. O modelo esportivo de quartzo com cronógrafo está com grande desconto na loja.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 95,09</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/organizacao-na-cozinha-kit-de-tampas-de-silicone-por-r-10.html" data-search="organização na cozinha: kit de tampas de silicone por r$ 10 encontramos uma oferta na shopee: o kit com 6 tampas de panela em silicone universal está saindo de r$ 30,3 por apenas r$ 10. confira os detalhes." data-category="Casa e Cozinha" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-mazkrlpqx573af" alt="Organização na cozinha: kit de tampas de silicone por R$ 10"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Organização na cozinha: kit de tampas de silicone por R$ 10</h2>
+    <p class="story-excerpt">Encontramos uma oferta na Shopee: o Kit com 6 Tampas de Panela em Silicone Universal está saindo de R$ 30,3 por apenas R$ 10. Confira os detalhes.</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 10</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/porta-temperos-giratorio-360-graus-6-9-ou-12-potes-de-vidro-organizador-cozinha-.html" data-search="porta temperos giratório 360 graus 6, 9 ou 12 potes de vidro organizador cozinha tampa dosadora porta temperos giratório 360 graus 6, 9 ou 12 potes de vidro organizador cozinha tampa dosadora" data-category="Casa e Cozinha" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820m3-ms4c1u5vebd0fe" alt="Porta Temperos Giratório 360 Graus 6, 9 ou 12 Potes de Vidro Organizador Cozinha Tampa Dosadora"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Porta Temperos Giratório 360 Graus 6, 9 ou 12 Potes de Vidro Organizador Cozinha Tampa Dosadora</h2>
+    <p class="story-excerpt">Porta Temperos Giratório 360 Graus 6, 9 ou 12 Potes de Vidro Organizador Cozinha Tampa Dosadora</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 27,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/fone-de-ouvido-para-capacete-sem-fio-bluetooth-rgb.html" data-search="fone de ouvido para capacete sem fio bluetooth rgb fone de ouvido para capacete sem fio bluetooth rgb" data-category="Eletrônicos e Tecnologia" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lf-mm2xqnv85vrb30" alt="Fone De Ouvido Para Capacete Sem Fio Bluetooth Rgb"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Fone De Ouvido Para Capacete Sem Fio Bluetooth Rgb</h2>
+    <p class="story-excerpt">Fone De Ouvido Para Capacete Sem Fio Bluetooth Rgb</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 34,82</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/seguranca-residencial-camera-em-formato-de-lampada-por-r-52-99.html" data-search="segurança residencial: câmera em formato de lâmpada por r$ 52,99 garanta mais segurança para sua casa com a câmera wi-fi de encaixe em lâmpada em oferta na shopee. de r$ 196,98 por apenas r$ 52,99. confira!" data-category="Eletrônicos e Tecnologia" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-825ao-mseafsfyhm2p66" alt="Segurança residencial: câmera em formato de lâmpada por R$ 52,99"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Segurança residencial: câmera em formato de lâmpada por R$ 52,99</h2>
+    <p class="story-excerpt">Garanta mais segurança para sua casa com a câmera Wi-Fi de encaixe em lâmpada em oferta na Shopee. De R$ 196,98 por apenas R$ 52,99. Confira!</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 52,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/ferramentas-em-promocao-parafusadeira-nakasaki-por-r-95-99.html" data-search="ferramentas em promoção: parafusadeira nakasaki por r$ 95,99 encontramos uma oferta na shopee para a parafusadeira furadeira nakasaki 25v com kit completo e maleta. de r$ 299,97 por r$ 95,99. confira!" data-category="Outros" data-date="2026-12-15">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820m5-mv3iib53t4owb4" alt="Ferramentas em promoção: parafusadeira Nakasaki por R$ 95,99"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Ferramentas em promoção: parafusadeira Nakasaki por R$ 95,99</h2>
+    <p class="story-excerpt">Encontramos uma oferta na Shopee para a Parafusadeira Furadeira Nakasaki 25V com kit completo e maleta. De R$ 299,97 por R$ 95,99. Confira!</p>
+    <div class="story-meta">15 de dezembro de 2026<span class="story-price">R$ 95,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/cuidados-pessoais-kit-de-navalhas-para-depilacao-facial-por-r-9-99.html" data-search="cuidados pessoais: kit de navalhas para depilação facial por r$ 9,99 precisa renovar seus itens de autocuidado? encontramos um kit de navalhas para depilação facial e sobrancelhas com um ótimo desconto na shopee." data-category="Lâminas e Cutelaria" data-date="2026-12-14">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134201-820lj-mqyjdeopozrb30" alt="Cuidados pessoais: kit de navalhas para depilação facial por R$ 9,99"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
     <h2>Cuidados pessoais: kit de navalhas para depilação facial por R$ 9,99</h2>
     <p class="story-excerpt">Precisa renovar seus itens de autocuidado? Encontramos um kit de navalhas para depilação facial e sobrancelhas com um ótimo desconto na Shopee.</p>
     <div class="story-meta">14 de dezembro de 2026<span class="story-price">R$ 9,99</span></div>
