@@ -23,11 +23,231 @@
     <div class="search-box">
       <input type="search" id="site-search" placeholder="Buscar ofertas... (ex: fritadeira, celular, tênis)" autocomplete="off">
     </div>
-    <div class="filters-row"><div class="filter-field"><label for="category-filter">Categoria</label><select id="category-filter" class="filter-select"><option value="">Todas as categorias</option><option value="Alimentação">Alimentação</option><option value="Armazenamento">Armazenamento</option><option value="Beleza e Cuidados Pessoais">Beleza e Cuidados Pessoais</option><option value="Brinquedos &amp; Mordedores">Brinquedos & Mordedores</option><option value="Brinquedos de Estímulo">Brinquedos de Estímulo</option><option value="Cadeira, Guarda-sol &amp; Cooler">Cadeira, Guarda-sol & Cooler</option><option value="Cama, Mesa &amp; Banho">Cama, Mesa & Banho</option><option value="Camping &amp; Sobrevivência">Camping & Sobrevivência</option><option value="Casa e Cozinha">Casa e Cozinha</option><option value="Consumíveis (Recompra)">Consumíveis (Recompra)</option><option value="Copos, Chopeira &amp; Cooler">Copos, Chopeira & Cooler</option><option value="Eletrônicos e Tecnologia">Eletrônicos e Tecnologia</option><option value="Elétricas Portáteis">Elétricas Portáteis</option><option value="Enxoval &amp; Roupinha">Enxoval & Roupinha</option><option value="Estética &amp; Detailing">Estética & Detailing</option><option value="Ferramentas de Cabelo">Ferramentas de Cabelo</option><option value="Ferramentas de Jardim">Ferramentas de Jardim</option><option value="Headset e Microfone">Headset e Microfone</option><option value="Higiene &amp; Banho">Higiene & Banho</option><option value="Higiene (Consumo Mensal)">Higiene (Consumo Mensal)</option><option value="Interior &amp; Conforto">Interior & Conforto</option><option value="Linhas e Anzóis">Linhas e Anzóis</option><option value="Lâminas e Cutelaria">Lâminas e Cutelaria</option><option value="Maquiagem">Maquiagem</option><option value="Medição &amp; Nivelamento">Medição & Nivelamento</option><option value="Mobiliário e Estrutura">Mobiliário e Estrutura</option><option value="Moda e Acessórios">Moda e Acessórios</option><option value="Monitoramento">Monitoramento</option><option value="Passeio &amp; Transporte">Passeio & Transporte</option><option value="Piscina Inflável, Bomba &amp; Cloro">Piscina Inflável, Bomba & Cloro</option><option value="Tático">Tático</option><option value="Unhas &amp; Depilação">Unhas & Depilação</option><option value="Vara e Molinete">Vara e Molinete</option><option value="Vestível">Vestível</option><option value="Áudio">Áudio</option></select></div><div class="filter-field"><label for="date-filter">Publicado</label><select id="date-filter" class="filter-select"><option value="">Qualquer data</option><option value="0">Hoje</option><option value="3">Últimos 3 dias</option><option value="7">Últimos 7 dias</option><option value="30">Últimos 30 dias</option></select></div></div>
+    <div class="filters-row"><div class="filter-field"><label for="category-filter">Categoria</label><select id="category-filter" class="filter-select"><option value="">Todas as categorias</option><option value="Acessórios de Treino">Acessórios de Treino</option><option value="Alimentação">Alimentação</option><option value="Alimentação Infantil">Alimentação Infantil</option><option value="Armazenamento">Armazenamento</option><option value="Automotivo">Automotivo</option><option value="Banho &amp; Tosa em Casa">Banho & Tosa em Casa</option><option value="Barbearia">Barbearia</option><option value="Beleza e Cuidados Pessoais">Beleza e Cuidados Pessoais</option><option value="Brinquedos &amp; Mordedores">Brinquedos & Mordedores</option><option value="Brinquedos de Estímulo">Brinquedos de Estímulo</option><option value="Brinquedos e Infantil">Brinquedos e Infantil</option><option value="Cadeira, Guarda-sol &amp; Cooler">Cadeira, Guarda-sol & Cooler</option><option value="Cama, Mesa &amp; Banho">Cama, Mesa & Banho</option><option value="Camping &amp; Sobrevivência">Camping & Sobrevivência</option><option value="Casa e Cozinha">Casa e Cozinha</option><option value="Conforto">Conforto</option><option value="Consumíveis (Recompra)">Consumíveis (Recompra)</option><option value="Copos, Chopeira &amp; Cooler">Copos, Chopeira & Cooler</option><option value="Eletrônicos e Tecnologia">Eletrônicos e Tecnologia</option><option value="Elétricas Portáteis">Elétricas Portáteis</option><option value="Energia &amp; Cabos">Energia & Cabos</option><option value="Enxoval &amp; Roupinha">Enxoval & Roupinha</option><option value="Estética &amp; Detailing">Estética & Detailing</option><option value="Facas &amp; EDC">Facas & EDC</option><option value="Ferramentas de Cabelo">Ferramentas de Cabelo</option><option value="Ferramentas de Jardim">Ferramentas de Jardim</option><option value="Headset e Microfone">Headset e Microfone</option><option value="Higiene &amp; Banho">Higiene & Banho</option><option value="Higiene (Consumo Mensal)">Higiene (Consumo Mensal)</option><option value="Iluminação &amp; Decor Barata">Iluminação & Decor Barata</option><option value="Interior &amp; Conforto">Interior & Conforto</option><option value="Linhas e Anzóis">Linhas e Anzóis</option><option value="Lâminas e Cutelaria">Lâminas e Cutelaria</option><option value="Mangueira e Lavadora">Mangueira e Lavadora</option><option value="Maquiagem">Maquiagem</option><option value="Medição &amp; Nivelamento">Medição & Nivelamento</option><option value="Mobiliário e Estrutura">Mobiliário e Estrutura</option><option value="Moda e Acessórios">Moda e Acessórios</option><option value="Monitoramento">Monitoramento</option><option value="Móveis de Área Externa">Móveis de Área Externa</option><option value="Passeio">Passeio</option><option value="Passeio &amp; Transporte">Passeio & Transporte</option><option value="Periféricos &amp; Home Office">Periféricos & Home Office</option><option value="Piscina Inflável, Bomba &amp; Cloro">Piscina Inflável, Bomba & Cloro</option><option value="Tratamento Capilar">Tratamento Capilar</option><option value="Tático">Tático</option><option value="Unhas &amp; Depilação">Unhas & Depilação</option><option value="Vara e Molinete">Vara e Molinete</option><option value="Vestível">Vestível</option><option value="Áudio">Áudio</option></select></div><div class="filter-field"><label for="date-filter">Publicado</label><select id="date-filter" class="filter-select"><option value="">Qualquer data</option><option value="0">Hoje</option><option value="3">Últimos 3 dias</option><option value="7">Últimos 7 dias</option><option value="30">Últimos 30 dias</option></select></div></div>
     <p id="search-empty" class="search-empty" style="display:none">Nenhuma oferta encontrada.</p>
     <div class="story-list" id="story-list">
       
-<a class="story-row story-row-featured" href="ofertas/utilidades-domesticas-e-lazer-itens-essenciais-a-partir-de-r-34-90.html" data-search="utilidades domésticas e lazer: itens essenciais a partir de r$ 34,90 confira uma seleção de ofertas em utensílios de cozinha, jardinagem, organização e costura para renovar sua casa com preços promocionais." data-category="Copos, Chopeira &amp; Cooler,Ferramentas de Jardim,Lâminas e Cutelaria,Mobiliário e Estrutura" data-date="2026-12-29">
+<a class="story-row story-row-featured" href="ofertas/itens-diversos-estilo-conforto-e-artesanato-a-partir-de-r-15-54.html" data-search="itens diversos: estilo, conforto e artesanato a partir de r$ 15,54 confira nossa curadoria de itens selecionados, unindo utilidade, conforto e personalização com descontos especiais. veja as ofertas agora." data-category="Acessórios de Treino,Banho &amp; Tosa em Casa,Camping &amp; Sobrevivência,Copos, Chopeira &amp; Cooler,Energia &amp; Cabos,Lâminas e Cutelaria,Moda e Acessórios" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-824hw-me1mqqajx1c73f" alt="Itens Diversos: Estilo, Conforto e Artesanato a partir de R$ 15,54"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Itens Diversos: Estilo, Conforto e Artesanato a partir de R$ 15,54</h2>
+    <p class="story-excerpt">Confira nossa curadoria de itens selecionados, unindo utilidade, conforto e personalização com descontos especiais. Veja as ofertas agora.</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 19,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/lazer-e-jardinagem-equipamentos-e-ferramentas-a-partir-de-r-18-99.html" data-search="lazer e jardinagem: equipamentos e ferramentas a partir de r$ 18,99 garanta itens de lazer, pesca e manutenção para o seu jardim com descontos especiais. confira nossa seleção de produtos em oferta hoje." data-category="Linhas e Anzóis,Mangueira e Lavadora,Piscina Inflável, Bomba &amp; Cloro" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lb-moiig8hymtc5a3" alt="Lazer e Jardinagem: equipamentos e ferramentas a partir de R$ 18,99"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Lazer e Jardinagem: equipamentos e ferramentas a partir de R$ 18,99</h2>
+    <p class="story-excerpt">Garanta itens de lazer, pesca e manutenção para o seu jardim com descontos especiais. Confira nossa seleção de produtos em oferta hoje.</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 79,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/artigos-taticos-e-de-sobrevivencia.html" data-search="artigos táticos e de sobrevivência artigos táticos e de sobrevivência" data-category="Facas &amp; EDC,Tático" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-meykhrauqex3d9" alt="Artigos Táticos e de Sobrevivência"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Artigos Táticos e de Sobrevivência</h2>
+    <p class="story-excerpt">Artigos Táticos e de Sobrevivência</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 39,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/manutencao-automotiva-ferramentas-e-acessorios-a-partir-de-r-28-80.html" data-search="manutenção automotiva: ferramentas e acessórios a partir de r$ 28,80 confira nossa seleção de ferramentas para manutenção automotiva e limpeza com preços especiais. economize em equipamentos essenciais para o dia a dia." data-category="Automotivo,Consumíveis (Recompra),Elétricas Portáteis" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820ls-mt6uu841aznrd6" alt="Manutenção Automotiva: ferramentas e acessórios a partir de R$ 28,80"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Manutenção Automotiva: ferramentas e acessórios a partir de R$ 28,80</h2>
+    <p class="story-excerpt">Confira nossa seleção de ferramentas para manutenção automotiva e limpeza com preços especiais. Economize em equipamentos essenciais para o dia a dia.</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 39,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/ofertas-gamer-e-cultura-pop.html" data-search="ofertas gamer e cultura pop ofertas gamer e cultura pop" data-category="Armazenamento,Casa e Cozinha" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820ld-mpwueir89x4w63" alt="Ofertas Gamer e Cultura Pop"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Ofertas Gamer e Cultura Pop</h2>
+    <p class="story-excerpt">Ofertas Gamer e Cultura Pop</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 27,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/casa-decoracao-e-organizacao-itens-a-partir-de-r-22-90.html" data-search="casa, decoração e organização: itens a partir de r$ 22,90 renove seu lar com praticidade e economia. confira nossa seleção de organizadores, mesas para home office e potes herméticos em oferta." data-category="Cama, Mesa &amp; Banho,Casa e Cozinha,Periféricos &amp; Home Office" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820le-muv4rb53u6m8fd" alt="Casa, Decoração e Organização: itens a partir de R$ 22,90"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Casa, Decoração e Organização: itens a partir de R$ 22,90</h2>
+    <p class="story-excerpt">Renove seu lar com praticidade e economia. Confira nossa seleção de organizadores, mesas para home office e potes herméticos em oferta.</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 22,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/acessorios-para-bebes-itens-de-higiene-e-passeio-a-partir-de-r-27.html" data-search="acessórios para bebês: itens de higiene e passeio a partir de r$ 27 encontre utilidades essenciais para bebês em oferta. confira descontos em carrinhos, lenços umedecidos e mamadeiras para facilitar a rotina." data-category="Alimentação Infantil,Brinquedos e Infantil,Higiene &amp; Banho" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-8258l-msn48fx1r56we9" alt="Acessórios para bebês: itens de higiene e passeio a partir de R$ 27"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Acessórios para bebês: itens de higiene e passeio a partir de R$ 27</h2>
+    <p class="story-excerpt">Encontre utilidades essenciais para bebês em oferta. Confira descontos em carrinhos, lenços umedecidos e mamadeiras para facilitar a rotina.</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 43,86</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/beleza-e-cuidados-pessoais-itens-selecionados-a-partir-de-r-29-95.html" data-search="beleza e cuidados pessoais: itens selecionados a partir de r$ 29,95 confira nossa seleção de produtos de beleza e cuidados pessoais em oferta. garanta itens de depilação e tratamento capilar com descontos especiais." data-category="Barbearia,Beleza e Cuidados Pessoais" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lw-mujrqqgsfhtt5f" alt="Beleza e Cuidados Pessoais: itens selecionados a partir de R$ 29,95"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Beleza e Cuidados Pessoais: itens selecionados a partir de R$ 29,95</h2>
+    <p class="story-excerpt">Confira nossa seleção de produtos de beleza e cuidados pessoais em oferta. Garanta itens de depilação e tratamento capilar com descontos especiais.</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 29,95</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/decoracao-com-economia-poltrona-pe-palito-suede-por-r-279-99.html" data-search="decoração com economia: poltrona pé palito suede por r$ 279,99 renove seu ambiente com a poltrona pé palito em suede. aproveite o desconto na shopee e garanta a sua por apenas r$ 279,99. confira os detalhes." data-category="Mobiliário e Estrutura" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820l9-mrjk7r1r8d8maf" alt="Decoração com economia: Poltrona Pé Palito Suede por R$ 279,99"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Decoração com economia: Poltrona Pé Palito Suede por R$ 279,99</h2>
+    <p class="story-excerpt">Renove seu ambiente com a Poltrona Pé Palito em Suede. Aproveite o desconto na Shopee e garanta a sua por apenas R$ 279,99. Confira os detalhes.</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 279,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/area-externa-conjunto-com-2-poltronas-e-mesa-por-r-1-118-26.html" data-search="área externa: conjunto com 2 poltronas e mesa por r$ 1.118,26 renove seu jardim com o conjunto de poltronas em rattan syberflex. aproveite o desconto na shopee e garanta seu kit de área externa com preço reduzido." data-category="Móveis de Área Externa" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mhrokbbmn3ltc8" alt="Área externa: conjunto com 2 poltronas e mesa por R$ 1.118,26"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Área externa: conjunto com 2 poltronas e mesa por R$ 1.118,26</h2>
+    <p class="story-excerpt">Renove seu jardim com o conjunto de poltronas em Rattan Syberflex. Aproveite o desconto na Shopee e garanta seu kit de área externa com preço reduzido.</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 1118,26</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/acessorio-para-pescaria-cadeira-jinge-22q-por-r-647-28.html" data-search="acessório para pescaria: cadeira jinge 22q por r$ 647,28 precisa de conforto na pescaria? a cadeira dobrável jinge 22q está com desconto na shopee, saindo por r$ 647,28. confira os detalhes." data-category="Cadeira, Guarda-sol &amp; Cooler" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-8259i-mutf8g5rdse856" alt="Acessório para pescaria: Cadeira Jinge 22Q por R$ 647,28"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Acessório para pescaria: Cadeira Jinge 22Q por R$ 647,28</h2>
+    <p class="story-excerpt">Precisa de conforto na pescaria? A cadeira dobrável Jinge 22Q está com desconto na Shopee, saindo por R$ 647,28. Confira os detalhes.</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 647,28</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/equipamento-tatico-luva-invictus-crasher-police-por-r-423-33.html" data-search="equipamento tático: luva invictus crasher police por r$ 423,33 procurando proteção e aderência? a luva tática invictus crasher police está disponível na shopee por r$ 423,33. confira os detalhes desta oferta." data-category="Tático" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rfi4-m9vw5tojq7c913" alt="Equipamento tático: Luva Invictus Crasher Police por R$ 423,33"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Equipamento tático: Luva Invictus Crasher Police por R$ 423,33</h2>
+    <p class="story-excerpt">Procurando proteção e aderência? A luva tática Invictus Crasher Police está disponível na Shopee por R$ 423,33. Confira os detalhes desta oferta.</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 423,33</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/conforto-para-seu-pet-cama-com-fundo-impermeavel-por-r-57-99.html" data-search="conforto para seu pet: cama com fundo impermeável por r$ 57,99 garanta a caminha para seu cão ou gato com fundo impermeável e zíper. aproveite a oferta na shopee com desconto, saindo por apenas r$ 57,99." data-category="Conforto" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81ztc-mk3niuyi7s3kd3" alt="Conforto para seu pet: Cama com fundo impermeável por R$ 57,99"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Conforto para seu pet: Cama com fundo impermeável por R$ 57,99</h2>
+    <p class="story-excerpt">Garanta a caminha para seu cão ou gato com fundo impermeável e zíper. Aproveite a oferta na Shopee com desconto, saindo por apenas R$ 57,99.</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 57,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/acessorios-para-pets-peitoral-de-couro-para-caes-por-r-79-99.html" data-search="acessórios para pets: peitoral de couro para cães por r$ 79,99 procurando um peitoral resistente para seu cão? o modelo em couro está com desconto na shopee, saindo de r$ 129 por apenas r$ 79,99. confira." data-category="Passeio" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820l4-mqf1stpkdhxe4f" alt="Acessórios para pets: Peitoral de couro para cães por R$ 79,99"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Acessórios para pets: Peitoral de couro para cães por R$ 79,99</h2>
+    <p class="story-excerpt">Procurando um peitoral resistente para seu cão? O modelo em couro está com desconto na Shopee, saindo de R$ 129 por apenas R$ 79,99. Confira.</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 79,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/upgrade-no-setup-kit-com-3-luminarias-led-modernas-por-r-235-24.html" data-search="upgrade no setup: kit com 3 luminárias led modernas por r$ 235,24 quer deixar seu quarto mais moderno? confira o kit de luminárias led em oferta na shopee por r$ 235,24 e transforme a iluminação do seu setup." data-category="Iluminação &amp; Decor Barata" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rdx7-mchvmuusqez260" alt="Upgrade no setup: Kit com 3 Luminárias LED modernas por R$ 235,24"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Upgrade no setup: Kit com 3 Luminárias LED modernas por R$ 235,24</h2>
+    <p class="story-excerpt">Quer deixar seu quarto mais moderno? Confira o kit de luminárias LED em oferta na Shopee por R$ 235,24 e transforme a iluminação do seu setup.</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 235,24</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/passeio-infantil-quadriciclo-com-empurrador-e-som-por-r-369-90.html" data-search="passeio infantil: quadriciclo com empurrador e som por r$ 369,90 o quadriciclo infantil musical está em oferta na shopee. confira como garantir o brinquedo que auxilia no desenvolvimento dos pequenos por r$ 369,90." data-category="Passeio &amp; Transporte" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-m2s5htox16fpfd" alt="Passeio infantil: Quadriciclo com empurrador e som por R$ 369,90"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Passeio infantil: Quadriciclo com empurrador e som por R$ 369,90</h2>
+    <p class="story-excerpt">O quadriciclo infantil musical está em oferta na Shopee. Confira como garantir o brinquedo que auxilia no desenvolvimento dos pequenos por R$ 369,90.</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 369,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/2026-t800-ultra-3-max-mais-recente-smartwatch-relogio-inteligente-nfc-serie-10-2.html" data-search="2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2.19polegadas sem fio 2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2.19polegadas sem fio" data-category="Vestível" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mhq4f2lhz40397" alt="2026 T800 Ultra 3 MAX Mais Recente Smartwatch Relógio Inteligente NFC Série 10 2.19Polegadas Sem Fio"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>2026 T800 Ultra 3 MAX Mais Recente Smartwatch Relógio Inteligente NFC Série 10 2.19Polegadas Sem Fio</h2>
+    <p class="story-excerpt">2026 T800 Ultra 3 MAX Mais Recente Smartwatch Relógio Inteligente NFC Série 10 2.19Polegadas Sem Fio</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 39,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-wella-profissional-invigo-nutri-enrich.html" data-search="kit wella profissional invigo nutri-enrich kit wella profissional invigo nutri-enrich" data-category="Tratamento Capilar" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-8258i-mg6htfwcrrij4f" alt="Kit Wella Profissional Invigo Nutri-Enrich"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit Wella Profissional Invigo Nutri-Enrich</h2>
+    <p class="story-excerpt">Kit Wella Profissional Invigo Nutri-Enrich</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 499,98</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/relogio-smartwatch-7-pulseiras-smartwatch-7-pulseiras-relogio-inteligente-7-puls.html" data-search="relógio smartwatch 7 pulseiras smartwatch 7 pulseiras relógio inteligente 7 pulseiras smartwatch bluetooth relógio digit relógio smartwatch 7 pulseiras smartwatch 7 pulseiras relógio inteligente 7 pulseiras smartwatch bluetooth relógio digit" data-category="Eletrônicos e Tecnologia" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820mg-mq5aeqj0vwub92" alt="Relógio Smartwatch 7 Pulseiras Smartwatch 7 Pulseiras Relógio Inteligente 7 Pulseiras Smartwatch Bluetooth Relógio Digit"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Relógio Smartwatch 7 Pulseiras Smartwatch 7 Pulseiras Relógio Inteligente 7 Pulseiras Smartwatch Bluetooth Relógio Digit</h2>
+    <p class="story-excerpt">Relógio Smartwatch 7 Pulseiras Smartwatch 7 Pulseiras Relógio Inteligente 7 Pulseiras Smartwatch Bluetooth Relógio Digit</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 179,89</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-estetica-automotiva-vonixx-v-floc-tok-final-intense-240ml-pneu-pretinho-pano.html" data-search="kit estética automotiva vonixx v-floc tok final intense 240ml pneu pretinho pano pincel e aplicador kit estética automotiva vonixx v-floc tok final intense 240ml pneu pretinho pano pincel e aplicador" data-category="Automotivo" data-date="2026-12-29">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820l7-mwblzncd45xc0a" alt="Kit Estética Automotiva Vonixx V-Floc Tok Final Intense 240ml Pneu Pretinho Pano Pincel E Aplicador"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit Estética Automotiva Vonixx V-Floc Tok Final Intense 240ml Pneu Pretinho Pano Pincel E Aplicador</h2>
+    <p class="story-excerpt">Kit Estética Automotiva Vonixx V-Floc Tok Final Intense 240ml Pneu Pretinho Pano Pincel E Aplicador</p>
+    <div class="story-meta">29 de dezembro de 2026<span class="story-price">R$ 129,92</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/utilidades-domesticas-e-lazer-itens-essenciais-a-partir-de-r-34-90.html" data-search="utilidades domésticas e lazer: itens essenciais a partir de r$ 34,90 confira uma seleção de ofertas em utensílios de cozinha, jardinagem, organização e costura para renovar sua casa com preços promocionais." data-category="Copos, Chopeira &amp; Cooler,Ferramentas de Jardim,Lâminas e Cutelaria,Mobiliário e Estrutura" data-date="2026-12-29">
   <div class="story-thumb"><img src="https://cf.shopee.com.br/file/509d25b46f03a884f113ecf1112e17c0" alt="Utilidades Domésticas e Lazer: itens essenciais a partir de R$ 34,90"></div>
   <div class="story-content">
     <span class="story-badge">Coletânea</span>
