@@ -23,11 +23,517 @@
     <div class="search-box">
       <input type="search" id="site-search" placeholder="Buscar ofertas... (ex: fritadeira, celular, tênis)" autocomplete="off">
     </div>
-    <div class="filters-row"><div class="filter-field"><label for="category-filter">Categoria</label><select id="category-filter" class="filter-select"><option value="">Todas as categorias</option><option value="Acessórios de Treino">Acessórios de Treino</option><option value="Alimentação">Alimentação</option><option value="Alimentação Infantil">Alimentação Infantil</option><option value="Armazenamento">Armazenamento</option><option value="Automotivo">Automotivo</option><option value="Banho &amp; Tosa em Casa">Banho & Tosa em Casa</option><option value="Barbearia">Barbearia</option><option value="Beleza e Cuidados Pessoais">Beleza e Cuidados Pessoais</option><option value="Brinquedos &amp; Mordedores">Brinquedos & Mordedores</option><option value="Brinquedos de Estímulo">Brinquedos de Estímulo</option><option value="Brinquedos e Infantil">Brinquedos e Infantil</option><option value="Cadeira e Mesa">Cadeira e Mesa</option><option value="Cadeira, Guarda-sol &amp; Cooler">Cadeira, Guarda-sol & Cooler</option><option value="Caixas e Organizadores">Caixas e Organizadores</option><option value="Cama, Mesa &amp; Banho">Cama, Mesa & Banho</option><option value="Camping &amp; Sobrevivência">Camping & Sobrevivência</option><option value="Casa e Cozinha">Casa e Cozinha</option><option value="Conforto">Conforto</option><option value="Consumíveis (Recompra)">Consumíveis (Recompra)</option><option value="Copos, Chopeira &amp; Cooler">Copos, Chopeira & Cooler</option><option value="Eletrônicos e Tecnologia">Eletrônicos e Tecnologia</option><option value="Elétricas Portáteis">Elétricas Portáteis</option><option value="Energia &amp; Cabos">Energia & Cabos</option><option value="Enxoval &amp; Roupinha">Enxoval & Roupinha</option><option value="Espeto, Grelha &amp; Churrasqueira Portátil">Espeto, Grelha & Churrasqueira Portátil</option><option value="Esporte e Lazer">Esporte e Lazer</option><option value="Estética &amp; Detailing">Estética & Detailing</option><option value="Facas &amp; EDC">Facas & EDC</option><option value="Facas e Cutelaria">Facas e Cutelaria</option><option value="Ferramentas de Cabelo">Ferramentas de Cabelo</option><option value="Ferramentas de Jardim">Ferramentas de Jardim</option><option value="Headset e Microfone">Headset e Microfone</option><option value="Higiene &amp; Banho">Higiene & Banho</option><option value="Higiene (Consumo Mensal)">Higiene (Consumo Mensal)</option><option value="Iluminação &amp; Decor Barata">Iluminação & Decor Barata</option><option value="Iluminação RGB e Suportes">Iluminação RGB e Suportes</option><option value="Insumos e Descartáveis">Insumos e Descartáveis</option><option value="Interior &amp; Conforto">Interior & Conforto</option><option value="Limpeza Prática">Limpeza Prática</option><option value="Linhas e Anzóis">Linhas e Anzóis</option><option value="Lâminas e Cutelaria">Lâminas e Cutelaria</option><option value="Mangueira e Lavadora">Mangueira e Lavadora</option><option value="Maquiagem">Maquiagem</option><option value="Medição &amp; Nivelamento">Medição & Nivelamento</option><option value="Mobiliário e Estrutura">Mobiliário e Estrutura</option><option value="Moda e Acessórios">Moda e Acessórios</option><option value="Monitoramento">Monitoramento</option><option value="Móveis de Área Externa">Móveis de Área Externa</option><option value="Passeio">Passeio</option><option value="Passeio &amp; Transporte">Passeio & Transporte</option><option value="Periféricos &amp; Home Office">Periféricos & Home Office</option><option value="Piscina Inflável, Bomba &amp; Cloro">Piscina Inflável, Bomba & Cloro</option><option value="Produtos de Barbear">Produtos de Barbear</option><option value="Recuperação">Recuperação</option><option value="Skincare">Skincare</option><option value="Tratamento Capilar">Tratamento Capilar</option><option value="Tático">Tático</option><option value="Unhas &amp; Depilação">Unhas & Depilação</option><option value="Vara e Molinete">Vara e Molinete</option><option value="Vestível">Vestível</option><option value="Áudio">Áudio</option></select></div><div class="filter-field"><label for="date-filter">Publicado</label><select id="date-filter" class="filter-select"><option value="">Qualquer data</option><option value="0">Hoje</option><option value="3">Últimos 3 dias</option><option value="7">Últimos 7 dias</option><option value="30">Últimos 30 dias</option></select></div></div>
+    <div class="filters-row"><div class="filter-field"><label for="category-filter">Categoria</label><select id="category-filter" class="filter-select"><option value="">Todas as categorias</option><option value="Acessórios de Bancada">Acessórios de Bancada</option><option value="Acessórios de Treino">Acessórios de Treino</option><option value="Alimentação">Alimentação</option><option value="Alimentação Infantil">Alimentação Infantil</option><option value="Armazenamento">Armazenamento</option><option value="Automotivo">Automotivo</option><option value="Banho &amp; Tosa em Casa">Banho & Tosa em Casa</option><option value="Barbearia">Barbearia</option><option value="Beleza e Cuidados Pessoais">Beleza e Cuidados Pessoais</option><option value="Brinquedos &amp; Mordedores">Brinquedos & Mordedores</option><option value="Brinquedos de Estímulo">Brinquedos de Estímulo</option><option value="Brinquedos e Infantil">Brinquedos e Infantil</option><option value="Cadeira e Mesa">Cadeira e Mesa</option><option value="Cadeira, Guarda-sol &amp; Cooler">Cadeira, Guarda-sol & Cooler</option><option value="Caixas e Organizadores">Caixas e Organizadores</option><option value="Cama, Mesa &amp; Banho">Cama, Mesa & Banho</option><option value="Camping &amp; Sobrevivência">Camping & Sobrevivência</option><option value="Casa e Cozinha">Casa e Cozinha</option><option value="Conforto">Conforto</option><option value="Consumíveis (Recompra)">Consumíveis (Recompra)</option><option value="Copos, Chopeira &amp; Cooler">Copos, Chopeira & Cooler</option><option value="EPI &amp; Organização">EPI & Organização</option><option value="Eletrônicos e Tecnologia">Eletrônicos e Tecnologia</option><option value="Elétricas Portáteis">Elétricas Portáteis</option><option value="Energia &amp; Cabos">Energia & Cabos</option><option value="Enxoval &amp; Roupinha">Enxoval & Roupinha</option><option value="Espeto, Grelha &amp; Churrasqueira Portátil">Espeto, Grelha & Churrasqueira Portátil</option><option value="Esporte e Lazer">Esporte e Lazer</option><option value="Estética &amp; Detailing">Estética & Detailing</option><option value="Facas &amp; EDC">Facas & EDC</option><option value="Facas e Cutelaria">Facas e Cutelaria</option><option value="Ferramentas de Cabelo">Ferramentas de Cabelo</option><option value="Ferramentas de Jardim">Ferramentas de Jardim</option><option value="Headset e Microfone">Headset e Microfone</option><option value="Higiene &amp; Banho">Higiene & Banho</option><option value="Higiene (Consumo Mensal)">Higiene (Consumo Mensal)</option><option value="Iluminação &amp; Decor Barata">Iluminação & Decor Barata</option><option value="Iluminação RGB e Suportes">Iluminação RGB e Suportes</option><option value="Insumos e Descartáveis">Insumos e Descartáveis</option><option value="Interior &amp; Conforto">Interior & Conforto</option><option value="Iscas Artificiais">Iscas Artificiais</option><option value="Jogos e Ferramentas Manuais">Jogos e Ferramentas Manuais</option><option value="Lava Autos">Lava Autos</option><option value="Limpeza Prática">Limpeza Prática</option><option value="Linhas e Anzóis">Linhas e Anzóis</option><option value="Lâminas e Cutelaria">Lâminas e Cutelaria</option><option value="Mangueira e Lavadora">Mangueira e Lavadora</option><option value="Maquiagem">Maquiagem</option><option value="Medição &amp; Nivelamento">Medição & Nivelamento</option><option value="Mobiliário e Estrutura">Mobiliário e Estrutura</option><option value="Moda e Acessórios">Moda e Acessórios</option><option value="Monitoramento">Monitoramento</option><option value="Móveis de Área Externa">Móveis de Área Externa</option><option value="Outros">Outros</option><option value="Passeio">Passeio</option><option value="Passeio &amp; Transporte">Passeio & Transporte</option><option value="Periféricos">Periféricos</option><option value="Periféricos &amp; Home Office">Periféricos & Home Office</option><option value="Piscina Inflável, Bomba &amp; Cloro">Piscina Inflável, Bomba & Cloro</option><option value="Produtos de Barbear">Produtos de Barbear</option><option value="Recuperação">Recuperação</option><option value="Skincare">Skincare</option><option value="Sono &amp; Segurança">Sono & Segurança</option><option value="Tratamento Capilar">Tratamento Capilar</option><option value="Tático">Tático</option><option value="Unhas &amp; Depilação">Unhas & Depilação</option><option value="Vara e Molinete">Vara e Molinete</option><option value="Vasos e Substrato">Vasos e Substrato</option><option value="Vestuário &amp; Calçado">Vestuário & Calçado</option><option value="Vestível">Vestível</option><option value="Áudio">Áudio</option></select></div><div class="filter-field"><label for="date-filter">Publicado</label><select id="date-filter" class="filter-select"><option value="">Qualquer data</option><option value="0">Hoje</option><option value="3">Últimos 3 dias</option><option value="7">Últimos 7 dias</option><option value="30">Últimos 30 dias</option></select></div></div>
     <p id="search-empty" class="search-empty" style="display:none">Nenhuma oferta encontrada.</p>
     <div class="story-list" id="story-list">
       
-<a class="story-row story-row-featured" href="ofertas/esportes-e-lazer.html" data-search="esportes e lazer esportes e lazer" data-category="Piscina Inflável, Bomba &amp; Cloro" data-date="2026-12-30">
+<a class="story-row story-row-featured" href="ofertas/poltrona-decorativa-tillaktilla-corino-consultorio-recepcao-sala-courino.html" data-search="poltrona decorativa tillaktilla corino - consultório recepção sala courino poltrona decorativa tillaktilla corino - consultório recepção sala courino" data-category="Mobiliário e Estrutura" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lt-mnxcusflfdoicb" alt="Poltrona Decorativa TillakTilla CORINO - Consultório Recepção Sala COURINO"></div>
+  <div class="story-content">
+    <span class="story-badge">Destaque</span>
+    <h2>Poltrona Decorativa TillakTilla CORINO - Consultório Recepção Sala COURINO</h2>
+    <p class="story-excerpt">Poltrona Decorativa TillakTilla CORINO - Consultório Recepção Sala COURINO</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 184,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/espanador-vassoura-feito-em-madeira-para-barbearia-remove-resto-de-pelos-cabelos.html" data-search="espanador vassoura feito em madeira para barbearia remove resto de pelos cabelos barba espanador vassoura feito em madeira para barbearia remove resto de pelos cabelos barba" data-category="Acessórios de Bancada" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820m1-ms5xnooenapye7" alt="Espanador Vassoura Feito Em Madeira para Barbearia Remove Resto de Pelos Cabelos Barba"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Espanador Vassoura Feito Em Madeira para Barbearia Remove Resto de Pelos Cabelos Barba</h2>
+    <p class="story-excerpt">Espanador Vassoura Feito Em Madeira para Barbearia Remove Resto de Pelos Cabelos Barba</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 19,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-6-alisantes-embelleze-hene-pelucia-medio-pouch-180g.html" data-search="kit 6 alisantes embelleze henê pelúcia médio pouch 180g kit 6 alisantes embelleze henê pelúcia médio pouch 180g" data-category="Barbearia" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820m6-mmppideddfd0bc" alt="Kit 6 Alisantes Embelleze Henê Pelúcia Médio Pouch 180g"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit 6 Alisantes Embelleze Henê Pelúcia Médio Pouch 180g</h2>
+    <p class="story-excerpt">Kit 6 Alisantes Embelleze Henê Pelúcia Médio Pouch 180g</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 74,4</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-10-20-30-toalhas-de-mesa-plastica-70x70-descartavel-leitosa-lisa-colorida-pa.html" data-search="kit 10 20 30 toalhas de mesa plástica 70x70 descartável leitosa lisa colorida para festa aniversário convidados kit 10 20 30 toalhas de mesa plástica 70x70 descartável leitosa lisa colorida para festa aniversário convidados" data-category="Insumos e Descartáveis" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lm-mwfwgiuhxon7ad" alt="Kit 10 20 30 Toalhas de Mesa Plástica 70x70 Descartável Leitosa Lisa Colorida para Festa Aniversário Convidados"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit 10 20 30 Toalhas de Mesa Plástica 70x70 Descartável Leitosa Lisa Colorida para Festa Aniversário Convidados</h2>
+    <p class="story-excerpt">Kit 10 20 30 Toalhas de Mesa Plástica 70x70 Descartável Leitosa Lisa Colorida para Festa Aniversário Convidados</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 16,59</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/coletor-laminas-descartavel-ou-reutilizavel-barbear-barbearia-descarte-seguro-hi.html" data-search="coletor lâminas descartável ou reutilizável barbear barbearia descarte seguro higiênico coletor lâminas descartável ou reutilizável barbear barbearia descarte seguro higiênico" data-category="Lâminas e Cutelaria" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820li-mrb14h7fcow4c3" alt="Coletor Lâminas Descartável ou Reutilizável Barbear Barbearia Descarte Seguro Higiênico"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Coletor Lâminas Descartável ou Reutilizável Barbear Barbearia Descarte Seguro Higiênico</h2>
+    <p class="story-excerpt">Coletor Lâminas Descartável ou Reutilizável Barbear Barbearia Descarte Seguro Higiênico</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 29,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/buchas-vegetais-para-plantas-orquideas-vaso-substrato-jardinagem-natural-13x9cm.html" data-search="buchas vegetais para plantas orquídeas vaso substrato jardinagem natural 13x9cm buchas vegetais para plantas orquídeas vaso substrato jardinagem natural 13x9cm" data-category="Vasos e Substrato" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-8259s-mtynxfp98nwqd6" alt="Buchas Vegetais Para Plantas Orquídeas Vaso Substrato Jardinagem Natural 13x9cm"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Buchas Vegetais Para Plantas Orquídeas Vaso Substrato Jardinagem Natural 13x9cm</h2>
+    <p class="story-excerpt">Buchas Vegetais Para Plantas Orquídeas Vaso Substrato Jardinagem Natural 13x9cm</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 11,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-2-capas-50x50-area-externa-xadrez-jardim-varanda-piscina-linha-premium-area-.html" data-search="kit 2 capas 50x50 área externa xadrez jardim varanda piscina linha premium área gourmet toque suave kit 2 capas 50x50 área externa xadrez jardim varanda piscina linha premium área gourmet toque suave" data-category="Móveis de Área Externa" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81zti-mkvfskra1nnmf4" alt="KIT 2 Capas 50X50 Área Externa Xadrez Jardim Varanda Piscina Linha Premium Área Gourmet Toque Suave"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>KIT 2 Capas 50X50 Área Externa Xadrez Jardim Varanda Piscina Linha Premium Área Gourmet Toque Suave</h2>
+    <p class="story-excerpt">KIT 2 Capas 50X50 Área Externa Xadrez Jardim Varanda Piscina Linha Premium Área Gourmet Toque Suave</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 99,8</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/grelha-baby-53x17cm-para-churrasco.html" data-search="grelha baby 53x17cm para churrasco grelha baby 53x17cm para churrasco" data-category="Espeto, Grelha &amp; Churrasqueira Portátil" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820li-mtdtbjtzpy4i4d" alt="Grelha Baby 53x17cm para Churrasco"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Grelha Baby 53x17cm para Churrasco</h2>
+    <p class="story-excerpt">Grelha Baby 53x17cm para Churrasco</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 22,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/h-maston-teclado-mecanico-65-tk10-teclado-gamer-mecanico-teclado-mecanico-sem-fi.html" data-search="h&#x27;maston teclado mecânico 65% tk10 teclado gamer mecanico teclado mecânico sem fio teclado gamer sem fio h&#x27;maston teclado mecânico 65% tk10 teclado gamer mecanico teclado mecânico sem fio teclado gamer sem fio" data-category="Periféricos" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820l9-ms0pc1fu3h8n78" alt="H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Teclado Mecânico Sem Fio Teclado Gamer Sem Fio"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Teclado Mecânico Sem Fio Teclado Gamer Sem Fio</h2>
+    <p class="story-excerpt">H'MASTON Teclado Mecânico 65% TK10 Teclado Gamer Mecanico Teclado Mecânico Sem Fio Teclado Gamer Sem Fio</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 229,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/mesa-gamer-profissional-efeito-carbono-120x60-com-led-rgb-e-sem-led-e-mousepad.html" data-search="mesa gamer profissional efeito carbono 120x60 com led rgb e sem led e mousepad mesa gamer profissional efeito carbono 120x60 com led rgb e sem led e mousepad" data-category="Iluminação RGB e Suportes" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81zuc-mky8ua6ob6696f" alt="Mesa Gamer Profissional Efeito Carbono 120x60 COM LED RGB e SEM LED e MousePad"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Mesa Gamer Profissional Efeito Carbono 120x60 COM LED RGB e SEM LED e MousePad</h2>
+    <p class="story-excerpt">Mesa Gamer Profissional Efeito Carbono 120x60 COM LED RGB e SEM LED e MousePad</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 449,77</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/cadeira-gamer-ergonomica-anime-bacon-gamer-premium-cinza-reclinavel-linho.html" data-search="cadeira gamer ergonômica anime bacon gamer premium cinza reclinável linho cadeira gamer ergonômica anime bacon gamer premium cinza reclinável linho" data-category="Cadeira e Mesa" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820mf-msd9ww49ay2s9f" alt="Cadeira gamer Ergonômica Anime Bacon Gamer Premium Cinza Reclinável Linho"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Cadeira gamer Ergonômica Anime Bacon Gamer Premium Cinza Reclinável Linho</h2>
+    <p class="story-excerpt">Cadeira gamer Ergonômica Anime Bacon Gamer Premium Cinza Reclinável Linho</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 990</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/saca-areia-furador-suporte-guarda-sol-e-vara-de-pescar-praia-verao-camping-sem-o.html" data-search="saca areia furador suporte guarda-sol  e vara de pescar praia verão camping sem opção de cores saca areia furador suporte guarda-sol  e vara de pescar praia verão camping sem opção de cores" data-category="Vara e Molinete" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-8261b-mjlc5piptg5g55" alt="Saca Areia Furador Suporte Guarda-sol  e vara de pescar Praia Verão Camping sem opção de cores"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Saca Areia Furador Suporte Guarda-sol  e vara de pescar Praia Verão Camping sem opção de cores</h2>
+    <p class="story-excerpt">Saca Areia Furador Suporte Guarda-sol  e vara de pescar Praia Verão Camping sem opção de cores</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 26,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-pesca-vara-telescopica-e-kit-completo-acessorios-para-pesca-canico-enrolador.html" data-search="kit pesca vara telescópica e kit completo acessórios para pesca caniço enrolador de linha maleta caixa organizadora kit pesca vara telescópica e kit completo acessórios para pesca caniço enrolador de linha maleta caixa organizadora" data-category="Caixas e Organizadores" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-mb2tiosh660p5a" alt="Kit Pesca Vara Telescópica e Kit Completo Acessórios para Pesca Caniço Enrolador de Linha Maleta Caixa Organizadora"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit Pesca Vara Telescópica e Kit Completo Acessórios para Pesca Caniço Enrolador de Linha Maleta Caixa Organizadora</h2>
+    <p class="story-excerpt">Kit Pesca Vara Telescópica e Kit Completo Acessórios para Pesca Caniço Enrolador de Linha Maleta Caixa Organizadora</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 51,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/iscas-artificial-jig-de-pesca-com-anzol-7g-10g-15g-20g-30g-a-laser-forma-de-jig.html" data-search="iscas artificial jig de pesca com anzol 7g/10g/15g/20g/30g a laser forma de jig iscas artificial jig de pesca com anzol 7g/10g/15g/20g/30g a laser forma de jig" data-category="Iscas Artificiais" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7qvfw-lflxztyt3eodf8" alt="iscas artificial jig de pesca Com Anzol 7g/10g/15g/20g/30g A Laser forma de jig"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>iscas artificial jig de pesca Com Anzol 7g/10g/15g/20g/30g A Laser forma de jig</h2>
+    <p class="story-excerpt">iscas artificial jig de pesca Com Anzol 7g/10g/15g/20g/30g A Laser forma de jig</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 6,66</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/faca-tatica-pequena-pesca-edc.html" data-search="faca tática pequena pesca edc faca tática pequena pesca edc" data-category="Facas &amp; EDC" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mf73cicatdl362" alt="Faca Tática pequena Pesca EDC"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Faca Tática pequena Pesca EDC</h2>
+    <p class="story-excerpt">Faca Tática pequena Pesca EDC</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 65,54</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/mini-faca-esportiva-compacta-multiuso-edc-com-bainha-e-clip-tatico.html" data-search="mini faca esportiva compacta multiuso edc com bainha e clip tático mini faca esportiva compacta multiuso edc com bainha e clip tático" data-category="Facas &amp; EDC" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81ztc-mkdwdg8xmbcye1" alt="Mini Faca Esportiva Compacta Multiuso EDC com Bainha e Clip Tático"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Mini Faca Esportiva Compacta Multiuso EDC com Bainha e Clip Tático</h2>
+    <p class="story-excerpt">Mini Faca Esportiva Compacta Multiuso EDC com Bainha e Clip Tático</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 39,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/cama-caminha-pet-cachorro-gato-tamanho-p-m-g-confortavel-com-ziper-lavavel-almof.html" data-search="cama caminha pet cachorro gato tamanho p,m,g confortável com zíper lavável + almofadinha cama caminha pet cachorro gato tamanho p,m,g confortável com zíper lavável + almofadinha" data-category="Conforto" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mi00v0wrf5du53" alt="Cama Caminha Pet Cachorro Gato tamanho p,m,g confortável com zíper lavável + almofadinha"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Cama Caminha Pet Cachorro Gato tamanho p,m,g confortável com zíper lavável + almofadinha</h2>
+    <p class="story-excerpt">Cama Caminha Pet Cachorro Gato tamanho p,m,g confortável com zíper lavável + almofadinha</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 59,97</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/coleira-peitoral-pet-cachorro-gato-com-guia-tipo-colete-confortavel-pequeno-medi.html" data-search="coleira peitoral pet cachorro gato com guia tipo colete confortável pequeno médio respirável anti puxão passeio coleira peitoral pet cachorro gato com guia tipo colete confortável pequeno médio respirável anti puxão passeio" data-category="Passeio" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lu-mtvc3mv7exhc8c" alt="Coleira Peitoral Pet Cachorro Gato Com Guia Tipo Colete Confortável Pequeno Médio Respirável Anti Puxão Passeio"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Coleira Peitoral Pet Cachorro Gato Com Guia Tipo Colete Confortável Pequeno Médio Respirável Anti Puxão Passeio</h2>
+    <p class="story-excerpt">Coleira Peitoral Pet Cachorro Gato Com Guia Tipo Colete Confortável Pequeno Médio Respirável Anti Puxão Passeio</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 15,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-flange-furo-20mm-porca-adaptador-para-esmerilhadeira-politrizes-discos-corte.html" data-search="kit flange furo 20mm + porca adaptador para esmerilhadeira politrizes discos corte porcelanato 2 peças rosca m14 kit flange furo 20mm + porca adaptador para esmerilhadeira politrizes discos corte porcelanato 2 peças rosca m14" data-category="Consumíveis (Recompra)" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820m6-mu5cqyciwtmq29" alt="Kit Flange Furo 20mm + Porca Adaptador Para Esmerilhadeira Politrizes Discos Corte Porcelanato 2 Peças Rosca M14"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit Flange Furo 20mm + Porca Adaptador Para Esmerilhadeira Politrizes Discos Corte Porcelanato 2 Peças Rosca M14</h2>
+    <p class="story-excerpt">Kit Flange Furo 20mm + Porca Adaptador Para Esmerilhadeira Politrizes Discos Corte Porcelanato 2 Peças Rosca M14</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 19,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/painel-organizador-de-ferramentas-painel-para-ferramentas-painel-de-aco-organiza.html" data-search="painel organizador de ferramentas painel para ferramentas painel de aço organizador 970x640mm presto painel organizador de ferramentas painel para ferramentas painel de aço organizador 970x640mm presto" data-category="EPI &amp; Organização" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820md-mq1xo4z6j2822c" alt="Painel Organizador de Ferramentas Painel Para Ferramentas Painel de Aço Organizador 970x640mm Presto"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Painel Organizador de Ferramentas Painel Para Ferramentas Painel de Aço Organizador 970x640mm Presto</h2>
+    <p class="story-excerpt">Painel Organizador de Ferramentas Painel Para Ferramentas Painel de Aço Organizador 970x640mm Presto</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 147,46</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-maleta-estojo-ferramentas-9-pecas-martelo-alicate-chave-de-fenda-trena-porta.html" data-search="kit maleta estojo ferramentas 9 peças martelo alicate chave de fenda trena portátil kit maleta estojo ferramentas 9 peças martelo alicate chave de fenda trena portátil" data-category="Medição &amp; Nivelamento" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-ly410jtb3aif04" alt="Kit Maleta Estojo Ferramentas 9 Peças Martelo Alicate Chave de Fenda Trena Portátil"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit Maleta Estojo Ferramentas 9 Peças Martelo Alicate Chave de Fenda Trena Portátil</h2>
+    <p class="story-excerpt">Kit Maleta Estojo Ferramentas 9 Peças Martelo Alicate Chave de Fenda Trena Portátil</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 34,88</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-jogo-de-chave-de-vela-6-pecas-de-8-a-17mm-em-aco-ferramenta-manual-para-meca.html" data-search="kit jogo de chave de vela 6 peças de 8 a 17mm em aço ferramenta manual para mecânica automotiva e reparos gerais kit jogo de chave de vela 6 peças de 8 a 17mm em aço ferramenta manual para mecânica automotiva e reparos gerais" data-category="Jogos e Ferramentas Manuais" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-8258a-mti6593nw0zq27" alt="Kit Jogo De Chave De Vela 6 Peças De 8 A 17mm Em Aço Ferramenta Manual para Mecânica Automotiva e Reparos Gerais"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit Jogo De Chave De Vela 6 Peças De 8 A 17mm Em Aço Ferramenta Manual para Mecânica Automotiva e Reparos Gerais</h2>
+    <p class="story-excerpt">Kit Jogo De Chave De Vela 6 Peças De 8 A 17mm Em Aço Ferramenta Manual para Mecânica Automotiva e Reparos Gerais</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 20,78</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/flotador-multiuso-limpa-toda-superficie-concentrado-rdm.html" data-search="flotador multiuso limpa toda superfície concentrado rdm flotador multiuso limpa toda superfície concentrado rdm" data-category="Limpeza Prática" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81ztk-ml4zn2piqex04c" alt="Flotador Multiuso Limpa Toda Superfície Concentrado RDM"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Flotador Multiuso Limpa Toda Superfície Concentrado RDM</h2>
+    <p class="story-excerpt">Flotador Multiuso Limpa Toda Superfície Concentrado RDM</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 34,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/calca-legging-canelada-de-cintura-alta-sem-costura-para-academia-feminina-elasti.html" data-search="calça legging canelada de cintura alta sem costura para academia feminina, elástica e fitness calça legging canelada de cintura alta sem costura para academia feminina, elástica e fitness" data-category="Vestuário &amp; Calçado" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-lzhsnpao0az924" alt="Calça Legging Canelada de Cintura Alta Sem Costura para Academia Feminina, Elástica e Fitness"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Calça Legging Canelada de Cintura Alta Sem Costura para Academia Feminina, Elástica e Fitness</h2>
+    <p class="story-excerpt">Calça Legging Canelada de Cintura Alta Sem Costura para Academia Feminina, Elástica e Fitness</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 32,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/bebe-menina-primeiro-walker-sapatos-sola-macia-couro-do-plutonio-berco-antiderra.html" data-search="bebê menina primeiro walker sapatos sola macia couro do plutônio berço antiderrapante arco princesa infantil criança rec bebê menina primeiro walker sapatos sola macia couro do plutônio berço antiderrapante arco princesa infantil criança rec" data-category="Sono &amp; Segurança" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134301-822y4-mi5cl0z8zj7m83" alt="Bebê Menina Primeiro Walker Sapatos Sola Macia Couro Do Plutônio Berço Antiderrapante Arco Princesa Infantil Criança Rec"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Bebê Menina Primeiro Walker Sapatos Sola Macia Couro Do Plutônio Berço Antiderrapante Arco Princesa Infantil Criança Rec</h2>
+    <p class="story-excerpt">Bebê Menina Primeiro Walker Sapatos Sola Macia Couro Do Plutônio Berço Antiderrapante Arco Princesa Infantil Criança Rec</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 22,13</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-2-mamadeiras-premium-para-bebe-mamadeira-petita-270ml-para-bebes-menino-e-me.html" data-search="kit 2 mamadeiras premium para bebê mamadeira petita 270ml para bebes menino e menina com bico macio kit 2 mamadeiras premium para bebê mamadeira petita 270ml para bebes menino e menina com bico macio" data-category="Alimentação Infantil" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-maorllqudybd70" alt="Kit 2 Mamadeiras Premium para Bebê Mamadeira Petita 270ml para Bebes Menino e Menina com Bico Macio"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit 2 Mamadeiras Premium para Bebê Mamadeira Petita 270ml para Bebes Menino e Menina com Bico Macio</h2>
+    <p class="story-excerpt">Kit 2 Mamadeiras Premium para Bebê Mamadeira Petita 270ml para Bebes Menino e Menina com Bico Macio</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 42,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-13-pecas-cuidados-bebe-recem-nascido-saude-e-higiene-completa-rosa-e-azul-es.html" data-search="kit 13 peças cuidados bebê recém-nascido, saúde e higiene completa, rosa e azul, essencial para o dia a dia. kit 13 peças cuidados bebê recém-nascido, saúde e higiene completa, rosa e azul, essencial para o dia a dia." data-category="Higiene &amp; Banho" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-825am-mqbph5nu2ku9e6" alt="Kit 13 Peças Cuidados Bebê Recém-Nascido, Saúde e Higiene Completa, Rosa e Azul, Essencial para o Dia a Dia."></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit 13 Peças Cuidados Bebê Recém-Nascido, Saúde e Higiene Completa, Rosa e Azul, Essencial para o Dia a Dia.</h2>
+    <p class="story-excerpt">Kit 13 Peças Cuidados Bebê Recém-Nascido, Saúde e Higiene Completa, Rosa e Azul, Essencial para o Dia a Dia.</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 31,5</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-completo-vernix-spray-vonixx-blend-spray-sintra-500ml-vonixx-delet-500ml-von.html" data-search="kit completo vernix spray vonixx + blend spray + sintra 500ml vonixx + delet 500ml vonixx + izer 500ml vonixx + v-mol 50 kit completo vernix spray vonixx + blend spray + sintra 500ml vonixx + delet 500ml vonixx + izer 500ml vonixx + v-mol 50" data-category="Lava Autos" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rfig-m3ee16y92rjb2b" alt="Kit Completo Vernix spray vonixx + blend spray + Sintra 500ml Vonixx + Delet 500ml vonixx + Izer 500ml Vonixx + V-mol 50"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit Completo Vernix spray vonixx + blend spray + Sintra 500ml Vonixx + Delet 500ml vonixx + Izer 500ml Vonixx + V-mol 50</h2>
+    <p class="story-excerpt">Kit Completo Vernix spray vonixx + blend spray + Sintra 500ml Vonixx + Delet 500ml vonixx + Izer 500ml Vonixx + V-mol 50</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 241,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-estetica-vexus-500ml-vonixx-delet-500ml-vonixx-izer-500ml-vonixx-durax-400ml.html" data-search="kit estética vexus 500ml vonixx delet 500ml vonixx izer 500ml vonixx durax 400ml vonixx e acessórios karbox kit estética vexus 500ml vonixx delet 500ml vonixx izer 500ml vonixx durax 400ml vonixx e acessórios karbox" data-category="Lava Autos" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rdvv-mdm3smtztjtw65" alt="Kit Estética Vexus 500ml Vonixx Delet 500ml Vonixx Izer 500ml Vonixx Durax 400ml Vonixx e Acessórios Karbox"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit Estética Vexus 500ml Vonixx Delet 500ml Vonixx Izer 500ml Vonixx Durax 400ml Vonixx e Acessórios Karbox</h2>
+    <p class="story-excerpt">Kit Estética Vexus 500ml Vonixx Delet 500ml Vonixx Izer 500ml Vonixx Durax 400ml Vonixx e Acessórios Karbox</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 178,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/cheirinho-para-carro-aromatizante-veicular-aromatizador-para-casa-veiculo-interi.html" data-search="cheirinho para carro, aromatizante veicular, aromatizador para casa, veículo, interior carro, conforto, cheiroso cheirinho para carro, aromatizante veicular, aromatizador para casa, veículo, interior carro, conforto, cheiroso" data-category="Interior &amp; Conforto" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-mdmadr7ya5dla8" alt="Cheirinho para carro, Aromatizante veicular, aromatizador para casa, veículo, interior carro, conforto, cheiroso"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Cheirinho para carro, Aromatizante veicular, aromatizador para casa, veículo, interior carro, conforto, cheiroso</h2>
+    <p class="story-excerpt">Cheirinho para carro, Aromatizante veicular, aromatizador para casa, veículo, interior carro, conforto, cheiroso</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 12</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-sintra-fast-500ml-vonixx-tok-final-500ml-vonixx-intense-500ml-vonixx-v-floc-.html" data-search="kit sintra fast 500ml vonixx tok final 500ml vonixx intense 500ml vonixx v-floc 500ml vonixx acessórios karbox kit sintra fast 500ml vonixx tok final 500ml vonixx intense 500ml vonixx v-floc 500ml vonixx acessórios karbox" data-category="Lava Autos" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-824gu-mfbhhur6uo7gf5" alt="Kit Sintra Fast 500ml Vonixx Tok Final 500ml Vonixx Intense 500ml Vonixx V-Floc 500ml Vonixx Acessórios Karbox"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit Sintra Fast 500ml Vonixx Tok Final 500ml Vonixx Intense 500ml Vonixx V-Floc 500ml Vonixx Acessórios Karbox</h2>
+    <p class="story-excerpt">Kit Sintra Fast 500ml Vonixx Tok Final 500ml Vonixx Intense 500ml Vonixx V-Floc 500ml Vonixx Acessórios Karbox</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 164,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/hd-externo-2-5-320gb-500gb-case-usb-2-0-hd-sata-completo-pronto-para-usar.html" data-search="hd externo 2.5&quot; 320gb / 500gb + case usb 2.0 – hd sata completo, pronto para usar hd externo 2.5&quot; 320gb / 500gb + case usb 2.0 – hd sata completo, pronto para usar" data-category="Armazenamento" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134201-820ly-mtpm8ws5z0u89b" alt="HD Externo 2.5" 320GB / 500GB + Case USB 2.0 – HD SATA Completo, Pronto para Usar"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>HD Externo 2.5" 320GB / 500GB + Case USB 2.0 – HD SATA Completo, Pronto para Usar</h2>
+    <p class="story-excerpt">HD Externo 2.5" 320GB / 500GB + Case USB 2.0 – HD SATA Completo, Pronto para Usar</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 179,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/carregador-sem-fio-5000-10000mah-iphone.html" data-search="carregador sem fio 5000/10000mah iphone carregador sem fio 5000/10000mah iphone" data-category="Energia &amp; Cabos" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-mavkx3k4v9n308" alt="Carregador Sem Fio 5000/10000mAh iPhone"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Carregador Sem Fio 5000/10000mAh iPhone</h2>
+    <p class="story-excerpt">Carregador Sem Fio 5000/10000mAh iPhone</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 31,86</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/fone-de-ouvido-entrada-lightning-para-iphone-microfone-bluetooth.html" data-search="fone de ouvido entrada lightning para iphone microfone bluetooth fone de ouvido entrada lightning para iphone microfone bluetooth" data-category="Áudio" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rbkc-lpcgfnwj651k1e" alt="Fone de Ouvido entrada lightning para Iphone Microfone Bluetooth"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Fone de Ouvido entrada lightning para Iphone Microfone Bluetooth</h2>
+    <p class="story-excerpt">Fone de Ouvido entrada lightning para Iphone Microfone Bluetooth</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 11,49</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/mascara-cronograma-profissional-capilar-3x1-300g-hidratacao-nutricao-tratamento-.html" data-search="máscara cronograma profissional capilar 3x1 300g hidratação nutrição  tratamento  pós tratamento! máscara cronograma profissional capilar 3x1 300g hidratação nutrição  tratamento  pós tratamento!" data-category="Tratamento Capilar" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mhru471q3mrn26" alt="Máscara Cronograma PROFISSIONAL Capilar 3x1 300g Hidratação Nutrição  tratamento  Pós tratamento!"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Máscara Cronograma PROFISSIONAL Capilar 3x1 300g Hidratação Nutrição  tratamento  Pós tratamento!</h2>
+    <p class="story-excerpt">Máscara Cronograma PROFISSIONAL Capilar 3x1 300g Hidratação Nutrição  tratamento  Pós tratamento!</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 27,88</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/cabo-adaptador-tomada-20ax10a-1kv-3x2-5-100-cobre-secador-cabelo-chapinha-escova.html" data-search="cabo adaptador tomada 20ax10a 1kv 3x2,5 100% cobre secador cabelo chapinha escova modeladora reforçado não pega fogo cabo adaptador tomada 20ax10a 1kv 3x2,5 100% cobre secador cabelo chapinha escova modeladora reforçado não pega fogo" data-category="Ferramentas de Cabelo" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lh-mrrpaleyi1voe2" alt="Cabo Adaptador Tomada 20ax10a 1kv 3x2,5 100% Cobre Secador Cabelo Chapinha Escova Modeladora Reforçado NÃO PEGA FOGO"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Cabo Adaptador Tomada 20ax10a 1kv 3x2,5 100% Cobre Secador Cabelo Chapinha Escova Modeladora Reforçado NÃO PEGA FOGO</h2>
+    <p class="story-excerpt">Cabo Adaptador Tomada 20ax10a 1kv 3x2,5 100% Cobre Secador Cabelo Chapinha Escova Modeladora Reforçado NÃO PEGA FOGO</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 21,7</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/relogio-infantil-hello-kitty-relogio-infantil-hello-kitty-relogio-infantil-hello.html" data-search="relógio infantil hello kitty relógio infantil hello kitty relógio infantil hello kitty relógio infantil hello kitty relógio infantil hello kitty relógio infantil hello kitty relógio infantil de luxo impressão em silicone fofo relógio infantil hello kitty relógio infantil hello kitty relógio infantil hello kitty relógio infantil hello kitty relógio infantil hello kitty relógio infantil hello kitty relógio infantil de luxo impressão em silicone fofo" data-category="Moda e Acessórios" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rcf2-lr78aivc1da0a6" alt="Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil de Luxo Impressão em Silicone Fofo"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil de Luxo Impressão em Silicone Fofo</h2>
+    <p class="story-excerpt">Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil Hello Kitty Relógio Infantil de Luxo Impressão em Silicone Fofo</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 39,55</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/conjunto-de-panelas-color-panelas-rosa-panelas-preta-panelas-amarela-panelas-ver.html" data-search="conjunto de panelas color, panelas rosa, panelas preta, panelas amarela, panelas vermelha, panelas de aluminio conjunto de panelas color, panelas rosa, panelas preta, panelas amarela, panelas vermelha, panelas de aluminio" data-category="Casa e Cozinha" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/053911fb55e98ad5997e3716bf6195b8" alt="conjunto de panelas color, panelas rosa, panelas preta, panelas amarela, panelas vermelha, panelas de aluminio"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>conjunto de panelas color, panelas rosa, panelas preta, panelas amarela, panelas vermelha, panelas de aluminio</h2>
+    <p class="story-excerpt">conjunto de panelas color, panelas rosa, panelas preta, panelas amarela, panelas vermelha, panelas de aluminio</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 99,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/comedouro-e-bebedouro-automatico-para-gatos-e-caes-premium-1l-jelplast.html" data-search="comedouro e bebedouro automático para gatos e cães premium 1l jelplast comedouro e bebedouro automático para gatos e cães premium 1l jelplast" data-category="Outros" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820ma-mo396acb8ttwdd" alt="Comedouro e Bebedouro Automático para Gatos e Cães Premium 1L Jelplast"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Comedouro e Bebedouro Automático para Gatos e Cães Premium 1L Jelplast</h2>
+    <p class="story-excerpt">Comedouro e Bebedouro Automático para Gatos e Cães Premium 1L Jelplast</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 60,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/jogo-de-chave-combinada-17-8-12-14-pecas-profissional-combinacao-de-aco-carbono-.html" data-search="jogo de chave combinada 17/8/12/14 peças profissional combinação de aço carbono chave fixa jogo de chave combinada 17/8/12/14 peças profissional combinação de aço carbono chave fixa" data-category="Outros" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mgoyx04wml1h3b" alt="jogo de chave combinada 17/8/12/14 Peças Profissional combinação de aço carbono Chave fixa"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>jogo de chave combinada 17/8/12/14 Peças Profissional combinação de aço carbono Chave fixa</h2>
+    <p class="story-excerpt">jogo de chave combinada 17/8/12/14 Peças Profissional combinação de aço carbono Chave fixa</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 46,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-shampoo-v-floc-cera-tok-final-sintra-fast-intense-vonixx.html" data-search="kit shampoo v-floc cera tok final sintra fast intense vonixx kit shampoo v-floc cera tok final sintra fast intense vonixx" data-category="Automotivo" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lv-mqhng85hlxxcfc" alt="Kit Shampoo V-Floc Cera Tok Final Sintra Fast Intense Vonixx"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit Shampoo V-Floc Cera Tok Final Sintra Fast Intense Vonixx</h2>
+    <p class="story-excerpt">Kit Shampoo V-Floc Cera Tok Final Sintra Fast Intense Vonixx</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 165,67</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/kit-shampoo-automotivo-sujeira-pesada-v-floc-v-mol-vonixx-lider.html" data-search="kit shampoo automotivo sujeira pesada v-floc v-mol vonixx líder  kit shampoo automotivo sujeira pesada v-floc v-mol vonixx líder " data-category="Automotivo" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-m3xwt3zk28d771" alt="Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol Vonixx Líder "></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol Vonixx Líder </h2>
+    <p class="story-excerpt">Kit Shampoo Automotivo Sujeira Pesada V-Floc V-Mol Vonixx Líder </p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 42,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/pneu-de-scooter-zhengxin-cst-12x1-75-bicicleta-dobravel-bicicleta-de-equilibrio-.html" data-search="pneu de scooter zhengxin cst 12x1.75 bicicleta dobrável bicicleta de equilíbrio infantil 40cm 44-203 pneu de bicicleta pneu de scooter zhengxin cst 12x1.75 bicicleta dobrável bicicleta de equilíbrio infantil 40cm 44-203 pneu de bicicleta" data-category="Esporte e Lazer" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-825ad-mvafsaivoete1c" alt="Pneu de Scooter Zhengxin CST 12X1.75 Bicicleta dobrável Bicicleta de equilíbrio infantil 40cm 44-203 Pneu de bicicleta"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Pneu de Scooter Zhengxin CST 12X1.75 Bicicleta dobrável Bicicleta de equilíbrio infantil 40cm 44-203 Pneu de bicicleta</h2>
+    <p class="story-excerpt">Pneu de Scooter Zhengxin CST 12X1.75 Bicicleta dobrável Bicicleta de equilíbrio infantil 40cm 44-203 Pneu de bicicleta</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 159,41</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/bicicleta-de-estrada-26x1-3-8-mountain-bike-bicicleta-24x1-3-8-tubo-externo-inte.html" data-search="bicicleta de estrada 26x1 3/8 mountain bike bicicleta 24x1 3/8 tubo externo interno 87cm 80cm cadeira de rodas bicicleta bicicleta de estrada 26x1 3/8 mountain bike bicicleta 24x1 3/8 tubo externo interno 87cm 80cm cadeira de rodas bicicleta" data-category="Esporte e Lazer" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-8259d-mueyuonal2wwb9" alt="Bicicleta de estrada 26x1 3/8 Mountain bike bicicleta 24x1 3/8 tubo externo interno 87cm 80cm cadeira de rodas bicicleta"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Bicicleta de estrada 26x1 3/8 Mountain bike bicicleta 24x1 3/8 tubo externo interno 87cm 80cm cadeira de rodas bicicleta</h2>
+    <p class="story-excerpt">Bicicleta de estrada 26x1 3/8 Mountain bike bicicleta 24x1 3/8 tubo externo interno 87cm 80cm cadeira de rodas bicicleta</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 102,55</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/ana-1108-kit-3-pcs-porta-perfume-recarregavel-portatil-spray-5ml.html" data-search="ana 1108 kit 3 pcs porta perfume recarregavel portatil spray 5ml ana 1108 kit 3 pcs porta perfume recarregavel portatil spray 5ml" data-category="Beleza e Cuidados Pessoais" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820m8-mmvxxzgnnoqsff" alt="ANA 1108 KIT 3 Pcs Porta Perfume Recarregavel Portatil Spray 5ml"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>ANA 1108 KIT 3 Pcs Porta Perfume Recarregavel Portatil Spray 5ml</h2>
+    <p class="story-excerpt">ANA 1108 KIT 3 Pcs Porta Perfume Recarregavel Portatil Spray 5ml</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 11,98</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/trio-perfume-masculino-300ml-211-for-men-gold-milion-selvage-100ml-cada.html" data-search="trio perfume masculino 300ml | 211 for men + gold milion + selvage 100ml cada trio perfume masculino 300ml | 211 for men + gold milion + selvage 100ml cada" data-category="Beleza e Cuidados Pessoais" data-date="2026-12-30">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lh-mseg92p4be2s92" alt="Trio Perfume Masculino 300ml | 211 For Men + Gold Milion + Selvage 100ml Cada"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Trio Perfume Masculino 300ml | 211 For Men + Gold Milion + Selvage 100ml Cada</h2>
+    <p class="story-excerpt">Trio Perfume Masculino 300ml | 211 For Men + Gold Milion + Selvage 100ml Cada</p>
+    <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 35,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/esportes-e-lazer.html" data-search="esportes e lazer esportes e lazer" data-category="Piscina Inflável, Bomba &amp; Cloro" data-date="2026-12-30">
   <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lr-mujc7sx9ko3lce" alt="Esportes e Lazer"></div>
   <div class="story-content">
     <span class="story-badge">Coletânea</span>
