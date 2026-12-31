@@ -23,11 +23,187 @@
     <div class="search-box">
       <input type="search" id="site-search" placeholder="Buscar ofertas... (ex: fritadeira, celular, tênis)" autocomplete="off">
     </div>
-    <div class="filters-row"><div class="filter-field"><label for="category-filter">Categoria</label><select id="category-filter" class="filter-select"><option value="">Todas as categorias</option><option value="Acessórios de Bancada">Acessórios de Bancada</option><option value="Acessórios de Treino">Acessórios de Treino</option><option value="Alimentação">Alimentação</option><option value="Alimentação Infantil">Alimentação Infantil</option><option value="Armazenamento">Armazenamento</option><option value="Automotivo">Automotivo</option><option value="Banho &amp; Tosa em Casa">Banho & Tosa em Casa</option><option value="Barbearia">Barbearia</option><option value="Beleza e Cuidados Pessoais">Beleza e Cuidados Pessoais</option><option value="Brinquedos &amp; Mordedores">Brinquedos & Mordedores</option><option value="Brinquedos de Estímulo">Brinquedos de Estímulo</option><option value="Brinquedos e Infantil">Brinquedos e Infantil</option><option value="Cadeira e Mesa">Cadeira e Mesa</option><option value="Cadeira, Guarda-sol &amp; Cooler">Cadeira, Guarda-sol & Cooler</option><option value="Caixas e Organizadores">Caixas e Organizadores</option><option value="Cama, Mesa &amp; Banho">Cama, Mesa & Banho</option><option value="Camping &amp; Sobrevivência">Camping & Sobrevivência</option><option value="Casa Inteligente">Casa Inteligente</option><option value="Casa e Cozinha">Casa e Cozinha</option><option value="Conforto">Conforto</option><option value="Consumíveis (Recompra)">Consumíveis (Recompra)</option><option value="Controle e Acessórios de Console">Controle e Acessórios de Console</option><option value="Copos, Chopeira &amp; Cooler">Copos, Chopeira & Cooler</option><option value="Cosméticos Masculinos">Cosméticos Masculinos</option><option value="Cozinha &amp; Utensílios">Cozinha & Utensílios</option><option value="EPI &amp; Organização">EPI & Organização</option><option value="Eletrônicos e Tecnologia">Eletrônicos e Tecnologia</option><option value="Elétricas Portáteis">Elétricas Portáteis</option><option value="Energia &amp; Cabos">Energia & Cabos</option><option value="Enxoval &amp; Roupinha">Enxoval & Roupinha</option><option value="Espeto, Grelha &amp; Churrasqueira Portátil">Espeto, Grelha & Churrasqueira Portátil</option><option value="Esporte e Lazer">Esporte e Lazer</option><option value="Estética &amp; Detailing">Estética & Detailing</option><option value="Facas &amp; EDC">Facas & EDC</option><option value="Facas e Cutelaria">Facas e Cutelaria</option><option value="Ferramentas de Cabelo">Ferramentas de Cabelo</option><option value="Ferramentas de Jardim">Ferramentas de Jardim</option><option value="Headset e Microfone">Headset e Microfone</option><option value="Higiene &amp; Banho">Higiene & Banho</option><option value="Higiene (Consumo Mensal)">Higiene (Consumo Mensal)</option><option value="Iluminação &amp; Decor Barata">Iluminação & Decor Barata</option><option value="Iluminação RGB e Suportes">Iluminação RGB e Suportes</option><option value="Insumos e Descartáveis">Insumos e Descartáveis</option><option value="Interior &amp; Conforto">Interior & Conforto</option><option value="Iscas Artificiais">Iscas Artificiais</option><option value="Jogos e Ferramentas Manuais">Jogos e Ferramentas Manuais</option><option value="Lava Autos">Lava Autos</option><option value="Limpeza Prática">Limpeza Prática</option><option value="Linhas e Anzóis">Linhas e Anzóis</option><option value="Lâminas e Cutelaria">Lâminas e Cutelaria</option><option value="Mangueira e Lavadora">Mangueira e Lavadora</option><option value="Maquiagem">Maquiagem</option><option value="Medição &amp; Nivelamento">Medição & Nivelamento</option><option value="Mobiliário e Estrutura">Mobiliário e Estrutura</option><option value="Moda e Acessórios">Moda e Acessórios</option><option value="Monitoramento">Monitoramento</option><option value="Móveis de Área Externa">Móveis de Área Externa</option><option value="Outros">Outros</option><option value="Passeio">Passeio</option><option value="Passeio &amp; Transporte">Passeio & Transporte</option><option value="Periféricos">Periféricos</option><option value="Periféricos &amp; Home Office">Periféricos & Home Office</option><option value="Piscina Inflável, Bomba &amp; Cloro">Piscina Inflável, Bomba & Cloro</option><option value="Produtos de Barbear">Produtos de Barbear</option><option value="Recuperação">Recuperação</option><option value="Skincare">Skincare</option><option value="Sono &amp; Segurança">Sono & Segurança</option><option value="Temperos e Defumação">Temperos e Defumação</option><option value="Tratamento Capilar">Tratamento Capilar</option><option value="Tático">Tático</option><option value="Unhas &amp; Depilação">Unhas & Depilação</option><option value="Vara e Molinete">Vara e Molinete</option><option value="Vasos e Substrato">Vasos e Substrato</option><option value="Vestuário &amp; Calçado">Vestuário & Calçado</option><option value="Vestível">Vestível</option><option value="Áudio">Áudio</option></select></div><div class="filter-field"><label for="date-filter">Publicado</label><select id="date-filter" class="filter-select"><option value="">Qualquer data</option><option value="0">Hoje</option><option value="3">Últimos 3 dias</option><option value="7">Últimos 7 dias</option><option value="30">Últimos 30 dias</option></select></div></div>
+    <div class="filters-row"><div class="filter-field"><label for="category-filter">Categoria</label><select id="category-filter" class="filter-select"><option value="">Todas as categorias</option><option value="Acessórios de Bancada">Acessórios de Bancada</option><option value="Acessórios de Treino">Acessórios de Treino</option><option value="Alimentação">Alimentação</option><option value="Alimentação Infantil">Alimentação Infantil</option><option value="Armazenamento">Armazenamento</option><option value="Automotivo">Automotivo</option><option value="Banho &amp; Tosa em Casa">Banho & Tosa em Casa</option><option value="Barbearia">Barbearia</option><option value="Beleza e Cuidados Pessoais">Beleza e Cuidados Pessoais</option><option value="Brinquedos &amp; Mordedores">Brinquedos & Mordedores</option><option value="Brinquedos de Estímulo">Brinquedos de Estímulo</option><option value="Brinquedos e Infantil">Brinquedos e Infantil</option><option value="Cadeira e Mesa">Cadeira e Mesa</option><option value="Cadeira, Guarda-sol &amp; Cooler">Cadeira, Guarda-sol & Cooler</option><option value="Caixas e Organizadores">Caixas e Organizadores</option><option value="Cama, Mesa &amp; Banho">Cama, Mesa & Banho</option><option value="Camping &amp; Sobrevivência">Camping & Sobrevivência</option><option value="Casa Inteligente">Casa Inteligente</option><option value="Casa e Cozinha">Casa e Cozinha</option><option value="Conforto">Conforto</option><option value="Consumíveis (Recompra)">Consumíveis (Recompra)</option><option value="Controle e Acessórios de Console">Controle e Acessórios de Console</option><option value="Copos, Chopeira &amp; Cooler">Copos, Chopeira & Cooler</option><option value="Cosméticos Masculinos">Cosméticos Masculinos</option><option value="Cozinha &amp; Utensílios">Cozinha & Utensílios</option><option value="EPI &amp; Organização">EPI & Organização</option><option value="Eletroportáteis Baratos">Eletroportáteis Baratos</option><option value="Eletrônicos e Tecnologia">Eletrônicos e Tecnologia</option><option value="Elétricas Portáteis">Elétricas Portáteis</option><option value="Energia &amp; Cabos">Energia & Cabos</option><option value="Enxoval &amp; Roupinha">Enxoval & Roupinha</option><option value="Espeto, Grelha &amp; Churrasqueira Portátil">Espeto, Grelha & Churrasqueira Portátil</option><option value="Esporte e Lazer">Esporte e Lazer</option><option value="Estética &amp; Detailing">Estética & Detailing</option><option value="Facas &amp; EDC">Facas & EDC</option><option value="Facas e Cutelaria">Facas e Cutelaria</option><option value="Ferramentas de Cabelo">Ferramentas de Cabelo</option><option value="Ferramentas de Jardim">Ferramentas de Jardim</option><option value="Headset e Microfone">Headset e Microfone</option><option value="Hidratação &amp; Rotina">Hidratação & Rotina</option><option value="Higiene &amp; Banho">Higiene & Banho</option><option value="Higiene (Consumo Mensal)">Higiene (Consumo Mensal)</option><option value="Iluminação &amp; Decor Barata">Iluminação & Decor Barata</option><option value="Iluminação RGB e Suportes">Iluminação RGB e Suportes</option><option value="Insumos e Descartáveis">Insumos e Descartáveis</option><option value="Interior &amp; Conforto">Interior & Conforto</option><option value="Iscas Artificiais">Iscas Artificiais</option><option value="Jogos e Ferramentas Manuais">Jogos e Ferramentas Manuais</option><option value="Lava Autos">Lava Autos</option><option value="Limpeza Prática">Limpeza Prática</option><option value="Linhas e Anzóis">Linhas e Anzóis</option><option value="Lâminas e Cutelaria">Lâminas e Cutelaria</option><option value="Mangueira e Lavadora">Mangueira e Lavadora</option><option value="Maquiagem">Maquiagem</option><option value="Medição &amp; Nivelamento">Medição & Nivelamento</option><option value="Mobiliário e Estrutura">Mobiliário e Estrutura</option><option value="Moda e Acessórios">Moda e Acessórios</option><option value="Monitoramento">Monitoramento</option><option value="Móveis de Área Externa">Móveis de Área Externa</option><option value="Organização">Organização</option><option value="Outros">Outros</option><option value="Passeio">Passeio</option><option value="Passeio &amp; Transporte">Passeio & Transporte</option><option value="Periféricos">Periféricos</option><option value="Periféricos &amp; Home Office">Periféricos & Home Office</option><option value="Piscina Inflável, Bomba &amp; Cloro">Piscina Inflável, Bomba & Cloro</option><option value="Produtos de Barbear">Produtos de Barbear</option><option value="Recuperação">Recuperação</option><option value="Skincare">Skincare</option><option value="Sono &amp; Segurança">Sono & Segurança</option><option value="Temperos e Defumação">Temperos e Defumação</option><option value="Tratamento Capilar">Tratamento Capilar</option><option value="Tático">Tático</option><option value="Unhas &amp; Depilação">Unhas & Depilação</option><option value="Vara e Molinete">Vara e Molinete</option><option value="Vasos e Substrato">Vasos e Substrato</option><option value="Vestuário &amp; Calçado">Vestuário & Calçado</option><option value="Vestível">Vestível</option><option value="Áudio">Áudio</option></select></div><div class="filter-field"><label for="date-filter">Publicado</label><select id="date-filter" class="filter-select"><option value="">Qualquer data</option><option value="0">Hoje</option><option value="3">Últimos 3 dias</option><option value="7">Últimos 7 dias</option><option value="30">Últimos 30 dias</option></select></div></div>
     <p id="search-empty" class="search-empty" style="display:none">Nenhuma oferta encontrada.</p>
     <div class="story-list" id="story-list">
       
-<a class="story-row story-row-featured" href="ofertas/churrasco-e-cozinha-itens-essenciais-a-partir-de-r-29-23.html" data-search="churrasco e cozinha: itens essenciais a partir de r$ 29,23 garanta utensílios e temperos fundamentais para elevar o nível do seu churrasco com descontos exclusivos. confira as ofertas selecionadas hoje." data-category="Facas e Cutelaria,Temperos e Defumação" data-date="2026-12-31">
+<a class="story-row story-row-featured" href="ofertas/pets-e-lazer-ao-ar-livre.html" data-search="pets e lazer ao ar livre pets e lazer ao ar livre" data-category="Conforto,EPI &amp; Organização,Espeto, Grelha &amp; Churrasqueira Portátil,Iscas Artificiais,Passeio,Piscina Inflável, Bomba &amp; Cloro" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/ca59a94e35adf1578c5ef76eb8547118" alt="Pets e Lazer ao Ar Livre"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Pets e Lazer ao Ar Livre</h2>
+    <p class="story-excerpt">Pets e Lazer ao Ar Livre</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 15,2</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/brinquedos-e-organizacao-para-casa.html" data-search="brinquedos e organização para casa brinquedos e organização para casa" data-category="Brinquedos de Estímulo,Organização" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-824gg-mpp6plwhefprbb" alt="Brinquedos e Organização para Casa"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Brinquedos e Organização para Casa</h2>
+    <p class="story-excerpt">Brinquedos e Organização para Casa</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 15,54</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/artigos-para-bebes.html" data-search="artigos para bebês artigos para bebês" data-category="Enxoval &amp; Roupinha,Sono &amp; Segurança" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98s-lmc9corhvn5i32" alt="Artigos para Bebês"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Artigos para Bebês</h2>
+    <p class="story-excerpt">Artigos para Bebês</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 58,78</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/acessorios-de-tecnologia-e-games-itens-a-partir-de-r-3-99.html" data-search="acessórios de tecnologia e games: itens a partir de r$ 3,99 confira nossa curadoria de acessórios de tecnologia e games com descontos exclusivos. economize agora em fones bluetooth e grips para controles." data-category="Controle e Acessórios de Console,Áudio" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-825bb-mt7fxycgurra13" alt="Acessórios de Tecnologia e Games: itens a partir de R$ 3,99"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Acessórios de Tecnologia e Games: itens a partir de R$ 3,99</h2>
+    <p class="story-excerpt">Confira nossa curadoria de acessórios de tecnologia e games com descontos exclusivos. Economize agora em fones Bluetooth e grips para controles.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 19,98</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/beleza-e-barbearia-equipamentos-profissionais-a-partir-de-r-19-99.html" data-search="beleza e barbearia: equipamentos profissionais a partir de r$ 19,99 garanta itens de qualidade para seu salão ou uso pessoal com descontos em tratamentos, géis de barbear, navalhetes e acessórios profissionais." data-category="Acessórios de Bancada,Insumos e Descartáveis,Lâminas e Cutelaria,Produtos de Barbear,Tratamento Capilar" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820mh-moiwakbglaf726" alt="Beleza e Barbearia: equipamentos profissionais a partir de R$ 19,99"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Beleza e Barbearia: equipamentos profissionais a partir de R$ 19,99</h2>
+    <p class="story-excerpt">Garanta itens de qualidade para seu salão ou uso pessoal com descontos em tratamentos, géis de barbear, navalhetes e acessórios profissionais.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 136,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/upgrade-no-seu-home-office-acessorios-a-partir-de-r-19-71.html" data-search="upgrade no seu home office: acessórios a partir de r$ 19,71 melhore sua produtividade com ofertas em mochilas reforçadas, cases para hd e kits ergonômicos de escritório. confira a seleção especial desta semana." data-category="Armazenamento,Moda e Acessórios,Periféricos &amp; Home Office" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-824h7-mpl0gkmwesjyea" alt="Upgrade no seu home office: acessórios a partir de R$ 19,71"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Upgrade no seu home office: acessórios a partir de R$ 19,71</h2>
+    <p class="story-excerpt">Melhore sua produtividade com ofertas em mochilas reforçadas, cases para HD e kits ergonômicos de escritório. Confira a seleção especial desta semana.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 37,78</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/oficina-em-casa-ferramentas-e-organizacao-a-partir-de-r-16-90.html" data-search="oficina em casa: ferramentas e organização a partir de r$ 16,90 garanta economia na sua oficina. selecionamos itens de organização e ferramentas em oferta para facilitar seus projetos de reparo e manutenção." data-category="Caixas e Organizadores,Elétricas Portáteis,Medição &amp; Nivelamento,Outros" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81ztc-mj8tc9xl8kqr9e" alt="Oficina em Casa: Ferramentas e Organização a partir de R$ 16,90"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Oficina em Casa: Ferramentas e Organização a partir de R$ 16,90</h2>
+    <p class="story-excerpt">Garanta economia na sua oficina. Selecionamos itens de organização e ferramentas em oferta para facilitar seus projetos de reparo e manutenção.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 57</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/cuidado-automotivo-produtos-para-limpeza-a-partir-de-r-17-90.html" data-search="cuidado automotivo: produtos para limpeza a partir de r$ 17,90 garanta a higienização do seu veículo com descontos especiais em shampoos e kits completos de lavagem. confira as ofertas selecionadas." data-category="Automotivo" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mf4mplqxe3uuaa" alt="Cuidado Automotivo: produtos para limpeza a partir de R$ 17,90"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Cuidado Automotivo: produtos para limpeza a partir de R$ 17,90</h2>
+    <p class="story-excerpt">Garanta a higienização do seu veículo com descontos especiais em shampoos e kits completos de lavagem. Confira as ofertas selecionadas.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 28,57</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/suplementos-e-acessorios-de-academia-itens-a-partir-de-r-17-99.html" data-search="suplementos e acessórios de academia: itens a partir de r$ 17,99 potencialize seus resultados com nossa seleção de suplementos e acessórios para treino com descontos especiais. confira as ofertas selecionadas." data-category="Acessórios de Treino,Esporte e Lazer,Hidratação &amp; Rotina" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-lxvoo05y0m9r11" alt="Suplementos e Acessórios de Academia: itens a partir de R$ 17,99"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Suplementos e Acessórios de Academia: itens a partir de R$ 17,99</h2>
+    <p class="story-excerpt">Potencialize seus resultados com nossa seleção de suplementos e acessórios para treino com descontos especiais. Confira as ofertas selecionadas.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 26,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/cuidados-com-o-cabelo-lola-vintage-girls-por-r-69-90.html" data-search="cuidados com o cabelo: lola vintage girls por r$ 69,90 aproveite a oferta do creme alisante profissional lola vintage girls de 850g na shopee. o produto está com um desconto especial de r$ 120,52 por r$ 69,90." data-category="Barbearia" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/a5b88aa78511714d7b83d8dcd91cb49d" alt="Cuidados com o cabelo: Lola Vintage Girls por R$ 69,90"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Cuidados com o cabelo: Lola Vintage Girls por R$ 69,90</h2>
+    <p class="story-excerpt">Aproveite a oferta do creme alisante profissional Lola Vintage Girls de 850g na Shopee. O produto está com um desconto especial de R$ 120,52 por R$ 69,90.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 69,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/decoracao-com-estilo-kit-com-2-cadeiras-lua-por-r-185-99.html" data-search="decoração com estilo: kit com 2 cadeiras lua por r$ 185,99 renove seu ambiente com o kit de 2 cadeiras decorativas. aproveite o desconto na shopee, saindo por r$ 185,99. confira os detalhes e o vídeo." data-category="Mobiliário e Estrutura" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mdyojtby720x29" alt="Decoração com estilo: Kit com 2 Cadeiras Lua por R$ 185,99"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Decoração com estilo: Kit com 2 Cadeiras Lua por R$ 185,99</h2>
+    <p class="story-excerpt">Renove seu ambiente com o kit de 2 cadeiras decorativas. Aproveite o desconto na Shopee, saindo por R$ 185,99. Confira os detalhes e o vídeo.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 185,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/limpeza-pratica-lavadora-de-alta-pressao-vonder-por-r-379-90.html" data-search="limpeza prática: lavadora de alta pressão vonder por r$ 379,90 precisa de ajuda com a limpeza pesada? a lavadora de alta pressão vonder lav 1600 está com desconto especial na shopee. confira os detalhes." data-category="Mangueira e Lavadora" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lq-mmw5qst3zjeqe2" alt="Limpeza prática: Lavadora de Alta Pressão Vonder por R$ 379,90"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Limpeza prática: Lavadora de Alta Pressão Vonder por R$ 379,90</h2>
+    <p class="story-excerpt">Precisa de ajuda com a limpeza pesada? A lavadora de alta pressão Vonder LAV 1600 está com desconto especial na Shopee. Confira os detalhes.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 379,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/upgrade-no-setup-teclado-mecanico-75-titorion-por-r-434-90.html" data-search="upgrade no setup: teclado mecânico 75% titorion por r$ 434,90 procurando um teclado gamer compacto? o modelo 75% da titorion está em oferta na shopee com desconto. confira os detalhes desta oportunidade." data-category="Periféricos" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lj-mo48b871dk3mea" alt="Upgrade no setup: Teclado Mecânico 75% Titorion por R$ 434,90"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Upgrade no setup: Teclado Mecânico 75% Titorion por R$ 434,90</h2>
+    <p class="story-excerpt">Procurando um teclado gamer compacto? O modelo 75% da Titorion está em oferta na Shopee com desconto. Confira os detalhes desta oportunidade.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 434,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/cozinha-pratica-sanduicheira-grill-2-em-1-por-r-85-80.html" data-search="cozinha prática: sanduicheira grill 2 em 1 por r$ 85,80 precisa de agilidade no preparo de lanches? a sanduicheira grill 2 em 1 está com desconto na shopee, saindo por r$ 85,80. confira os detalhes." data-category="Eletroportáteis Baratos" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820l9-mv9945heffuq11" alt="Cozinha prática: Sanduicheira Grill 2 em 1 por R$ 85,80"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Cozinha prática: Sanduicheira Grill 2 em 1 por R$ 85,80</h2>
+    <p class="story-excerpt">Precisa de agilidade no preparo de lanches? A sanduicheira grill 2 em 1 está com desconto na Shopee, saindo por R$ 85,80. Confira os detalhes.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 85,8</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/smartwatch-com-tela-amoled-aolon-tetra-r4-por-r-249.html" data-search="smartwatch com tela amoled: aolon tetra r4 por r$ 249 o aolon tetra r4 traz tela amoled e resistência à água por r$ 249 na shopee. confira os detalhes desta oferta de smartwatch masculino." data-category="Vestível" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81ztc-mj895hrqpczld8" alt="Smartwatch com tela AMOLED: Aolon Tetra R4 por R$ 249"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Smartwatch com tela AMOLED: Aolon Tetra R4 por R$ 249</h2>
+    <p class="story-excerpt">O Aolon Tetra R4 traz tela AMOLED e resistência à água por R$ 249 na Shopee. Confira os detalhes desta oferta de smartwatch masculino.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 249</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/cuidados-com-a-pele-protetor-hidrabene-70-fps-por-r-39-90.html" data-search="cuidados com a pele: protetor hidrabene 70 fps por r$ 39,90 garanta o seu protetor solar clareador hidrabene com um super desconto na shopee. confira a oferta e cuide da saúde da sua pele economizando." data-category="Skincare" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820m1-mvp0dwbg6jgg0a" alt="Cuidados com a pele: Protetor Hidrabene 70 FPS por R$ 39,90"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Cuidados com a pele: Protetor Hidrabene 70 FPS por R$ 39,90</h2>
+    <p class="story-excerpt">Garanta o seu protetor solar clareador Hidrabene com um super desconto na Shopee. Confira a oferta e cuide da saúde da sua pele economizando.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 39,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/churrasco-e-cozinha-itens-essenciais-a-partir-de-r-29-23.html" data-search="churrasco e cozinha: itens essenciais a partir de r$ 29,23 garanta utensílios e temperos fundamentais para elevar o nível do seu churrasco com descontos exclusivos. confira as ofertas selecionadas hoje." data-category="Facas e Cutelaria,Temperos e Defumação" data-date="2026-12-31">
   <div class="story-thumb"><img src="https://cf.shopee.com.br/file/f684f652ac7f0436f736ba6e45e12114" alt="Churrasco e Cozinha: itens essenciais a partir de R$ 29,23"></div>
   <div class="story-content">
     <span class="story-badge">Coletânea</span>
