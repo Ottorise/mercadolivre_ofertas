@@ -23,14 +23,234 @@
     <div class="search-box">
       <input type="search" id="site-search" placeholder="Buscar ofertas... (ex: fritadeira, celular, tênis)" autocomplete="off">
     </div>
-    <div class="filters-row"><div class="filter-field"><label for="category-filter">Categoria</label><select id="category-filter" class="filter-select"><option value="">Todas as categorias</option><option value="Acessórios de Bancada">Acessórios de Bancada</option><option value="Acessórios de Treino">Acessórios de Treino</option><option value="Alimentação">Alimentação</option><option value="Alimentação Infantil">Alimentação Infantil</option><option value="Armazenamento">Armazenamento</option><option value="Automotivo">Automotivo</option><option value="Banho &amp; Tosa em Casa">Banho & Tosa em Casa</option><option value="Barbearia">Barbearia</option><option value="Beleza e Cuidados Pessoais">Beleza e Cuidados Pessoais</option><option value="Brinquedos &amp; Mordedores">Brinquedos & Mordedores</option><option value="Brinquedos de Estímulo">Brinquedos de Estímulo</option><option value="Brinquedos e Infantil">Brinquedos e Infantil</option><option value="Cadeira e Mesa">Cadeira e Mesa</option><option value="Cadeira, Guarda-sol &amp; Cooler">Cadeira, Guarda-sol & Cooler</option><option value="Caixas e Organizadores">Caixas e Organizadores</option><option value="Cama, Mesa &amp; Banho">Cama, Mesa & Banho</option><option value="Camping &amp; Sobrevivência">Camping & Sobrevivência</option><option value="Casa e Cozinha">Casa e Cozinha</option><option value="Conforto">Conforto</option><option value="Consumíveis (Recompra)">Consumíveis (Recompra)</option><option value="Copos, Chopeira &amp; Cooler">Copos, Chopeira & Cooler</option><option value="EPI &amp; Organização">EPI & Organização</option><option value="Eletrônicos e Tecnologia">Eletrônicos e Tecnologia</option><option value="Elétricas Portáteis">Elétricas Portáteis</option><option value="Energia &amp; Cabos">Energia & Cabos</option><option value="Enxoval &amp; Roupinha">Enxoval & Roupinha</option><option value="Espeto, Grelha &amp; Churrasqueira Portátil">Espeto, Grelha & Churrasqueira Portátil</option><option value="Esporte e Lazer">Esporte e Lazer</option><option value="Estética &amp; Detailing">Estética & Detailing</option><option value="Facas &amp; EDC">Facas & EDC</option><option value="Facas e Cutelaria">Facas e Cutelaria</option><option value="Ferramentas de Cabelo">Ferramentas de Cabelo</option><option value="Ferramentas de Jardim">Ferramentas de Jardim</option><option value="Headset e Microfone">Headset e Microfone</option><option value="Higiene &amp; Banho">Higiene & Banho</option><option value="Higiene (Consumo Mensal)">Higiene (Consumo Mensal)</option><option value="Iluminação &amp; Decor Barata">Iluminação & Decor Barata</option><option value="Iluminação RGB e Suportes">Iluminação RGB e Suportes</option><option value="Insumos e Descartáveis">Insumos e Descartáveis</option><option value="Interior &amp; Conforto">Interior & Conforto</option><option value="Iscas Artificiais">Iscas Artificiais</option><option value="Jogos e Ferramentas Manuais">Jogos e Ferramentas Manuais</option><option value="Lava Autos">Lava Autos</option><option value="Limpeza Prática">Limpeza Prática</option><option value="Linhas e Anzóis">Linhas e Anzóis</option><option value="Lâminas e Cutelaria">Lâminas e Cutelaria</option><option value="Mangueira e Lavadora">Mangueira e Lavadora</option><option value="Maquiagem">Maquiagem</option><option value="Medição &amp; Nivelamento">Medição & Nivelamento</option><option value="Mobiliário e Estrutura">Mobiliário e Estrutura</option><option value="Moda e Acessórios">Moda e Acessórios</option><option value="Monitoramento">Monitoramento</option><option value="Móveis de Área Externa">Móveis de Área Externa</option><option value="Outros">Outros</option><option value="Passeio">Passeio</option><option value="Passeio &amp; Transporte">Passeio & Transporte</option><option value="Periféricos">Periféricos</option><option value="Periféricos &amp; Home Office">Periféricos & Home Office</option><option value="Piscina Inflável, Bomba &amp; Cloro">Piscina Inflável, Bomba & Cloro</option><option value="Produtos de Barbear">Produtos de Barbear</option><option value="Recuperação">Recuperação</option><option value="Skincare">Skincare</option><option value="Sono &amp; Segurança">Sono & Segurança</option><option value="Tratamento Capilar">Tratamento Capilar</option><option value="Tático">Tático</option><option value="Unhas &amp; Depilação">Unhas & Depilação</option><option value="Vara e Molinete">Vara e Molinete</option><option value="Vasos e Substrato">Vasos e Substrato</option><option value="Vestuário &amp; Calçado">Vestuário & Calçado</option><option value="Vestível">Vestível</option><option value="Áudio">Áudio</option></select></div><div class="filter-field"><label for="date-filter">Publicado</label><select id="date-filter" class="filter-select"><option value="">Qualquer data</option><option value="0">Hoje</option><option value="3">Últimos 3 dias</option><option value="7">Últimos 7 dias</option><option value="30">Últimos 30 dias</option></select></div></div>
+    <div class="filters-row"><div class="filter-field"><label for="category-filter">Categoria</label><select id="category-filter" class="filter-select"><option value="">Todas as categorias</option><option value="Acessórios de Bancada">Acessórios de Bancada</option><option value="Acessórios de Treino">Acessórios de Treino</option><option value="Alimentação">Alimentação</option><option value="Alimentação Infantil">Alimentação Infantil</option><option value="Armazenamento">Armazenamento</option><option value="Automotivo">Automotivo</option><option value="Banho &amp; Tosa em Casa">Banho & Tosa em Casa</option><option value="Barbearia">Barbearia</option><option value="Beleza e Cuidados Pessoais">Beleza e Cuidados Pessoais</option><option value="Brinquedos &amp; Mordedores">Brinquedos & Mordedores</option><option value="Brinquedos de Estímulo">Brinquedos de Estímulo</option><option value="Brinquedos e Infantil">Brinquedos e Infantil</option><option value="Cadeira e Mesa">Cadeira e Mesa</option><option value="Cadeira, Guarda-sol &amp; Cooler">Cadeira, Guarda-sol & Cooler</option><option value="Caixas e Organizadores">Caixas e Organizadores</option><option value="Cama, Mesa &amp; Banho">Cama, Mesa & Banho</option><option value="Camping &amp; Sobrevivência">Camping & Sobrevivência</option><option value="Casa Inteligente">Casa Inteligente</option><option value="Casa e Cozinha">Casa e Cozinha</option><option value="Conforto">Conforto</option><option value="Consumíveis (Recompra)">Consumíveis (Recompra)</option><option value="Controle e Acessórios de Console">Controle e Acessórios de Console</option><option value="Copos, Chopeira &amp; Cooler">Copos, Chopeira & Cooler</option><option value="Cosméticos Masculinos">Cosméticos Masculinos</option><option value="Cozinha &amp; Utensílios">Cozinha & Utensílios</option><option value="EPI &amp; Organização">EPI & Organização</option><option value="Eletrônicos e Tecnologia">Eletrônicos e Tecnologia</option><option value="Elétricas Portáteis">Elétricas Portáteis</option><option value="Energia &amp; Cabos">Energia & Cabos</option><option value="Enxoval &amp; Roupinha">Enxoval & Roupinha</option><option value="Espeto, Grelha &amp; Churrasqueira Portátil">Espeto, Grelha & Churrasqueira Portátil</option><option value="Esporte e Lazer">Esporte e Lazer</option><option value="Estética &amp; Detailing">Estética & Detailing</option><option value="Facas &amp; EDC">Facas & EDC</option><option value="Facas e Cutelaria">Facas e Cutelaria</option><option value="Ferramentas de Cabelo">Ferramentas de Cabelo</option><option value="Ferramentas de Jardim">Ferramentas de Jardim</option><option value="Headset e Microfone">Headset e Microfone</option><option value="Higiene &amp; Banho">Higiene & Banho</option><option value="Higiene (Consumo Mensal)">Higiene (Consumo Mensal)</option><option value="Iluminação &amp; Decor Barata">Iluminação & Decor Barata</option><option value="Iluminação RGB e Suportes">Iluminação RGB e Suportes</option><option value="Insumos e Descartáveis">Insumos e Descartáveis</option><option value="Interior &amp; Conforto">Interior & Conforto</option><option value="Iscas Artificiais">Iscas Artificiais</option><option value="Jogos e Ferramentas Manuais">Jogos e Ferramentas Manuais</option><option value="Lava Autos">Lava Autos</option><option value="Limpeza Prática">Limpeza Prática</option><option value="Linhas e Anzóis">Linhas e Anzóis</option><option value="Lâminas e Cutelaria">Lâminas e Cutelaria</option><option value="Mangueira e Lavadora">Mangueira e Lavadora</option><option value="Maquiagem">Maquiagem</option><option value="Medição &amp; Nivelamento">Medição & Nivelamento</option><option value="Mobiliário e Estrutura">Mobiliário e Estrutura</option><option value="Moda e Acessórios">Moda e Acessórios</option><option value="Monitoramento">Monitoramento</option><option value="Móveis de Área Externa">Móveis de Área Externa</option><option value="Outros">Outros</option><option value="Passeio">Passeio</option><option value="Passeio &amp; Transporte">Passeio & Transporte</option><option value="Periféricos">Periféricos</option><option value="Periféricos &amp; Home Office">Periféricos & Home Office</option><option value="Piscina Inflável, Bomba &amp; Cloro">Piscina Inflável, Bomba & Cloro</option><option value="Produtos de Barbear">Produtos de Barbear</option><option value="Recuperação">Recuperação</option><option value="Skincare">Skincare</option><option value="Sono &amp; Segurança">Sono & Segurança</option><option value="Temperos e Defumação">Temperos e Defumação</option><option value="Tratamento Capilar">Tratamento Capilar</option><option value="Tático">Tático</option><option value="Unhas &amp; Depilação">Unhas & Depilação</option><option value="Vara e Molinete">Vara e Molinete</option><option value="Vasos e Substrato">Vasos e Substrato</option><option value="Vestuário &amp; Calçado">Vestuário & Calçado</option><option value="Vestível">Vestível</option><option value="Áudio">Áudio</option></select></div><div class="filter-field"><label for="date-filter">Publicado</label><select id="date-filter" class="filter-select"><option value="">Qualquer data</option><option value="0">Hoje</option><option value="3">Últimos 3 dias</option><option value="7">Últimos 7 dias</option><option value="30">Últimos 30 dias</option></select></div></div>
     <p id="search-empty" class="search-empty" style="display:none">Nenhuma oferta encontrada.</p>
     <div class="story-list" id="story-list">
       
-<a class="story-row story-row-featured" href="ofertas/poltrona-decorativa-tillaktilla-corino-consultorio-recepcao-sala-courino.html" data-search="poltrona decorativa tillaktilla corino - consultório recepção sala courino poltrona decorativa tillaktilla corino - consultório recepção sala courino" data-category="Mobiliário e Estrutura" data-date="2026-12-30">
+<a class="story-row story-row-featured" href="ofertas/churrasco-e-cozinha-itens-essenciais-a-partir-de-r-29-23.html" data-search="churrasco e cozinha: itens essenciais a partir de r$ 29,23 garanta utensílios e temperos fundamentais para elevar o nível do seu churrasco com descontos exclusivos. confira as ofertas selecionadas hoje." data-category="Facas e Cutelaria,Temperos e Defumação" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/f684f652ac7f0436f736ba6e45e12114" alt="Churrasco e Cozinha: itens essenciais a partir de R$ 29,23"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Churrasco e Cozinha: itens essenciais a partir de R$ 29,23</h2>
+    <p class="story-excerpt">Garanta utensílios e temperos fundamentais para elevar o nível do seu churrasco com descontos exclusivos. Confira as ofertas selecionadas hoje.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 64,2</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/lazer-pesca-e-games-itens-de-diversao-a-partir-de-r-26-90.html" data-search="lazer, pesca e games: itens de diversão a partir de r$ 26,90 garanta equipamentos de pesca, controles para xbox e periféricos gamer com descontos especiais nesta seleção de ofertas para o seu tempo livre." data-category="Controle e Acessórios de Console,Headset e Microfone,Iscas Artificiais,Piscina Inflável, Bomba &amp; Cloro" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/cn-11134207-820l4-mjb64u7g50xw44" alt="Lazer, Pesca e Games: itens de diversão a partir de R$ 26,90"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Lazer, Pesca e Games: itens de diversão a partir de R$ 26,90</h2>
+    <p class="story-excerpt">Garanta equipamentos de pesca, controles para Xbox e periféricos gamer com descontos especiais nesta seleção de ofertas para o seu tempo livre.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 26,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/pet-shop-itens-de-higiene-e-alimentacao-a-partir-de-r-11-88.html" data-search="pet shop: itens de higiene e alimentação a partir de r$ 11,88 encontre ofertas essenciais para o seu pet, incluindo areia sanitária e comedouros de porcelana. confira os descontos selecionados para economizar hoje." data-category="Alimentação,Higiene (Consumo Mensal)" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81z1k-mf4md417g45ide" alt="Pet Shop: itens de higiene e alimentação a partir de R$ 11,88"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Pet Shop: itens de higiene e alimentação a partir de R$ 11,88</h2>
+    <p class="story-excerpt">Encontre ofertas essenciais para o seu pet, incluindo areia sanitária e comedouros de porcelana. Confira os descontos selecionados para economizar hoje.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 11,88</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/iluminacao-e-decoracao-smart-lampadas-a-partir-de-r-31-69.html" data-search="iluminação e decoração: smart lâmpadas a partir de r$ 31,69 renove seu ambiente com economia. confira nossa seleção de ofertas em iluminação e decoração para deixar sua casa moderna e aconchegante." data-category="Casa Inteligente" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rd3t-m75negbrrej8ea" alt="Iluminação e Decoração: smart lâmpadas a partir de R$ 31,69"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Iluminação e Decoração: smart lâmpadas a partir de R$ 31,69</h2>
+    <p class="story-excerpt">Renove seu ambiente com economia. Confira nossa seleção de ofertas em iluminação e decoração para deixar sua casa moderna e aconchegante.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 31,69</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/suplementos-e-nutricao-opcoes-de-alta-qualidade-a-partir-de-r-21-98.html" data-search="suplementos e nutrição: opções de alta qualidade a partir de r$ 21,98 garanta suplementos essenciais para o seu treino com descontos exclusivos. confira nossa seleção focada em performance e nutrição." data-category="Esporte e Lazer" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820m1-mvpalk9f4mwzc0" alt="Suplementos e Nutrição: opções de alta qualidade a partir de R$ 21,98"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Suplementos e Nutrição: opções de alta qualidade a partir de R$ 21,98</h2>
+    <p class="story-excerpt">Garanta suplementos essenciais para o seu treino com descontos exclusivos. Confira nossa seleção focada em performance e nutrição.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 21,98</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/automotivo-e-manutencao-itens-para-cuidado-e-reparos-a-partir-de-r-16-99.html" data-search="automotivo e manutenção: itens para cuidado e reparos a partir de r$ 16,99 garanta a manutenção do seu veículo e ferramentas para reparos domésticos com ofertas a partir de r$ 16,99. confira a lista completa de descontos." data-category="Beleza e Cuidados Pessoais,Consumíveis (Recompra),Mangueira e Lavadora" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lp-mot2bxmxr6rp0f" alt="Automotivo e Manutenção: itens para cuidado e reparos a partir de R$ 16,99"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Automotivo e Manutenção: itens para cuidado e reparos a partir de R$ 16,99</h2>
+    <p class="story-excerpt">Garanta a manutenção do seu veículo e ferramentas para reparos domésticos com ofertas a partir de R$ 16,99. Confira a lista completa de descontos.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 48,89</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/casa-organizacao-e-limpeza-a-partir-de-r-11-49.html" data-search="casa, organização e limpeza a partir de r$ 11,49 confira seleção de ofertas em casa, organização e limpeza com descontos imperdíveis. utensílios, produtos de limpeza e organizadores em promoção." data-category="Caixas e Organizadores,Cozinha &amp; Utensílios,Insumos e Descartáveis,Limpeza Prática" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-820l5-mnpk1cypiyh4f9" alt="Casa, Organização e Limpeza a partir de R$ 11,49"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Casa, Organização e Limpeza a partir de R$ 11,49</h2>
+    <p class="story-excerpt">Confira seleção de ofertas em Casa, Organização e Limpeza com descontos imperdíveis. Utensílios, produtos de limpeza e organizadores em promoção.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 40,78</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/cuidados-pessoais-e-cosmeticos-itens-a-partir-de-r-12-99.html" data-search="cuidados pessoais e cosméticos: itens a partir de r$ 12,99 confira uma seleção especial de produtos de cuidados pessoais e cosméticos em oferta. encontre desde itens de barbear até kits capilares com descontos." data-category="Barbearia,Cosméticos Masculinos,Ferramentas de Cabelo,Lâminas e Cutelaria,Moda e Acessórios,Produtos de Barbear,Tratamento Capilar" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820m0-mm9n38usw7wn9a" alt="Cuidados Pessoais e Cosméticos: itens a partir de R$ 12,99"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Cuidados Pessoais e Cosméticos: itens a partir de R$ 12,99</h2>
+    <p class="story-excerpt">Confira uma seleção especial de produtos de cuidados pessoais e cosméticos em oferta. Encontre desde itens de barbear até kits capilares com descontos.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 19,68</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/cuidados-e-enxoval-para-bebes-itens-a-partir-de-r-12-99.html" data-search="cuidados e enxoval para bebês: itens a partir de r$ 12,99 confira seleções de enxoval e cuidados para bebês com preços em oferta. encontre panos de boca, trocadores, cueiros, kits de higiene e mamadeiras." data-category="Alimentação Infantil,Brinquedos e Infantil,Enxoval &amp; Roupinha,Higiene &amp; Banho" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134201-7rccl-ltfjisspmlrbad" alt="Cuidados e Enxoval para Bebês: itens a partir de R$ 12,99"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Cuidados e Enxoval para Bebês: itens a partir de R$ 12,99</h2>
+    <p class="story-excerpt">Confira seleções de enxoval e cuidados para bebês com preços em oferta. Encontre panos de boca, trocadores, cueiros, kits de higiene e mamadeiras.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 14,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/acessorios-para-moto-e-celular-itens-a-partir-de-r-37-89.html" data-search="acessórios para moto e celular: itens a partir de r$ 37,89 confira nossa seleção com fones bluetooth para capacete, fones sem fio e power bank em promoção. garanta os melhores acessórios agora!" data-category="Eletrônicos e Tecnologia,Energia &amp; Cabos,Áudio" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lf-mm2xqnv85vrb30" alt="Acessórios para Moto e Celular: itens a partir de R$ 37,89"></div>
+  <div class="story-content">
+    <span class="story-badge">Coletânea</span>
+    <h2>Acessórios para Moto e Celular: itens a partir de R$ 37,89</h2>
+    <p class="story-excerpt">Confira nossa seleção com fones Bluetooth para capacete, fones sem fio e power bank em promoção. Garanta os melhores acessórios agora!</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 38,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/churrasco-em-casa-grelha-uruguaia-parrilla-inox-por-r-75-99.html" data-search="churrasco em casa: grelha uruguaia parrilla inox por r$ 75,99 encontramos a grelha uruguaia parrilla inox com grelha de descanso em oferta na shopee. o preço caiu de r$ 154,99 por r$ 75,99. confira o vídeo!" data-category="Espeto, Grelha &amp; Churrasqueira Portátil" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lu-mtz6w9xnf8jmcc" alt="Churrasco em casa: Grelha Uruguaia Parrilla Inox por R$ 75,99"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Churrasco em casa: Grelha Uruguaia Parrilla Inox por R$ 75,99</h2>
+    <p class="story-excerpt">Encontramos a Grelha Uruguaia Parrilla Inox com grelha de descanso em oferta na Shopee. O preço caiu de R$ 154,99 por R$ 75,99. Confira o vídeo!</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 75,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/mesa-pro-gamer-com-led-rgb-e-efeito-carbono-por-r-449-99.html" data-search="mesa pro gamer com led rgb e efeito carbono por r$ 449,99 encontramos a mesa pro gamer de 120x60 cm em oferta na shopee. o modelo com efeito carbono está saindo de r$ 652,16 por r$ 449,99." data-category="Iluminação RGB e Suportes" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-81zu6-mkwu0nrgy0oy25" alt="Mesa Pro Gamer com LED RGB e Efeito Carbono por R$ 449,99"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Mesa Pro Gamer com LED RGB e Efeito Carbono por R$ 449,99</h2>
+    <p class="story-excerpt">Encontramos a Mesa Pro Gamer de 120x60 cm em oferta na Shopee. O modelo com efeito carbono está saindo de R$ 652,16 por R$ 449,99.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 449,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/ferramentas-furadeira-e-parafusadeira-bosch-por-r-329-13.html" data-search="ferramentas: furadeira e parafusadeira bosch por r$ 329,13 encontramos a furadeira de impacto e elétrica bosch 1200w gsb 16 re em oferta na shopee. confira os detalhes do valor e confira o vídeo abaixo." data-category="Elétricas Portáteis" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/cn-11134207-820l4-mx6ocncwvyft5d" alt="Ferramentas: Furadeira e Parafusadeira Bosch por R$ 329,13"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Ferramentas: Furadeira e Parafusadeira Bosch por R$ 329,13</h2>
+    <p class="story-excerpt">Encontramos a Furadeira de Impacto e Elétrica Bosch 1200W GSB 16 RE em oferta na Shopee. Confira os detalhes do valor e confira o vídeo abaixo.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 329,13</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/organizacao-de-oficina-painel-de-aco-presto-por-r-181-46.html" data-search="organização de oficina: painel de aço presto por r$ 181,46 encontre o painel organizador de ferramentas de aço presto 970x640mm em oferta na shopee. de r$ 279,17 por r$ 181,46. confira os detalhes." data-category="EPI &amp; Organização" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lf-mq394qvprtoi87" alt="Organização de oficina: Painel de Aço Presto por R$ 181,46"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Organização de oficina: Painel de Aço Presto por R$ 181,46</h2>
+    <p class="story-excerpt">Encontre o Painel Organizador de Ferramentas de Aço Presto 970x640mm em oferta na Shopee. De R$ 279,17 por R$ 181,46. Confira os detalhes.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 181,46</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/ferramenta-de-medicao-nivel-a-laser-profissional-por-r-145.html" data-search="ferramenta de medição: nível a laser profissional por r$ 145 encontramos uma ótima oferta na shopee para o nível a laser profissional ajustável 360°. o equipamento sai de r$ 470 por r$ 145. confira os detalhes." data-category="Medição &amp; Nivelamento" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-luyeior6w8lw82" alt="Ferramenta de medição: nível a laser profissional por R$ 145"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Ferramenta de medição: nível a laser profissional por R$ 145</h2>
+    <p class="story-excerpt">Encontramos uma ótima oferta na Shopee para o nível a laser profissional ajustável 360°. O equipamento sai de R$ 470 por R$ 145. Confira os detalhes.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 145</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/skincare-coreano-celimax-retinal-shot-por-r-136-49-na-shopee.html" data-search="skincare coreano: celimax retinal shot por r$ 136,49 na shopee encontramos o celimax the vita a retinal shot tightening booster de 15ml em oferta na shopee. confira o preço promocional e detalhes do produto." data-category="Skincare" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/sg-11134207-825ai-mr9pynhmd43k22" alt="Skincare coreano: Celimax Retinal Shot por R$ 136,49 na Shopee"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Skincare coreano: Celimax Retinal Shot por R$ 136,49 na Shopee</h2>
+    <p class="story-excerpt">Encontramos o Celimax The Vita A Retinal Shot Tightening Booster de 15ml em oferta na Shopee. Confira o preço promocional e detalhes do produto.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 136,49</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/carregador-de-bateria-automotivo-modelo-inteligente-por-r-49-92.html" data-search="carregador de bateria automotivo: modelo inteligente por r$ 49,92 encontramos uma oferta imperdível na shopee para o carregador de bateria automotivo inteligente 12v com display digital. confira os detalhes." data-category="Automotivo" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-ma9vuzkgahfab7" alt="Carregador de bateria automotivo: modelo inteligente por R$ 49,92"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Carregador de bateria automotivo: modelo inteligente por R$ 49,92</h2>
+    <p class="story-excerpt">Encontramos uma oferta imperdível na Shopee para o carregador de bateria automotivo inteligente 12V com display digital. Confira os detalhes.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 49,92</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/suplementacao-em-alta-kit-2kg-de-whey-protein-por-r-98-90.html" data-search="suplementação em alta: kit 2kg de whey protein por r$ 98,90 encontramos uma oferta na shopee para quem busca suplemento para treino. kit com 2kg de whey protein blend está saindo de r$ 247,25 por r$ 98,90." data-category="Esporte e Lazer" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820ly-mqc9o71s7hfkf2" alt="Suplementação em alta: Kit 2kg de Whey Protein por R$ 98,90"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Suplementação em alta: Kit 2kg de Whey Protein por R$ 98,90</h2>
+    <p class="story-excerpt">Encontramos uma oferta na Shopee para quem busca suplemento para treino. Kit com 2kg de Whey Protein Blend está saindo de R$ 247,25 por R$ 98,90.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 98,9</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/mochila-multifuncional-romantic-crown-por-r-109-99-na-shopee.html" data-search="mochila multifuncional romantic crown por r$ 109,99 na shopee encontramos a mochila romantic crown com grande desconto na shopee. de r$ 297,27 por r$ 109,99. confira os detalhes desta oferta." data-category="Moda e Acessórios" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lv-mt38wyvxh81x6a" alt="Mochila multifuncional ROMANTIC CROWN por R$ 109,99 na Shopee"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Mochila multifuncional ROMANTIC CROWN por R$ 109,99 na Shopee</h2>
+    <p class="story-excerpt">Encontramos a mochila ROMANTIC CROWN com grande desconto na Shopee. De R$ 297,27 por R$ 109,99. Confira os detalhes desta oferta.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 109,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/organizacao-para-cozinha-porta-temperos-giratorio-por-r-27-99.html" data-search="organização para cozinha: porta temperos giratório por r$ 27,99 encontramos uma boa oferta na shopee para organizar a cozinha. o porta temperos giratório de vidro está com desconto por r$ 27,99. confira o detalhes." data-category="Casa e Cozinha" data-date="2026-12-31">
+  <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820m3-ms4c1u5vebd0fe" alt="Organização para cozinha: porta temperos giratório por R$ 27,99"></div>
+  <div class="story-content">
+    <span class="story-badge">Oferta</span>
+    <h2>Organização para cozinha: porta temperos giratório por R$ 27,99</h2>
+    <p class="story-excerpt">Encontramos uma boa oferta na Shopee para organizar a cozinha. O porta temperos giratório de vidro está com desconto por R$ 27,99. Confira o detalhes.</p>
+    <div class="story-meta">31 de dezembro de 2026<span class="story-price">R$ 27,99</span></div>
+  </div>
+</a>
+
+      
+<a class="story-row" href="ofertas/poltrona-decorativa-tillaktilla-corino-consultorio-recepcao-sala-courino.html" data-search="poltrona decorativa tillaktilla corino - consultório recepção sala courino poltrona decorativa tillaktilla corino - consultório recepção sala courino" data-category="Mobiliário e Estrutura" data-date="2026-12-30">
   <div class="story-thumb"><img src="https://cf.shopee.com.br/file/br-11134207-820lt-mnxcusflfdoicb" alt="Poltrona Decorativa TillakTilla CORINO - Consultório Recepção Sala COURINO"></div>
   <div class="story-content">
-    <span class="story-badge">Destaque</span>
+    <span class="story-badge">Oferta</span>
     <h2>Poltrona Decorativa TillakTilla CORINO - Consultório Recepção Sala COURINO</h2>
     <p class="story-excerpt">Poltrona Decorativa TillakTilla CORINO - Consultório Recepção Sala COURINO</p>
     <div class="story-meta">30 de dezembro de 2026<span class="story-price">R$ 184,9</span></div>
